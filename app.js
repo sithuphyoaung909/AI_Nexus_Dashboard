@@ -69,13 +69,21 @@ const ICONS = {
   shield: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
   logOut: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/></svg>',
   key: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg>',
+  box: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>',
+  terminal: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>',
+  fileText: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>',
+  code2: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>',
+  braces: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"/><path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/></svg>',
+  sliders: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>',
 };
 
-// Reusable Glass Card class string (matches the Stitch Liquid Glass tokens)
+// Reusable Glass Card & Well classes (matches live preview GlassUI.tsx tokens 1:1)
 const GLASS_CARD =
-  "glass-surface bg-dark-surface-container/60 backdrop-blur-[24px] rounded-md shadow-glass-card";
+  "glass-surface bg-white/5 border border-dark-on-surface-variant/30 rounded-md shadow-glass-card backdrop-blur-2xl";
+const GLASS_WELL =
+  "glass-surface bg-white/5 border border-dark-on-surface-variant/30 rounded p-gutter-sm shadow-glass-subtle transition-colors duration-150";
 const GLASS_SUBTLE =
-  "glass-surface bg-dark-surface-container/50 backdrop-blur-[20px] rounded-md shadow-glass-subtle";
+  "glass-surface bg-dark-background/50 border border-dark-on-surface-variant/40 backdrop-blur-md rounded shadow-glass-subtle";
 
 // --- Global App State ---
 let seedData = null;
@@ -446,51 +454,54 @@ function renderSafeImg(src, alt, className, fallbackLabel = "IMG") {
 
 function renderNavRail() {
   const items = [
-    { id: "dashboard", label: "Dashboard", shortLabel: "Home", icon: "grid" },
+    { id: "dashboard", label: "Dashboard Grid", shortLabel: "Home", icon: "grid" },
     { id: "chat", label: "AI Chat", shortLabel: "Chat", icon: "chat" },
-    { id: "tasks", label: "Tasks", shortLabel: "Tasks", icon: "checkSquare" },
-    { id: "assets", label: "Assets", shortLabel: "Assets", icon: "images" },
+    { id: "tasks", label: "Task Queue", shortLabel: "Tasks", icon: "checkSquare" },
+    { id: "assets", label: "Asset Library", shortLabel: "Assets", icon: "images" },
     { id: "analytics", label: "Analytics", shortLabel: "Metrics", icon: "chart" },
   ];
 
   return `
-    <!-- Desktop Left Rail (md+) -->
-    <aside class="hidden md:flex w-16 shrink-0 flex-col items-center justify-between py-gutter-md bg-dark-surface-container/60 backdrop-blur-[24px] rounded-md shadow-glass-subtle sticky top-page-margin h-[calc(100vh-48px)]">
-      <div class="flex flex-col items-center gap-gutter-md">
-        <button data-nav="dashboard" title="AI Nexus Studio" class="w-10 h-10 rounded-md bg-dark-primary text-dark-on-primary flex items-center justify-center font-headline font-bold text-sm hover:opacity-90 transition">
-          AN
+    <!-- Desktop Flush Left Navigation Rail (md+) — matches live preview -->
+    <aside aria-label="Primary Navigation" class="hidden md:flex w-16 shrink-0 min-h-screen sticky top-0 h-screen bg-dark-background/80 backdrop-blur-md border-r border-dark-on-surface-variant/30 flex-col items-center justify-between py-gutter-lg z-30">
+      <div class="flex flex-col items-center gap-gutter-lg">
+        <button data-nav="dashboard" title="AI Nexus Studio" aria-label="Workspace Logo — Home" class="w-10 h-10 rounded bg-white/15 text-dark-on-surface flex items-center justify-center border border-dark-on-surface-variant/30 hover:border-dark-outline transition-colors cursor-pointer">
+          ${ICONS.box}
         </button>
-        <nav class="flex flex-col items-center gap-gutter-sm">
+
+        <div class="w-8 h-px bg-dark-on-surface-variant/30" aria-hidden="true"></div>
+
+        <nav class="flex flex-col items-center gap-gutter-sm" aria-label="Workspace Views">
           ${items
             .map((it) => {
               const active = state.route === it.id;
-              return `<button data-nav="${it.id}" title="${it.label}" class="w-10 h-10 rounded-md flex items-center justify-center transition ${
+              return `<button data-nav="${it.id}" title="${it.label}" aria-label="${it.label}" class="inline-flex items-center justify-center w-10 h-10 rounded transition-colors cursor-pointer shadow-glass-subtle ${
                 active
-                  ? "bg-dark-primary/20 text-dark-secondary shadow-glass-subtle"
-                  : "text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-bright/40"
+                  ? "bg-dark-primary text-dark-on-primary border-2 border-dark-secondary"
+                  : "bg-white/5 text-dark-on-surface-variant border border-dark-on-surface-variant/30 hover:border-dark-outline hover:text-dark-on-surface"
               }">${ICONS[it.icon]}</button>`;
             })
             .join("")}
         </nav>
       </div>
+
       <div class="flex flex-col items-center gap-gutter-sm">
-        <button data-nav="settings" title="Settings" class="w-10 h-10 rounded-md flex items-center justify-center transition ${
+        <button data-nav="settings" title="Settings" aria-label="Settings" class="inline-flex items-center justify-center w-10 h-10 rounded transition-colors cursor-pointer shadow-glass-subtle ${
           state.route === "settings"
-            ? "bg-dark-primary/20 text-dark-secondary"
-            : "text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-bright/40"
-        }">${ICONS.settings}</button>
-        <button data-nav="profile" title="Profile & Account" class="w-9 h-9 rounded-full overflow-hidden ring-2 transition ${
+            ? "bg-dark-primary text-dark-on-primary border-2 border-dark-secondary"
+            : "bg-white/5 text-dark-on-surface-variant border border-dark-on-surface-variant/30 hover:border-dark-outline hover:text-dark-on-surface"
+        }">${ICONS.sliders}</button>
+
+        <button data-nav="profile" title="User Profile" aria-label="User Profile" class="w-10 h-10 rounded-full flex items-center justify-center transition-colors cursor-pointer shadow-glass-subtle ${
           state.route === "profile"
-            ? "ring-dark-primary"
-            : "ring-transparent hover:ring-dark-outline-variant"
-        }">
-          ${renderSafeImg(state.profile.avatarUrl, state.profile.name, "w-9 h-9 object-cover", "AC")}
-        </button>
+            ? "bg-dark-primary border-2 border-dark-secondary text-dark-on-primary"
+            : "bg-white/15 border border-dark-on-surface-variant/30 text-dark-on-surface-variant hover:border-dark-outline hover:text-dark-on-surface"
+        }">${ICONS.user}</button>
       </div>
     </aside>
 
     <!-- Mobile Fixed Bottom Navigation Bar (< md) -->
-    <nav aria-label="Mobile Navigation" class="mobile-bottom-nav md:hidden fixed bottom-0 inset-x-0 z-40 bg-dark-surface/95 backdrop-blur-xl border-t border-white/15 px-2 pt-1.5 grid grid-cols-5 gap-1 shadow-[0_-4px_24px_rgba(0,0,0,0.45)]">
+    <nav aria-label="Mobile Navigation" class="mobile-bottom-nav md:hidden fixed bottom-0 inset-x-0 z-40 bg-dark-background/95 backdrop-blur-xl border-t border-dark-on-surface-variant/30 px-2 pt-1.5 grid grid-cols-5 gap-1 shadow-[0_-4px_24px_rgba(0,0,0,0.45)]">
       ${items
         .map((it) => {
           const active = state.route === it.id;
@@ -505,29 +516,29 @@ function renderNavRail() {
   `;
 }
 
-function renderHeader(title, subtitle, rightHtml = "") {
+function renderHeader(title, _subtitle, rightHtml = "") {
   return `
-    <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-sm md:gap-gutter-md mb-gutter-md md:mb-gutter-lg">
+    <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-sm md:gap-gutter-md pb-gutter-sm md:pb-gutter-md mb-gutter-md md:mb-gutter-lg border-b border-dark-on-surface-variant/30">
       <div class="flex items-center justify-between gap-gutter-sm min-w-0">
         <div class="flex items-center gap-gutter-sm min-w-0">
-          <button data-nav="dashboard" title="AI Nexus Studio" class="md:hidden w-8 h-8 rounded-md bg-dark-primary text-dark-on-primary flex items-center justify-center font-headline font-bold text-xs shrink-0">AN</button>
-          <div class="min-w-0">
-            <h1 class="font-headline text-[19px] leading-tight sm:text-headline-lg font-semibold text-dark-on-surface truncate">${escapeHtml(title)}</h1>
-            ${subtitle ? `<p class="hidden sm:block font-label text-label-sm uppercase tracking-wider text-dark-on-surface-variant mt-0.5 truncate">${escapeHtml(subtitle)}</p>` : ""}
-          </div>
+          <button data-nav="dashboard" aria-label="AI Nexus Studio Home" class="md:hidden w-8 h-8 rounded bg-dark-primary/20 border border-dark-primary/50 text-dark-secondary flex items-center justify-center shrink-0">${ICONS.box}</button>
+          <h1 class="font-headline text-[19px] leading-tight sm:text-headline-lg font-semibold text-dark-on-surface truncate">${escapeHtml(title)}</h1>
         </div>
         <div class="flex md:hidden items-center gap-1.5 shrink-0">
-          <button data-action="open-command" aria-label="Search workspace" class="w-9 h-9 rounded-md bg-dark-surface-container-high/80 text-dark-on-surface flex items-center justify-center active:scale-95">${ICONS.search}</button>
-          <button data-nav="settings" aria-label="Settings" class="w-9 h-9 rounded-md flex items-center justify-center active:scale-95 ${state.route === "settings" ? "bg-dark-primary text-dark-on-primary" : "bg-dark-surface-container-high/80 text-dark-on-surface-variant"}">${ICONS.settings}</button>
-          <button data-nav="profile" aria-label="Profile" class="w-9 h-9 rounded-full overflow-hidden ring-2 ${state.route === "profile" ? "ring-dark-primary" : "ring-white/20"}">${renderSafeImg(state.profile.avatarUrl, state.profile.name, "w-9 h-9 object-cover", "AC")}</button>
+          <button data-action="open-command" aria-label="Open search" class="w-9 h-9 rounded bg-dark-background/60 border border-dark-on-surface-variant/30 text-dark-on-surface flex items-center justify-center active:scale-95">${ICONS.search}</button>
+          <button data-nav="settings" aria-label="Settings" class="w-9 h-9 rounded border flex items-center justify-center active:scale-95 ${state.route === "settings" ? "bg-dark-primary border-dark-secondary text-dark-on-primary" : "bg-dark-background/60 border-dark-on-surface-variant/30 text-dark-on-surface-variant"}">${ICONS.sliders}</button>
+          <button data-nav="profile" aria-label="User Profile" class="w-9 h-9 rounded-full border flex items-center justify-center active:scale-95 ${state.route === "profile" ? "bg-dark-primary border-dark-secondary text-dark-on-primary" : "bg-white/15 border-dark-on-surface-variant/30 text-dark-on-surface-variant"}">${ICONS.user}</button>
         </div>
       </div>
-      <div class="flex items-center gap-gutter-sm">
+
+      <div class="hidden md:flex items-center gap-gutter-sm shrink-0">
         ${rightHtml}
-        <button data-action="open-command" class="hidden md:flex ${GLASS_SUBTLE} px-gutter-md py-gutter-sm items-center gap-gutter-sm text-body-md text-dark-on-surface-variant hover:text-dark-on-surface transition">
-          ${ICONS.search}
-          <span>Search workspace...</span>
-          <span class="font-label text-[11px] text-dark-outline bg-dark-surface-container-high px-1.5 py-0.5 rounded-sm">⌘K</span>
+        <button data-action="open-command" class="w-56 px-gutter-md py-gutter-sm rounded bg-dark-background/50 backdrop-blur-md border border-dark-on-surface-variant/40 hover:border-dark-outline flex items-center justify-between gap-gutter-sm shadow-glass-subtle cursor-pointer transition-colors">
+          <span class="flex items-center gap-gutter-sm min-w-0">
+            ${ICONS.search}
+            <span class="font-body text-body-md text-dark-on-surface truncate">Command slot...</span>
+          </span>
+          <span class="font-label text-label-sm text-dark-on-surface px-gutter-xs rounded-sm bg-dark-background/60 border border-dark-on-surface-variant/30 shrink-0">⌘K</span>
         </button>
       </div>
     </header>
@@ -536,14 +547,15 @@ function renderHeader(title, subtitle, rightHtml = "") {
 
 // --- Shared Message / Artifact Renderer ---
 
-function renderMessageBubble(msg, compact = false) {
+function renderMessageBubble(msg) {
   if (msg.role === "user") {
     return `
-      <div class="flex justify-end">
-        <div class="max-w-[85%] bg-dark-primary text-dark-on-primary rounded-md px-gutter-md py-gutter-sm">
-          <p class="text-body-md font-medium whitespace-pre-wrap">${escapeHtml(msg.text)}</p>
-          <div class="font-label text-[10px] opacity-75 mt-1 text-right">${escapeHtml(msg.timestamp)}</div>
+      <div class="p-3 sm:p-gutter-md rounded bg-dark-primary/20 border border-dark-primary/50 flex flex-col gap-gutter-xs self-end w-[92%] sm:w-11/12 lg:w-4/5 shadow-glass-subtle backdrop-blur-xl">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm text-dark-tertiary">YOU · ${escapeHtml(msg.timestamp)}</span>
+          <span class="text-dark-tertiary w-4 h-4 flex items-center justify-center">${ICONS.user}</span>
         </div>
+        <p class="font-body text-body-md text-dark-on-surface whitespace-pre-wrap">${escapeHtml(msg.text)}</p>
       </div>
     `;
   }
@@ -552,52 +564,45 @@ function renderMessageBubble(msg, compact = false) {
   if (msg.artifact) {
     const a = msg.artifact;
     const isWiki = a.type === "wiki";
+    const isCode = a.type === "code";
     const actionBtn = a.externalUrl
-      ? `<a href="${escapeHtml(a.externalUrl)}" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-dark-primary text-dark-on-primary font-label text-[11px] font-medium px-2.5 py-1.5 rounded-sm flex items-center gap-1 hover:opacity-90 transition">${escapeHtml(a.actionLabel || "READ WIKI")} ${ICONS.external}</a>`
+      ? `<a href="${escapeHtml(a.externalUrl)}" target="_blank" rel="noopener noreferrer" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm shrink-0 transition-colors bg-dark-primary text-dark-on-primary hover:bg-dark-primary-container">${escapeHtml(a.actionLabel || "READ WIKI")}</a>`
       : a.targetRoute
-      ? `<button data-nav="${escapeHtml(a.targetRoute)}" ${a.assetId ? `data-select-asset="${escapeHtml(a.assetId)}"` : ""} class="shrink-0 bg-dark-primary/20 text-dark-secondary font-label text-[11px] font-medium px-2.5 py-1.5 rounded-sm hover:bg-dark-primary/30 transition">${escapeHtml(a.actionLabel || "OPEN")}</button>`
+      ? `<button data-nav="${escapeHtml(a.targetRoute)}" ${a.assetId ? `data-select-asset="${escapeHtml(a.assetId)}"` : ""} class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm shrink-0 transition-colors cursor-pointer ${
+          isCode
+            ? "bg-dark-primary text-dark-on-primary hover:bg-dark-primary-container"
+            : "bg-white/15 border border-dark-on-surface-variant/30 text-dark-on-surface hover:bg-white/25"
+        }">${escapeHtml(a.actionLabel || "OPEN")}</button>`
       : "";
 
     artifactHtml = `
-      <div class="mt-gutter-sm bg-dark-surface-container-high/80 rounded-sm p-gutter-sm border border-white/10">
-        <div class="flex flex-col sm:flex-row sm:items-center gap-gutter-sm">
+      <div class="p-gutter-sm rounded-sm bg-dark-background/60 border border-dark-on-surface-variant/30 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0">
           ${
-            a.imageUrl
-              ? `<div class="w-12 h-12 rounded-sm overflow-hidden shrink-0">${renderSafeImg(a.imageUrl, a.title, "w-12 h-12 object-cover", isWiki ? "W" : "IMG")}</div>`
+            isCode
+              ? `<span class="text-dark-secondary shrink-0">${ICONS.code2}</span>`
+              : a.imageUrl
+              ? `<div class="w-10 h-10 rounded-sm overflow-hidden shrink-0 border border-dark-on-surface-variant/30">${renderSafeImg(a.imageUrl, a.title, "w-10 h-10 object-cover", isWiki ? "WIKI" : "ORB")}</div>`
               : `<div class="w-10 h-10 rounded-sm bg-dark-primary/15 text-dark-secondary flex items-center justify-center shrink-0">${isWiki ? ICONS.book : ICONS.sparkles}</div>`
           }
-          <div class="min-w-0 flex-1">
-            <div class="font-title text-body-md font-semibold text-dark-on-surface truncate">${escapeHtml(a.title)}</div>
-            <div class="font-label text-[11px] text-dark-on-surface-variant truncate">${escapeHtml(a.subtitle || "")}</div>
+          <div class="flex flex-col min-w-0">
+            <span class="font-title text-title-md text-dark-on-surface truncate">${escapeHtml(a.title)}</span>
+            <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums truncate">${escapeHtml(a.subtitle || "")}</span>
           </div>
-          ${actionBtn}
         </div>
-        ${
-          a.snippetLines && a.snippetLines.length > 0
-            ? `<div class="mt-2 pt-2 border-t border-white/10 flex items-start justify-between gap-2">
-                <pre class="font-label text-[11px] text-dark-tertiary whitespace-pre-wrap break-words">${escapeHtml(a.snippetLines.join("\n"))}</pre>
-                ${
-                  !isWiki
-                    ? `<button data-copy="${escapeHtml(a.snippetLines.join("\n"))}" title="Copy snippet" class="text-dark-on-surface-variant hover:text-dark-on-surface p-1">${ICONS.copy}</button>`
-                    : ""
-                }
-              </div>`
-            : ""
-        }
+        ${actionBtn}
       </div>
     `;
   }
 
   return `
-    <div class="flex justify-start">
-      <div class="max-w-[92%] ${compact ? "bg-dark-surface-container-high/60" : "bg-dark-surface-container/80"} rounded-md px-gutter-md py-gutter-sm border border-white/10">
-        <div class="flex items-center justify-between gap-gutter-md mb-1">
-          <span class="font-label text-[10px] tracking-wider uppercase text-dark-secondary">${escapeHtml(msg.tag || "WIKIPEDIA · SUMMARY")}</span>
-          <span class="font-label text-[10px] text-dark-on-surface-variant tabular-nums">${escapeHtml(msg.timestamp)}${msg.latencyMs ? ` · ${msg.latencyMs}ms` : ""}</span>
-        </div>
-        <p class="text-body-md text-dark-on-surface leading-relaxed whitespace-pre-wrap">${escapeHtml(msg.text)}</p>
-        ${artifactHtml}
+    <div class="p-3 sm:p-gutter-md rounded border flex flex-col gap-gutter-sm w-full sm:w-11/12 shadow-glass-subtle backdrop-blur-xl bg-white/5 border-dark-on-surface-variant/30">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <span class="font-label text-label-sm text-dark-secondary truncate">${escapeHtml(msg.tag || "AI NEXUS · SYNTHESIS")}</span>
+        <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums shrink-0">${msg.latencyMs ? `${msg.latencyMs}ms` : isSending ? "…" : ""}</span>
       </div>
+      <p class="font-body text-body-md text-dark-on-surface leading-relaxed whitespace-pre-wrap">${escapeHtml(msg.text)}</p>
+      ${artifactHtml}
     </div>
   `;
 }
@@ -606,169 +611,225 @@ function renderMessageBubble(msg, compact = false) {
 
 function renderDashboardView() {
   const thread = getActiveThread();
-  const messages = thread ? thread.messages.slice(-4) : [];
-  const data = seedData.analytics7d;
-  const maxVal = Math.max(...data.map((d) => d.value), 1);
+  const recentMessages = thread ? thread.messages.slice(-4) : [];
+  const recentTasks = state.tasks.slice(0, 3);
+  const featuredAsset = state.assets[0];
+  const smallPair = state.assets.slice(1, 3);
+  const listPair =
+    state.assets.slice(6, 8).length === 2 ? state.assets.slice(6, 8) : state.assets.slice(3, 5);
+  const modeLabel =
+    state.chatControls.mode === "PRO" ? "SYNTHESIS" : state.chatControls.mode;
+  const histogramHeights = ["h-6", "h-10", "h-14", "h-7", "h-11"];
 
   return `
-    ${renderHeader(
-      "AI Productivity Dashboard",
-      `Workspace: ${state.settings.workspaceName} · Wikipedia Free Mode`,
-      `<button data-nav="chat" class="bg-dark-primary text-dark-on-primary font-label text-label-sm font-medium px-gutter-md py-gutter-sm rounded-md hover:opacity-90 transition flex items-center gap-1.5">${ICONS.sparkles} Open Chat</button>`
-    )}
+    <div class="flex flex-col">
+      ${renderHeader("AI Productivity Dashboard")}
 
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
-      <!-- Left 6 cols: Main AI Chat / Prompt Interface (compact top-aligned layout) -->
-      <section class="lg:col-span-6 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm min-h-[470px]">
-        <div class="flex items-center justify-between gap-gutter-sm">
-          <div>
-            <h2 class="font-title text-title-md font-semibold">Main AI Chat / Prompt Interface</h2>
-            <p class="font-label text-[11px] text-dark-on-surface-variant">Powered by Wikipedia Public API · Zero API tokens</p>
-          </div>
-          <button data-nav="chat" class="font-label text-[11px] text-dark-secondary hover:text-dark-on-surface transition">EXPAND →</button>
-        </div>
+      <!-- Exact 12-Column Asymmetric Bento Grid (6 / 3 / 3) matching the live preview -->
+      <section aria-label="Dashboard Bento Grid Modules" class="grid grid-cols-12 gap-gutter-md items-stretch">
+        <!-- LEFT COLUMN (6 cols): Main AI Chat / Prompt Interface -->
+        <article class="col-span-12 lg:col-span-6 ${GLASS_CARD} p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="text-dark-on-surface shrink-0">${ICONS.terminal}</span>
+              <h2 class="font-title text-title-md font-semibold text-dark-on-surface truncate">Main AI Chat / Prompt Interface</h2>
+            </div>
+          </header>
 
-        <!-- Compact toggle bar directly below header -->
-        <div class="flex flex-wrap items-center gap-gutter-xs pb-gutter-xs border-b border-white/10">
-          <button data-toggle="ctx" class="font-label text-[11px] px-2.5 py-1 rounded-sm transition ${
-            state.chatControls.ctxAttached
-              ? "bg-dark-primary/25 text-dark-tertiary"
-              : "bg-dark-surface-container-high text-dark-on-surface-variant"
-          }">CTX: ${state.chatControls.ctxAttached ? "ON" : "OFF"}</button>
-          <button data-toggle="mode" class="font-label text-[11px] px-2.5 py-1 rounded-sm bg-dark-surface-container-high text-dark-secondary hover:text-dark-on-surface transition">MODE: ${escapeHtml(state.chatControls.mode)}</button>
-          <button data-toggle="memory" class="font-label text-[11px] px-2.5 py-1 rounded-sm transition ${
-            state.chatControls.memory
-              ? "bg-dark-primary/25 text-dark-tertiary"
-              : "bg-dark-surface-container-high text-dark-on-surface-variant"
-          }">MEMORY: ${state.chatControls.memory ? "ON" : "OFF"}</button>
-          <button data-preset="What is quantum computing?" class="ml-auto font-label text-[11px] px-2 py-1 rounded-sm bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface transition">Try: Quantum</button>
-        </div>
-
-        <!-- Messages stack cleanly right under toggles -->
-        <div id="chat-scroll-area" class="flex-1 flex flex-col gap-gutter-sm overflow-y-auto max-h-[340px] pr-1">
-          ${messages.map((m) => renderMessageBubble(m, true)).join("")}
-        </div>
-
-        <!-- Prompt input pinned to bottom -->
-        <form data-form="send-prompt" class="flex items-center gap-gutter-xs bg-dark-surface-container-high/80 rounded-md p-1.5 border border-white/10">
-          <input
-            id="prompt-input"
-            type="text"
-            value="${escapeHtml(ui.promptDraft)}"
-            placeholder="Ask about any topic (Wikipedia summary)..."
-            class="flex-1 bg-transparent px-gutter-sm py-1.5 text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant/70 focus:outline-none"
-          />
-          <button type="submit" ${isSending ? "disabled" : ""} class="bg-dark-primary text-dark-on-primary px-gutter-md py-1.5 rounded-sm font-label text-label-sm font-medium flex items-center gap-1 hover:opacity-90 disabled:opacity-50 transition">
-            ${ICONS.send} ${isSending ? "..." : "SEND"}
-          </button>
-        </form>
-      </section>
-
-      <!-- Middle 3 cols: Recent Activity / Task List + Quick Tools -->
-      <div class="lg:col-span-3 flex flex-col gap-gutter-md">
-        <section class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
-          <div class="flex items-center justify-between">
-            <h2 class="font-title text-title-md font-semibold">Recent Activity</h2>
-            <button data-nav="tasks" class="font-label text-[11px] text-dark-secondary hover:text-dark-on-surface">ALL →</button>
-          </div>
-          <div class="flex flex-col gap-gutter-xs">
-            ${state.tasks
-              .slice(0, 4)
-              .map((task) => {
-                const done = task.status === "DONE";
-                return `<div class="flex items-center gap-gutter-sm bg-dark-surface-container-high/50 rounded-sm px-gutter-sm py-2">
-                  <button data-toggle-task="${task.id}" class="w-4 h-4 rounded-sm flex items-center justify-center border transition ${
-                    done
-                      ? "bg-dark-primary border-dark-primary text-dark-on-primary"
-                      : "border-dark-outline-variant hover:border-dark-outline"
-                  }">${done ? ICONS.check : ""}</button>
-                  <button data-open-task="${task.id}" class="text-left min-w-0 flex-1">
-                    <div class="text-body-md truncate ${done ? "line-through text-dark-on-surface-variant" : "text-dark-on-surface"}">${escapeHtml(task.title)}</div>
-                    <div class="font-label text-[10px] text-dark-on-surface-variant">${escapeHtml(task.status)} · ${escapeHtml(task.durationLabel)}</div>
-                  </button>
-                </div>`;
-              })
-              .join("")}
-          </div>
-        </section>
-
-        <section class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
-          <h2 class="font-title text-title-md font-semibold">Quick Tools</h2>
-          <div class="grid grid-cols-2 gap-gutter-xs">
-            <button data-nav="chat" class="bg-dark-surface-container-high/60 hover:bg-dark-primary/20 rounded-sm p-gutter-sm text-left transition">
-              <div class="text-dark-secondary mb-1">${ICONS.book}</div>
-              <div class="font-label text-[11px] text-dark-on-surface">Wiki Lookup</div>
+          <div class="flex flex-wrap items-center gap-gutter-xs shrink-0 pt-gutter-xs">
+            <button data-toggle="ctx" class="font-label text-label-sm text-dark-on-surface px-gutter-sm py-gutter-xs rounded-full bg-white/15 border border-dark-on-surface-variant/30 hover:border-dark-outline cursor-pointer transition-colors">
+              CTX: ${state.chatControls.ctxAttached ? "WORKSPACE" : "OFF"}
             </button>
-            <button data-nav="tasks" class="bg-dark-surface-container-high/60 hover:bg-dark-primary/20 rounded-sm p-gutter-sm text-left transition">
-              <div class="text-dark-secondary mb-1">${ICONS.checkSquare}</div>
-              <div class="font-label text-[11px] text-dark-on-surface">Task Queue</div>
+            <button data-toggle="mode" title="Click to cycle active mode" class="font-label text-label-sm text-dark-on-surface px-gutter-sm py-gutter-xs rounded-full bg-white/15 border border-dark-on-surface-variant/30 hover:border-dark-outline cursor-pointer transition-colors">
+              MODE: ${escapeHtml(modeLabel)}
             </button>
-            <button data-nav="assets" class="bg-dark-surface-container-high/60 hover:bg-dark-primary/20 rounded-sm p-gutter-sm text-left transition">
-              <div class="text-dark-secondary mb-1">${ICONS.images}</div>
-              <div class="font-label text-[11px] text-dark-on-surface">Asset Grid</div>
-            </button>
-            <button data-nav="analytics" class="bg-dark-surface-container-high/60 hover:bg-dark-primary/20 rounded-sm p-gutter-sm text-left transition">
-              <div class="text-dark-secondary mb-1">${ICONS.chart}</div>
-              <div class="font-label text-[11px] text-dark-on-surface">Analytics</div>
+            <button data-toggle="memory" title="Toggle conversation memory" class="font-label text-label-sm text-dark-on-surface px-gutter-sm py-gutter-xs rounded-full bg-white/15 border border-dark-on-surface-variant/30 hover:border-dark-outline cursor-pointer transition-colors">
+              MEMORY: ${state.chatControls.memory ? "ON" : "OFF"}
             </button>
           </div>
-        </section>
-      </div>
 
-      <!-- Right 3 cols: User Metrics + System Status -->
-      <div class="lg:col-span-3 flex flex-col gap-gutter-md">
-        <section class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
-          <div class="flex items-center justify-between">
-            <h2 class="font-title text-title-md font-semibold">User Metrics</h2>
-            <span class="font-label text-[11px] text-dark-secondary">7D</span>
+          <div id="chat-scroll-area" class="flex-1 flex flex-col justify-start gap-gutter-sm py-gutter-xs min-h-0 max-h-[420px] lg:max-h-none overflow-y-auto pr-0.5 sm:pr-1">
+            ${recentMessages.map((m) => renderMessageBubble(m)).join("")}
           </div>
-          <div class="font-headline text-headline-lg font-bold tabular-nums">142.9K <span class="font-label text-[11px] font-normal text-dark-secondary">lookups</span></div>
-          <div class="h-24 flex items-end gap-1.5 pt-2">
-            ${data
-              .map((d) => {
-                const pct = Math.max(18, Math.round((d.value / maxVal) * 100));
-                return `<div class="flex-1 flex flex-col items-center gap-1 h-full justify-end">
-                  <div class="w-full rounded-t-sm bg-dark-primary/70 hover:bg-dark-primary transition" style="height:${pct}%" title="${d.label}: ${d.value.toLocaleString()}"></div>
-                  <span class="font-label text-[9px] text-dark-on-surface-variant">${d.label[0]}</span>
-                </div>`;
-              })
-              .join("")}
-          </div>
-        </section>
 
-        <section class="${GLASS_CARD} p-gutter-md flex items-center gap-gutter-md">
-          <svg viewBox="0 0 64 64" class="w-16 h-16 shrink-0">
-            <circle cx="32" cy="32" r="26" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="6" />
-            <circle cx="32" cy="32" r="26" fill="none" stroke="#1F74FF" stroke-width="6" stroke-linecap="round" stroke-dasharray="154 164" transform="rotate(-90 32 32)" />
-            <text x="32" y="36" text-anchor="middle" fill="#FFFFFF" font-family="DM Mono, monospace" font-size="11">99%</text>
-          </svg>
-          <div>
-            <h2 class="font-title text-title-md font-semibold">System Status</h2>
-            <p class="font-label text-[11px] text-dark-secondary mt-0.5">Wikipedia API Ready</p>
-            <p class="font-label text-[11px] text-dark-on-surface-variant tabular-nums">Last RTT: ${wikiLatencyMs}ms</p>
-          </div>
-        </section>
-      </div>
+          <form data-form="send-prompt" class="p-gutter-sm rounded bg-white/5 border border-dark-on-surface-variant/30 flex items-center justify-between gap-gutter-sm shadow-glass-subtle">
+            <div class="flex items-center gap-gutter-sm pl-gutter-xs flex-1 min-w-0">
+              <button type="button" data-nav="chat" aria-label="Attach workspace context" class="text-dark-on-surface-variant hover:text-dark-on-surface cursor-pointer shrink-0">${ICONS.paperclip}</button>
+              <input
+                id="prompt-input"
+                type="text"
+                value="${escapeHtml(ui.promptDraft)}"
+                placeholder="Ask about any topic (Wikipedia summary)..."
+                class="w-full bg-transparent font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:outline-none"
+              />
+            </div>
+            <button type="submit" ${isSending ? "disabled" : ""} class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-body text-label-lg font-medium border border-dark-primary hover:bg-dark-primary-container transition-colors cursor-pointer disabled:opacity-50 shrink-0">
+              ${isSending ? "Running" : "Run"}
+            </button>
+          </form>
+        </article>
 
-      <!-- Bottom full-width Generated Asset Gallery -->
-      <section class="lg:col-span-12 ${GLASS_CARD} p-gutter-md">
-        <div class="flex items-center justify-between mb-gutter-sm">
-          <h2 class="font-title text-title-md font-semibold">Generated Asset Gallery</h2>
-          <button data-nav="assets" class="font-label text-[11px] text-dark-secondary hover:text-dark-on-surface">OPEN LIBRARY (${state.assets.length}) →</button>
-        </div>
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-sm">
-          ${state.assets
-            .slice(0, 6)
-            .map(
-              (a) => `<button data-open-asset="${a.id}" class="group rounded-sm overflow-hidden bg-dark-surface-container-high/60 text-left hover:ring-2 hover:ring-dark-primary transition">
-                <div class="aspect-square overflow-hidden">${renderSafeImg(a.imageUrl, a.title, "w-full h-full object-cover group-hover:scale-105 transition duration-300", "ASSET")}</div>
-                <div class="p-2">
-                  <div class="text-body-md font-medium truncate">${escapeHtml(a.shortTitle)}</div>
-                  <div class="font-label text-[10px] text-dark-on-surface-variant">${escapeHtml(a.ageLabel)}</div>
+        <!-- MIDDLE COLUMN (3 cols): Recent Activity + Quick Tools + User Metrics -->
+        <div class="col-span-12 lg:col-span-3 flex flex-col gap-gutter-md">
+          <!-- Recent Activity / Task List -->
+          <article class="${GLASS_CARD} p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+              <h2 class="font-title text-title-md font-semibold text-dark-on-surface truncate">Recent Activity / Task List</h2>
+            </header>
+            <div class="flex flex-col gap-gutter-sm">
+              ${recentTasks
+                .map(
+                  (task) => `<button data-open-task="${task.id}" class="text-left cursor-pointer">
+                    <div class="${GLASS_WELL} flex flex-col gap-gutter-xs hover:bg-white/10">
+                      <div class="flex items-center justify-between gap-gutter-xs">
+                        <span class="font-label text-label-sm text-dark-tertiary tabular-nums">${escapeHtml(task.status)} · ${escapeHtml(task.completedMetric || `${task.progress}%`)}</span>
+                        <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">${escapeHtml(task.durationLabel)}</span>
+                      </div>
+                      <span class="font-body text-body-md text-dark-on-surface truncate">${escapeHtml(task.title)}</span>
+                    </div>
+                  </button>`
+                )
+                .join("")}
+            </div>
+          </article>
+
+          <!-- Quick Tools -->
+          <article class="${GLASS_CARD} p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+              <h2 class="font-title text-title-md font-semibold text-dark-on-surface truncate">Quick Tools</h2>
+            </header>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <button data-nav="chat" class="text-left cursor-pointer">
+                <div class="${GLASS_WELL} h-20 flex flex-col justify-between hover:bg-white/10">
+                  <span class="text-dark-secondary">${ICONS.fileText}</span>
+                  <span class="font-label text-label-sm text-dark-on-surface">Prompt Studio</span>
                 </div>
-              </button>`
-            )
-            .join("")}
+              </button>
+              <button data-nav="chat" class="text-left cursor-pointer">
+                <div class="${GLASS_WELL} h-20 flex flex-col justify-between hover:bg-white/10">
+                  <span class="text-dark-secondary">${ICONS.code2}</span>
+                  <span class="font-label text-label-sm text-dark-on-surface">Code Diff</span>
+                </div>
+              </button>
+              <button data-nav="assets" class="text-left cursor-pointer">
+                <div class="${GLASS_WELL} h-20 flex flex-col justify-between hover:bg-white/10">
+                  <span class="text-dark-secondary">${ICONS.images}</span>
+                  <span class="font-label text-label-sm text-dark-on-surface">Asset Gen</span>
+                </div>
+              </button>
+              <button data-nav="analytics" class="text-left cursor-pointer">
+                <div class="${GLASS_WELL} h-20 flex flex-col justify-between hover:bg-white/10">
+                  <span class="text-dark-secondary">${ICONS.braces}</span>
+                  <span class="font-label text-label-sm text-dark-on-surface">JSON Schema</span>
+                </div>
+              </button>
+            </div>
+          </article>
+
+          <!-- User Metrics -->
+          <article class="${GLASS_CARD} p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+              <h2 class="font-title text-title-md font-semibold text-dark-on-surface truncate">User Metrics</h2>
+            </header>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="${GLASS_WELL} flex items-center justify-between">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">TOKENS</span>
+                <span class="font-title text-title-md text-dark-on-surface tabular-nums">1,420</span>
+              </div>
+              <div class="${GLASS_WELL} flex items-center justify-between">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">VELOCITY</span>
+                <span class="font-title text-title-md text-dark-on-surface tabular-nums">84.5%</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-5 gap-gutter-xs items-end h-14 pt-gutter-xs" aria-hidden="true">
+              ${histogramHeights
+                .map(
+                  (h, i) =>
+                    `<div class="${h} rounded-sm ${i === 2 ? "bg-dark-primary" : i % 2 === 0 ? "bg-dark-tertiary" : "bg-dark-secondary"}"></div>`
+                )
+                .join("")}
+            </div>
+          </article>
+        </div>
+
+        <!-- RIGHT COLUMN (3 cols): System Status + Generated Asset Gallery -->
+        <div class="col-span-12 lg:col-span-3 flex flex-col gap-gutter-md">
+          <!-- System Status -->
+          <article class="${GLASS_CARD} p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+              <h2 class="font-title text-title-md font-semibold text-dark-on-surface truncate">System Status</h2>
+            </header>
+            <div class="flex flex-col items-center justify-center gap-gutter-sm py-gutter-sm">
+              <div class="w-24 h-24 rounded-full bg-white border-4 border-dark-primary flex items-center justify-center">
+                <span class="font-title text-title-md font-semibold text-dark-inverse-on-surface tabular-nums">99%</span>
+              </div>
+              <span class="font-label text-label-sm text-dark-on-surface tabular-nums">LATENCY: ${wikiLatencyMs}ms</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-dark-on-surface">NODE CLUSTER</span>
+                <span class="font-label text-label-sm text-dark-on-surface">READY</span>
+              </div>
+              <div class="h-2 w-full rounded-full bg-white overflow-hidden">
+                <div class="h-full w-4/5 bg-dark-primary rounded-full"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Generated Asset Gallery -->
+          <article class="${GLASS_CARD} p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+              <h2 class="font-title text-title-md font-semibold text-dark-on-surface truncate">Generated Asset Gallery</h2>
+              <button data-nav="assets" class="font-label text-label-sm text-dark-on-surface hover:text-dark-secondary transition-colors cursor-pointer shrink-0">ALL (${state.assets.length})</button>
+            </header>
+
+            <div class="flex-1 flex flex-col gap-gutter-sm">
+              ${
+                featuredAsset
+                  ? `<button data-open-asset="${featuredAsset.id}" class="text-left cursor-pointer">
+                      <div class="${GLASS_WELL} flex flex-col gap-gutter-xs hover:bg-white/10">
+                        <div class="h-28 w-full rounded-sm overflow-hidden border border-dark-on-surface-variant/30 bg-dark-background/60">
+                          ${renderSafeImg(featuredAsset.imageUrl, featuredAsset.title, "w-full h-full object-cover", featuredAsset.shortTitle)}
+                        </div>
+                        <span class="font-title text-title-md text-dark-on-surface truncate">${escapeHtml(featuredAsset.title)}</span>
+                        <span class="font-label text-label-sm text-dark-on-surface tabular-nums">${escapeHtml(featuredAsset.dimensions.replace(/\s+/g, ""))} · ${escapeHtml(featuredAsset.ageLabel)}</span>
+                      </div>
+                    </button>`
+                  : ""
+              }
+
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                ${smallPair
+                  .map(
+                    (asset) => `<button data-open-asset="${asset.id}" class="text-left cursor-pointer min-w-0">
+                      <div class="${GLASS_WELL} p-gutter-xs flex flex-col gap-gutter-xs hover:bg-white/10">
+                        <div class="h-16 w-full rounded-sm overflow-hidden border border-dark-on-surface-variant/30 bg-dark-background/60">
+                          ${renderSafeImg(asset.imageUrl, asset.title, "w-full h-full object-cover", asset.shortTitle)}
+                        </div>
+                        <span class="font-label text-label-sm text-dark-on-surface truncate">${escapeHtml(asset.shortTitle)}</span>
+                      </div>
+                    </button>`
+                  )
+                  .join("")}
+              </div>
+
+              ${listPair
+                .map(
+                  (asset) => `<button data-open-asset="${asset.id}" class="text-left cursor-pointer">
+                    <div class="${GLASS_WELL} p-gutter-xs flex items-center gap-gutter-sm hover:bg-white/10">
+                      <div class="w-10 h-10 rounded-sm overflow-hidden shrink-0 border border-dark-on-surface-variant/30">
+                        ${renderSafeImg(asset.imageUrl, asset.title, "w-10 h-10 object-cover", "IMG")}
+                      </div>
+                      <div class="flex-1 flex flex-col min-w-0">
+                        <span class="font-body text-body-md text-dark-on-surface truncate">${escapeHtml(asset.shortTitle)}</span>
+                        <span class="font-label text-label-sm text-dark-on-surface tabular-nums truncate">${escapeHtml(asset.dimensions.replace(/\s+/g, ""))} · ${escapeHtml(asset.ageLabel)}</span>
+                      </div>
+                    </div>
+                  </button>`
+                )
+                .join("")}
+            </div>
+          </article>
         </div>
       </section>
     </div>
@@ -1594,9 +1655,9 @@ function render() {
     }
 
     app.innerHTML = `
-      <div class="min-h-screen flex flex-col md:flex-row gap-gutter-md p-3.5 sm:p-5 md:p-page-margin pb-24 md:pb-page-margin max-w-[1600px] mx-auto overflow-x-hidden">
+      <div class="min-h-screen flex flex-col md:flex-row bg-gradient-to-tr from-dark-background via-dark-surface-container to-dark-surface-bright text-dark-on-surface overflow-x-hidden">
         ${renderNavRail()}
-        <main class="flex-1 min-w-0">${viewHtml}</main>
+        <main class="flex-1 min-w-0 p-3.5 sm:p-5 md:p-page-margin pb-24 md:pb-page-margin flex flex-col">${viewHtml}</main>
       </div>
     `;
   }
@@ -1679,8 +1740,9 @@ document.addEventListener("click", (e) => {
     if (key === "memory") state.chatControls.memory = !state.chatControls.memory;
     if (key === "streaming") state.settings.streamingEnabled = !state.settings.streamingEnabled;
     if (key === "mode") {
-      const order = ["FAST", "PRO", "DEEP"];
-      const next = order[(order.indexOf(state.chatControls.mode) + 1) % order.length];
+      const order = ["SYNTHESIS", "REFACTOR", "PLAN", "ANALYZE"];
+      const current = state.chatControls.mode === "PRO" ? "SYNTHESIS" : state.chatControls.mode;
+      const next = order[(order.indexOf(current) + 1) % order.length];
       state.chatControls.mode = next;
     }
     saveState();
