@@ -1484,11 +1484,11 @@ function renderAssetsView() {
           ${
             filteredAssets.length === 0
               ? `<div class="py-12 text-center font-body text-body-md text-dark-on-surface-variant">No assets match your search or tag filter.</div>`
-              : `<div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm sm:gap-gutter-md">
+              : `<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-gutter-sm">
                   ${filteredAssets
                     .map((asset) => {
                       const isSelected = selectedAsset?.id === asset.id;
-                      return `<button data-select-asset="${asset.id}" class="text-left p-2 sm:p-gutter-sm rounded flex flex-col gap-gutter-xs sm:gap-gutter-sm shadow-glass-subtle cursor-pointer transition-colors min-w-0 ${
+                      return `<button data-select-asset="${asset.id}" title="${escapeHtml(asset.title)}" class="text-left p-1.5 sm:p-2 rounded flex flex-col gap-1.5 shadow-glass-subtle cursor-pointer transition-colors min-w-0 ${
                         isSelected
                           ? "border-2 border-dark-primary bg-dark-primary/15"
                           : "border border-dark-on-surface-variant/30 bg-dark-on-surface/5 hover:border-dark-outline"
@@ -1496,9 +1496,9 @@ function renderAssetsView() {
                         <div class="aspect-square w-full overflow-hidden rounded-sm bg-dark-background/60">
                           ${renderSafeImg(asset.imageUrl, asset.title, "w-full h-full object-cover", asset.shortTitle)}
                         </div>
-                        <div class="flex flex-col gap-gutter-xs min-w-0">
-                          <span class="font-body text-label-lg font-medium text-dark-on-surface truncate">${escapeHtml(asset.title)}</span>
-                          <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums truncate">${escapeHtml(asset.dimensions.replace(/\s+/g, ""))} · ${escapeHtml(asset.ageLabel)}</span>
+                        <div class="flex flex-col gap-0.5 min-w-0">
+                          <span class="font-body text-xs font-medium text-dark-on-surface truncate">${escapeHtml(asset.title)}</span>
+                          <span class="font-label text-[10px] text-dark-on-surface-variant tabular-nums truncate">${escapeHtml(asset.ageLabel)}</span>
                         </div>
                       </button>`;
                     })
