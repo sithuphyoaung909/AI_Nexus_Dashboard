@@ -1488,12 +1488,14 @@ function renderAssetsView() {
                   ${filteredAssets
                     .map((asset) => {
                       const isSelected = selectedAsset?.id === asset.id;
-                      return `<button data-select-asset="${asset.id}" class="text-left p-2 sm:p-gutter-sm rounded flex flex-col gap-gutter-xs sm:gap-gutter-sm shadow-glass-subtle cursor-pointer transition-colors ${
+                      return `<button data-select-asset="${asset.id}" class="text-left p-2 sm:p-gutter-sm rounded flex flex-col gap-gutter-xs sm:gap-gutter-sm shadow-glass-subtle cursor-pointer transition-colors min-w-0 ${
                         isSelected
                           ? "border-2 border-dark-primary bg-dark-primary/15"
                           : "border border-dark-on-surface-variant/30 bg-dark-on-surface/5 hover:border-dark-outline"
                       }">
-                        ${renderSafeImg(asset.imageUrl, asset.title, "h-28 sm:h-36 w-full rounded-sm object-cover", asset.shortTitle)}
+                        <div class="aspect-square w-full overflow-hidden rounded-sm bg-dark-background/60">
+                          ${renderSafeImg(asset.imageUrl, asset.title, "w-full h-full object-cover", asset.shortTitle)}
+                        </div>
                         <div class="flex flex-col gap-gutter-xs min-w-0">
                           <span class="font-body text-label-lg font-medium text-dark-on-surface truncate">${escapeHtml(asset.title)}</span>
                           <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums truncate">${escapeHtml(asset.dimensions.replace(/\s+/g, ""))} · ${escapeHtml(asset.ageLabel)}</span>
@@ -1528,7 +1530,9 @@ function renderAssetsView() {
                 ${renderSectionHeader("Asset Inspector", "", renderLabelBadge("SELECTED", true))}
 
                 <div class="flex flex-col gap-gutter-sm">
-                  ${renderSafeImg(selectedAsset.imageUrl, selectedAsset.title, "h-48 w-full rounded object-cover border border-dark-on-surface-variant/30", selectedAsset.title)}
+                  <div class="aspect-square w-full overflow-hidden rounded border border-dark-on-surface-variant/30 bg-dark-background/60">
+                    ${renderSafeImg(selectedAsset.imageUrl, selectedAsset.title, "w-full h-full object-cover", selectedAsset.title)}
+                  </div>
 
                   <div class="flex flex-col gap-gutter-sm">
                     <div class="${GLASS_WELL} flex items-center justify-between gap-2">
