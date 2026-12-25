@@ -75,15 +75,51 @@ const ICONS = {
   code2: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>',
   braces: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"/><path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/></svg>',
   sliders: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>',
+  slidersSm: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>',
+  activity: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg>',
+  activitySm: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg>',
+  listChecks: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg>',
+  listChecksSm: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg>',
+  square: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/></svg>',
+  checkCircle: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>',
+  monitor: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>',
+  arrowRight: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>',
+  keyRound: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg>',
 };
 
 // Reusable Glass Card & Well classes (matches live preview GlassUI.tsx tokens 1:1)
 const GLASS_CARD =
-  "glass-surface bg-white/5 border border-dark-on-surface-variant/30 rounded-md shadow-glass-card backdrop-blur-2xl";
+  "glass-surface bg-dark-on-surface/5 border border-dark-on-surface-variant/30 rounded-md shadow-glass-card backdrop-blur-2xl";
 const GLASS_WELL =
-  "glass-surface bg-white/5 border border-dark-on-surface-variant/30 rounded p-gutter-sm shadow-glass-subtle transition-colors duration-150";
+  "glass-surface bg-dark-on-surface/5 border border-dark-on-surface-variant/30 rounded p-gutter-sm shadow-glass-subtle transition-colors duration-150";
+const GLASS_WELL_ACTIVE =
+  "glass-surface bg-dark-primary/20 border border-dark-primary/50 rounded p-gutter-sm shadow-glass-subtle transition-colors duration-150";
 const GLASS_SUBTLE =
   "glass-surface bg-dark-background/50 border border-dark-on-surface-variant/40 backdrop-blur-md rounded shadow-glass-subtle";
+const BTN_PRIMARY =
+  "inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-body text-label-lg font-medium border border-dark-primary hover:bg-dark-primary-container transition-colors duration-150 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed whitespace-nowrap shrink-0";
+const BTN_SECONDARY =
+  "inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high/80 text-dark-on-surface font-body text-label-lg font-medium border border-dark-outline-variant hover:border-dark-outline transition-colors duration-150 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed whitespace-nowrap shrink-0";
+
+function renderSectionHeader(title, iconHtml = "", rightHtml = "") {
+  return `
+    <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        ${iconHtml}
+        <h2 class="font-title text-title-md font-semibold text-dark-on-surface truncate">${escapeHtml(title)}</h2>
+      </div>
+      ${rightHtml ? `<div class="flex items-center gap-gutter-xs shrink-0">${rightHtml}</div>` : ""}
+    </header>
+  `;
+}
+
+function renderLabelBadge(text, active = false, extraClass = "") {
+  return `<span class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-sm whitespace-nowrap shrink-0 ${
+    active
+      ? "text-dark-on-surface bg-dark-primary/20 border border-dark-primary/50"
+      : "text-dark-on-surface-variant bg-dark-on-surface/5 border border-dark-on-surface-variant/30"
+  } ${extraClass}">${escapeHtml(text)}</span>`;
+}
 
 // --- Global App State ---
 let seedData = null;
@@ -102,17 +138,24 @@ const ui = {
   newTaskTitle: "",
   newTaskPriority: "HIGH",
   assetFilter: "ALL",
-  assetTag: "ALL",
+  assetTag: null,
   assetSearch: "",
+  settingsSearch: "",
+  profileSearch: "",
+  editingWorkspaceName: false,
+  draftWorkspaceName: "",
   analyticsRange: "7D",
   selectedBarIdx: 3,
+  usWestMs: 38,
+  euCentralMs: 54,
+  pinging: false,
   showAddContextForm: false,
   newCtxName: "",
   newCtxContent: "",
   editingProfile: false,
   showPassword: false,
   signInEmail: "alex@ainexus.studio",
-  signInPassword: "••••••••••••",
+  signInPassword: "nexus-studio-demo",
   commandOpen: false,
   commandQuery: "",
   dialog: null, // { type: 'purge' | 'billing' }
@@ -139,11 +182,11 @@ function buildInitialState(seed) {
     settings: structuredClone(seed.settings),
     chatControls: {
       ctxAttached: true,
-      mode: "PRO",
+      mode: "SYNTHESIS",
       memory: true,
-      temperature: 0.4,
-      maxTokens: 2048,
-      outputTarget: "HTML",
+      temperature: 0.75,
+      maxTokens: 4096,
+      outputTarget: "TSX",
     },
   };
 }
@@ -157,16 +200,60 @@ function saveState() {
   }
 }
 
+function isStaleImageUrl(url) {
+  return typeof url === "string" && url.includes("lh3.googleusercontent.com/aida/");
+}
+
 function loadSavedState(seed) {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return buildInitialState(seed);
     const parsed = JSON.parse(raw);
+
+    const seedAssetUrlById = new Map((seed.assets || []).map((a) => [a.id, a.imageUrl]));
+    const seedMsgUrlById = new Map();
+    for (const t of seed.threads || []) {
+      for (const m of t.messages || []) {
+        if (m.artifact?.imageUrl) {
+          seedMsgUrlById.set(m.id, m.artifact.imageUrl);
+        }
+      }
+    }
+
+    const base = buildInitialState(seed);
+    const rawAssets = Array.isArray(parsed.assets) ? parsed.assets : base.assets;
+    const migratedAssets = rawAssets.map((asset) =>
+      isStaleImageUrl(asset?.imageUrl)
+        ? { ...asset, imageUrl: seedAssetUrlById.get(asset.id) || "" }
+        : asset
+    );
+
+    const rawThreads = Array.isArray(parsed.threads) ? parsed.threads : base.threads;
+    const migratedThreads = rawThreads.map((thread) => ({
+      ...thread,
+      messages: (thread.messages || []).map((msg) => {
+        if (msg?.artifact && isStaleImageUrl(msg.artifact.imageUrl)) {
+          const replacement =
+            seedMsgUrlById.get(msg.id) ||
+            (msg.artifact.assetId ? seedAssetUrlById.get(msg.artifact.assetId) : undefined);
+          return { ...msg, artifact: { ...msg.artifact, imageUrl: replacement } };
+        }
+        return msg;
+      }),
+    }));
+
+    const mergedProfile = { ...seed.profile, ...(parsed.profile || {}) };
+    if (isStaleImageUrl(mergedProfile.avatarUrl)) {
+      mergedProfile.avatarUrl = seed.profile.avatarUrl;
+    }
+
     return {
-      ...buildInitialState(seed),
+      ...base,
       ...parsed,
+      assets: migratedAssets,
+      threads: migratedThreads,
       settings: { ...seed.settings, ...(parsed.settings || {}) },
-      profile: { ...seed.profile, ...(parsed.profile || {}) },
+      profile: mergedProfile,
     };
   } catch {
     return buildInitialState(seed);
@@ -456,9 +543,9 @@ function renderNavRail() {
   const items = [
     { id: "dashboard", label: "Dashboard Grid", shortLabel: "Home", icon: "grid" },
     { id: "chat", label: "AI Chat", shortLabel: "Chat", icon: "chat" },
-    { id: "tasks", label: "Task Queue", shortLabel: "Tasks", icon: "checkSquare" },
+    { id: "tasks", label: "Task Queue", shortLabel: "Tasks", icon: "listChecks" },
     { id: "assets", label: "Asset Library", shortLabel: "Assets", icon: "images" },
-    { id: "analytics", label: "Analytics", shortLabel: "Metrics", icon: "chart" },
+    { id: "analytics", label: "Analytics", shortLabel: "Metrics", icon: "activity" },
   ];
 
   return `
@@ -516,7 +603,8 @@ function renderNavRail() {
   `;
 }
 
-function renderHeader(title, _subtitle, rightHtml = "") {
+function renderHeader(title, searchPlaceholder = "Command slot...", searchOpts = null) {
+  const hasSearch = Boolean(searchOpts && searchOpts.id);
   return `
     <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-sm md:gap-gutter-md pb-gutter-sm md:pb-gutter-md mb-gutter-md md:mb-gutter-lg border-b border-dark-on-surface-variant/30">
       <div class="flex items-center justify-between gap-gutter-sm min-w-0">
@@ -525,21 +613,41 @@ function renderHeader(title, _subtitle, rightHtml = "") {
           <h1 class="font-headline text-[19px] leading-tight sm:text-headline-lg font-semibold text-dark-on-surface truncate">${escapeHtml(title)}</h1>
         </div>
         <div class="flex md:hidden items-center gap-1.5 shrink-0">
-          <button data-action="open-command" aria-label="Open search" class="w-9 h-9 rounded bg-dark-background/60 border border-dark-on-surface-variant/30 text-dark-on-surface flex items-center justify-center active:scale-95">${ICONS.search}</button>
+          ${
+            !hasSearch
+              ? `<button data-action="open-command" aria-label="Open search" class="w-9 h-9 rounded bg-dark-background/60 border border-dark-on-surface-variant/30 text-dark-on-surface flex items-center justify-center active:scale-95">${ICONS.search}</button>`
+              : ""
+          }
           <button data-nav="settings" aria-label="Settings" class="w-9 h-9 rounded border flex items-center justify-center active:scale-95 ${state.route === "settings" ? "bg-dark-primary border-dark-secondary text-dark-on-primary" : "bg-dark-background/60 border-dark-on-surface-variant/30 text-dark-on-surface-variant"}">${ICONS.sliders}</button>
-          <button data-nav="profile" aria-label="User Profile" class="w-9 h-9 rounded-full border flex items-center justify-center active:scale-95 ${state.route === "profile" ? "bg-dark-primary border-dark-secondary text-dark-on-primary" : "bg-white/15 border-dark-on-surface-variant/30 text-dark-on-surface-variant"}">${ICONS.user}</button>
+          <button data-nav="profile" aria-label="User Profile" class="w-9 h-9 rounded-full border flex items-center justify-center active:scale-95 ${state.route === "profile" ? "bg-dark-primary border-dark-secondary text-dark-on-primary" : "bg-dark-on-surface/15 border-dark-on-surface-variant/30 text-dark-on-surface-variant"}">${ICONS.user}</button>
         </div>
       </div>
 
-      <div class="hidden md:flex items-center gap-gutter-sm shrink-0">
-        ${rightHtml}
-        <button data-action="open-command" class="w-56 px-gutter-md py-gutter-sm rounded bg-dark-background/50 backdrop-blur-md border border-dark-on-surface-variant/40 hover:border-dark-outline flex items-center justify-between gap-gutter-sm shadow-glass-subtle cursor-pointer transition-colors">
-          <span class="flex items-center gap-gutter-sm min-w-0">
-            ${ICONS.search}
-            <span class="font-body text-body-md text-dark-on-surface truncate">Command slot...</span>
-          </span>
-          <span class="font-label text-label-sm text-dark-on-surface px-gutter-xs rounded-sm bg-dark-background/60 border border-dark-on-surface-variant/30 shrink-0">⌘K</span>
-        </button>
+      <div class="${hasSearch ? "flex" : "hidden md:flex"} items-center gap-gutter-sm w-full md:w-auto shrink-0">
+        ${
+          hasSearch
+            ? `<div class="w-full md:w-60 px-gutter-md py-2 md:py-gutter-sm rounded bg-dark-background/50 backdrop-blur-md border border-dark-on-surface-variant/40 focus-within:border-dark-outline flex items-center justify-between gap-gutter-sm shadow-glass-subtle transition-colors">
+                <div class="flex items-center gap-gutter-sm flex-1 min-w-0">
+                  <span class="text-dark-on-surface shrink-0">${ICONS.search}</span>
+                  <input
+                    id="${escapeHtml(searchOpts.id)}"
+                    type="text"
+                    value="${escapeHtml(searchOpts.value || "")}"
+                    placeholder="${escapeHtml(searchPlaceholder)}"
+                    aria-label="${escapeHtml(searchPlaceholder)}"
+                    class="w-full bg-transparent font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:outline-none"
+                  />
+                </div>
+                <button data-action="open-command" aria-label="Open command palette" class="hidden sm:inline-flex font-label text-label-sm text-dark-on-surface px-gutter-xs rounded-sm bg-dark-background/60 border border-dark-on-surface-variant/30 hover:border-dark-outline cursor-pointer shrink-0">⌘K</button>
+              </div>`
+            : `<button data-action="open-command" class="w-56 px-gutter-md py-gutter-sm rounded bg-dark-background/50 backdrop-blur-md border border-dark-on-surface-variant/40 hover:border-dark-outline flex items-center justify-between gap-gutter-sm shadow-glass-subtle cursor-pointer transition-colors">
+                <span class="flex items-center gap-gutter-sm min-w-0">
+                  <span class="text-dark-on-surface shrink-0">${ICONS.search}</span>
+                  <span class="font-body text-body-md text-dark-on-surface truncate">${escapeHtml(searchPlaceholder)}</span>
+                </span>
+                <span class="font-label text-label-sm text-dark-on-surface px-gutter-xs rounded-sm bg-dark-background/60 border border-dark-on-surface-variant/30 shrink-0">⌘K</span>
+              </button>`
+        }
       </div>
     </header>
   `;
@@ -547,14 +655,14 @@ function renderHeader(title, _subtitle, rightHtml = "") {
 
 // --- Shared Message / Artifact Renderer ---
 
-function renderMessageBubble(msg) {
+function renderMessageBubble(msg, expanded = false) {
+  const modeLabel =
+    state.chatControls.mode === "PRO" ? "SYNTHESIS" : state.chatControls.mode;
+
   if (msg.role === "user") {
     return `
-      <div class="p-3 sm:p-gutter-md rounded bg-dark-primary/20 border border-dark-primary/50 flex flex-col gap-gutter-xs self-end w-[92%] sm:w-11/12 lg:w-4/5 shadow-glass-subtle backdrop-blur-xl">
-        <div class="flex items-center justify-between gap-gutter-sm">
-          <span class="font-label text-label-sm text-dark-tertiary">YOU · ${escapeHtml(msg.timestamp)}</span>
-          <span class="text-dark-tertiary w-4 h-4 flex items-center justify-center">${ICONS.user}</span>
-        </div>
+      <div class="p-3 sm:p-gutter-md rounded bg-dark-primary/20 border border-dark-primary/50 flex flex-col gap-gutter-xs self-end ${expanded ? "w-[92%] sm:w-4/5" : "w-[92%] sm:w-11/12 lg:w-4/5"} shadow-glass-subtle backdrop-blur-xl">
+        <span class="font-label text-label-sm text-dark-on-surface-variant">YOU · ${escapeHtml(msg.timestamp)}</span>
         <p class="font-body text-body-md text-dark-on-surface whitespace-pre-wrap">${escapeHtml(msg.text)}</p>
       </div>
     `;
@@ -565,44 +673,91 @@ function renderMessageBubble(msg) {
     const a = msg.artifact;
     const isWiki = a.type === "wiki";
     const isCode = a.type === "code";
-    const actionBtn = a.externalUrl
-      ? `<a href="${escapeHtml(a.externalUrl)}" target="_blank" rel="noopener noreferrer" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm shrink-0 transition-colors bg-dark-primary text-dark-on-primary hover:bg-dark-primary-container">${escapeHtml(a.actionLabel || "READ WIKI")}</a>`
-      : a.targetRoute
-      ? `<button data-nav="${escapeHtml(a.targetRoute)}" ${a.assetId ? `data-select-asset="${escapeHtml(a.assetId)}"` : ""} class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm shrink-0 transition-colors cursor-pointer ${
-          isCode
-            ? "bg-dark-primary text-dark-on-primary hover:bg-dark-primary-container"
-            : "bg-white/15 border border-dark-on-surface-variant/30 text-dark-on-surface hover:bg-white/25"
-        }">${escapeHtml(a.actionLabel || "OPEN")}</button>`
-      : "";
-
-    artifactHtml = `
-      <div class="p-gutter-sm rounded-sm bg-dark-background/60 border border-dark-on-surface-variant/30 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-sm">
-        <div class="flex items-center gap-gutter-sm min-w-0">
-          ${
-            isCode
-              ? `<span class="text-dark-secondary shrink-0">${ICONS.code2}</span>`
-              : a.imageUrl
-              ? `<div class="w-10 h-10 rounded-sm overflow-hidden shrink-0 border border-dark-on-surface-variant/30">${renderSafeImg(a.imageUrl, a.title, "w-10 h-10 object-cover", isWiki ? "WIKI" : "ORB")}</div>`
-              : `<div class="w-10 h-10 rounded-sm bg-dark-primary/15 text-dark-secondary flex items-center justify-center shrink-0">${isWiki ? ICONS.book : ICONS.sparkles}</div>`
-          }
-          <div class="flex flex-col min-w-0">
-            <span class="font-title text-title-md text-dark-on-surface truncate">${escapeHtml(a.title)}</span>
-            <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums truncate">${escapeHtml(a.subtitle || "")}</span>
+    if (isWiki && a.externalUrl) {
+      artifactHtml = `
+        <div class="p-gutter-sm rounded-sm bg-dark-background/60 border border-dark-on-surface-variant/30 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            ${
+              a.imageUrl
+                ? renderSafeImg(a.imageUrl, a.title, "w-14 h-14 rounded-sm object-cover shrink-0 border border-dark-on-surface-variant/30", "WIKI")
+                : ""
+            }
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <span class="font-body text-label-lg font-medium text-dark-on-surface truncate">${escapeHtml(a.title)}</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant truncate">${escapeHtml(a.subtitle || "")}</span>
+            </div>
           </div>
+          <a href="${escapeHtml(a.externalUrl)}" target="_blank" rel="noopener noreferrer" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm shrink-0 transition-colors bg-dark-primary text-dark-on-primary hover:bg-dark-primary-container text-center">${escapeHtml(a.actionLabel || "READ WIKI")}</a>
         </div>
-        ${actionBtn}
-      </div>
-    `;
+      `;
+    } else if (isCode) {
+      artifactHtml = `
+        <button data-nav="assets" ${a.assetId ? `data-select-asset="${escapeHtml(a.assetId)}"` : ""} class="p-gutter-sm rounded-sm bg-dark-background/60 border border-dark-on-surface-variant/30 flex items-center gap-gutter-md text-left hover:border-dark-outline cursor-pointer transition-colors w-full">
+          ${renderSafeImg(a.imageUrl || "", a.title, "w-16 h-16 rounded-sm object-cover shrink-0 border border-dark-on-surface-variant/30", "CODE")}
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <span class="font-body text-label-lg font-medium text-dark-on-surface truncate">${escapeHtml(a.title)}</span>
+            <span class="font-label text-label-sm text-dark-on-surface-variant">${escapeHtml(a.subtitle || "")}</span>
+          </div>
+        </button>
+      `;
+    } else {
+      const actionBtn = a.targetRoute
+        ? `<button data-nav="${escapeHtml(a.targetRoute)}" ${a.assetId ? `data-select-asset="${escapeHtml(a.assetId)}"` : ""} class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm shrink-0 transition-colors cursor-pointer bg-dark-on-surface/15 border border-dark-on-surface-variant/30 text-dark-on-surface hover:bg-dark-on-surface/25">${escapeHtml(a.actionLabel || "OPEN")}</button>`
+        : "";
+      artifactHtml = `
+        <div class="p-gutter-sm rounded-sm bg-dark-background/60 border border-dark-on-surface-variant/30 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            ${
+              a.imageUrl
+                ? `<div class="w-10 h-10 rounded-sm overflow-hidden shrink-0 border border-dark-on-surface-variant/30">${renderSafeImg(a.imageUrl, a.title, "w-10 h-10 object-cover", "ORB")}</div>`
+                : `<div class="w-10 h-10 rounded-sm bg-dark-primary/15 text-dark-secondary flex items-center justify-center shrink-0">${ICONS.sparkles}</div>`
+            }
+            <div class="flex flex-col min-w-0">
+              <span class="font-title text-title-md text-dark-on-surface truncate">${escapeHtml(a.title)}</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums truncate">${escapeHtml(a.subtitle || "")}</span>
+            </div>
+          </div>
+          ${actionBtn}
+        </div>
+      `;
+    }
   }
 
+  const snippetHtml =
+    expanded && msg.artifact?.snippetLines?.length
+      ? `<div class="p-gutter-sm rounded-sm bg-dark-background/70 border border-dark-on-surface-variant/30 flex flex-col gap-gutter-xs">
+          ${msg.artifact.snippetLines
+            .map(
+              (line, i) =>
+                `<span class="font-label text-label-sm ${i === 0 ? "text-dark-tertiary" : "text-dark-on-surface-variant"}">${escapeHtml(line)}</span>`
+            )
+            .join("")}
+        </div>`
+      : "";
+
+  const copyPayload = msg.artifact?.snippetLines?.join("\n") || msg.text || "";
+  const actionsHtml =
+    expanded && !msg.error && msg.text
+      ? `<div class="flex flex-wrap items-center gap-gutter-xs">
+          <button data-copy="${escapeHtml(copyPayload)}" class="font-label text-label-sm text-dark-on-surface px-gutter-sm py-gutter-xs rounded-sm bg-dark-on-surface/10 border border-dark-on-surface-variant/30 hover:border-dark-outline cursor-pointer transition-colors">COPY SNIPPET</button>
+          <button data-action="sync-workspace" class="font-label text-label-sm text-dark-on-surface px-gutter-sm py-gutter-xs rounded-sm bg-dark-primary/20 border border-dark-primary/50 hover:bg-dark-primary/30 cursor-pointer transition-colors">SYNC TO WORKSPACE</button>
+        </div>`
+      : "";
+
   return `
-    <div class="p-3 sm:p-gutter-md rounded border flex flex-col gap-gutter-sm w-full sm:w-11/12 shadow-glass-subtle backdrop-blur-xl bg-white/5 border-dark-on-surface-variant/30">
-      <div class="flex items-center justify-between gap-gutter-sm">
-        <span class="font-label text-label-sm text-dark-secondary truncate">${escapeHtml(msg.tag || "AI NEXUS · SYNTHESIS")}</span>
-        <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums shrink-0">${msg.latencyMs ? `${msg.latencyMs}ms` : isSending ? "…" : ""}</span>
+    <div class="p-3 sm:p-gutter-md rounded border flex flex-col gap-gutter-sm w-full sm:w-11/12 shadow-glass-subtle backdrop-blur-xl ${
+      msg.error
+        ? "bg-red-950/30 border-red-400/50"
+        : "bg-dark-on-surface/5 border-dark-on-surface-variant/30"
+    }">
+      <div class="flex items-center justify-between gap-2">
+        <span class="font-label text-label-sm text-dark-on-surface-variant truncate">${escapeHtml(msg.tag || `AI NEXUS · ${modeLabel}`)}</span>
+        <span class="font-label text-label-sm text-dark-secondary tabular-nums shrink-0">${msg.latencyMs ? `${msg.latencyMs}ms` : isSending ? "STREAMING" : "APPLIED"}</span>
       </div>
       <p class="font-body text-body-md text-dark-on-surface leading-relaxed whitespace-pre-wrap">${escapeHtml(msg.text)}</p>
       ${artifactHtml}
+      ${snippetHtml}
+      ${actionsHtml}
     </div>
   `;
 }
@@ -840,489 +995,769 @@ function renderDashboardView() {
 
 function renderChatView() {
   const activeThread = getActiveThread();
-  const filteredThreads = state.threads.filter((t) =>
-    t.title.toLowerCase().includes(ui.chatSearch.toLowerCase())
-  );
+  const modeLabel =
+    state.chatControls.mode === "PRO" ? "SYNTHESIS" : state.chatControls.mode;
 
   return `
-    ${renderHeader(
-      "AI Chat Workspace",
-      "Free Wikipedia Knowledge Engine · Zero API Key Required",
-      `<button data-action="new-thread" class="bg-dark-primary text-dark-on-primary font-label text-label-sm font-medium px-gutter-md py-gutter-sm rounded-md flex items-center gap-1.5 hover:opacity-90 transition">${ICONS.plus} New Thread</button>`
-    )}
+    <div class="flex flex-col">
+      ${renderHeader("AI Chat Workspace", "Command slot...")}
 
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
-      <!-- Left 3 cols: Thread History & Presets (shown below chat on mobile) -->
-      <aside class="order-2 lg:order-1 lg:col-span-3 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm max-h-[700px]">
-        <div class="flex items-center justify-between">
-          <h2 class="font-title text-title-md font-semibold">Thread History</h2>
-          <span class="font-label text-[11px] text-dark-on-surface-variant tabular-nums">${state.threads.length}</span>
-        </div>
-        <input id="chat-search-input" type="text" value="${escapeHtml(ui.chatSearch)}" placeholder="Filter threads..." class="bg-dark-surface-container-high/80 rounded-sm px-gutter-sm py-1.5 text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant/70 focus:outline-none focus:ring-1 focus:ring-dark-primary" />
-        <div class="flex-1 overflow-y-auto flex flex-col gap-gutter-xs pr-1">
-          ${filteredThreads
-            .map((t) => {
-              const active = t.id === activeThread?.id;
-              return `<div class="group flex items-center gap-1 rounded-sm p-gutter-sm transition cursor-pointer ${
-                active ? "bg-dark-primary/20 border border-dark-primary/40" : "bg-dark-surface-container-high/40 hover:bg-dark-surface-container-high"
-              }" data-select-thread="${t.id}">
-                <div class="min-w-0 flex-1">
-                  <div class="text-body-md font-medium truncate">${escapeHtml(t.title)}</div>
-                  <div class="font-label text-[10px] text-dark-on-surface-variant truncate">${escapeHtml(t.preview)}</div>
+      <!-- 12-Column Chat Bento Grid (3 / 6 / 3) — Chat shown first on mobile -->
+      <section aria-label="Chat Bento Grid Modules" class="grid grid-cols-12 gap-gutter-md items-start">
+        <!-- LEFT RAIL STACK (3 cols): Thread History + Prompt Presets + Active Engine -->
+        <div class="order-2 lg:order-1 col-span-12 lg:col-span-3 flex flex-col gap-gutter-md">
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+            ${renderSectionHeader("Thread History")}
+            <div class="flex flex-col gap-gutter-sm max-h-80 overflow-y-auto pr-0.5">
+              ${state.threads
+                .map((thread) => {
+                  const isActive = thread.id === activeThread?.id;
+                  return `<div class="group relative">
+                    <button data-select-thread="${thread.id}" class="w-full text-left cursor-pointer">
+                      <div class="${isActive ? GLASS_WELL_ACTIVE : GLASS_WELL} flex flex-col gap-gutter-xs hover:border-dark-outline">
+                        <div class="flex items-center justify-between gap-2">
+                          <span class="font-body text-label-lg font-medium text-dark-on-surface truncate">${escapeHtml(thread.title)}</span>
+                          <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums shrink-0">${escapeHtml(thread.updatedLabel)}</span>
+                        </div>
+                        <span class="font-body text-body-md text-dark-on-surface-variant truncate">${escapeHtml(thread.preview)}</span>
+                      </div>
+                    </button>
+                    ${
+                      state.threads.length > 1
+                        ? `<button data-delete-thread="${thread.id}" aria-label="Delete ${escapeHtml(thread.title)}" class="opacity-70 lg:opacity-0 lg:group-hover:opacity-100 absolute top-2 right-2 p-1 rounded bg-dark-background/80 text-dark-on-surface-variant hover:text-red-300 transition-opacity cursor-pointer">${ICONS.trash}</button>`
+                        : ""
+                    }
+                  </div>`;
+                })
+                .join("")}
+            </div>
+            <button data-action="new-thread" class="${BTN_SECONDARY} w-full">
+              ${ICONS.plus}
+              <span>New Thread</span>
+            </button>
+          </article>
+
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
+            ${renderSectionHeader("Prompt Presets")}
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <button data-preset-mode="SYNTHESIS" data-preset-text="What is quantum computing?" class="text-left cursor-pointer">
+                <div class="${modeLabel === "SYNTHESIS" ? GLASS_WELL_ACTIVE : GLASS_WELL} flex flex-col gap-gutter-xs hover:border-dark-outline">
+                  <span class="text-dark-on-surface">${ICONS.fileText}</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">QUANTUM</span>
                 </div>
-                <span class="font-label text-[10px] text-dark-on-surface-variant">${escapeHtml(t.updatedLabel)}</span>
-                ${
-                  state.threads.length > 1
-                    ? `<button data-delete-thread="${t.id}" title="Delete thread" class="opacity-70 lg:opacity-0 lg:group-hover:opacity-100 text-dark-on-surface-variant hover:text-red-400 p-0.5 transition">${ICONS.trash}</button>`
-                    : ""
-                }
-              </div>`;
-            })
-            .join("")}
+              </button>
+              <button data-preset-mode="REFACTOR" data-preset-text="Explain artificial intelligence" class="text-left cursor-pointer">
+                <div class="${modeLabel === "REFACTOR" ? GLASS_WELL_ACTIVE : GLASS_WELL} flex flex-col gap-gutter-xs hover:border-dark-outline">
+                  <span class="text-dark-on-surface">${ICONS.code2}</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">AI TOPIC</span>
+                </div>
+              </button>
+            </div>
+          </article>
+
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
+            ${renderSectionHeader(
+              "Active Engine",
+              "",
+              `<span class="font-label text-label-sm text-dark-secondary">FREE</span>`
+            )}
+            <div class="${GLASS_WELL} flex items-center justify-between">
+              <span class="font-body text-label-lg text-dark-on-surface">Wikipedia API</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">LIVE</span>
+            </div>
+          </article>
         </div>
-        <div class="pt-gutter-sm border-t border-white/10">
-          <div class="font-label text-[10px] uppercase tracking-wider text-dark-on-surface-variant mb-2">Prompt Presets</div>
-          <div class="flex gap-gutter-xs">
-            <button data-preset="Explain quantum computing" class="flex-1 font-label text-[11px] py-1.5 rounded-sm bg-dark-surface-container-high text-dark-secondary hover:bg-dark-primary/25 transition">QUANTUM</button>
-            <button data-preset="What is artificial intelligence?" class="flex-1 font-label text-[11px] py-1.5 rounded-sm bg-dark-surface-container-high text-dark-secondary hover:bg-dark-primary/25 transition">AI TOPIC</button>
+
+        <!-- CENTER FOCAL STREAM (6 cols): Main AI Chat / Prompt Interface -->
+        <article class="order-1 lg:order-2 col-span-12 lg:col-span-6 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+          ${renderSectionHeader(
+            "Main AI Chat / Prompt Interface",
+            `<span class="text-dark-on-surface shrink-0">${ICONS.terminal}</span>`,
+            renderLabelBadge(`SESSION #${activeThread?.sessionNumber || 42}`, true)
+          )}
+
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="font-label text-label-sm text-dark-on-surface px-gutter-sm py-gutter-xs rounded-full bg-dark-on-surface/15 border border-dark-on-surface-variant/30">
+              CTX: WORKSPACE (${state.contextSources.length})
+            </span>
+            <button data-toggle="mode" class="font-label text-label-sm text-dark-on-surface px-gutter-sm py-gutter-xs rounded-full bg-dark-on-surface/15 border border-dark-on-surface-variant/30 hover:border-dark-outline cursor-pointer transition-colors">
+              MODE: ${escapeHtml(modeLabel)}
+            </button>
+            <button data-toggle="memory" class="font-label text-label-sm text-dark-on-surface px-gutter-sm py-gutter-xs rounded-full bg-dark-on-surface/15 border border-dark-on-surface-variant/30 hover:border-dark-outline cursor-pointer transition-colors">
+              MEMORY: ${state.chatControls.memory ? "ON" : "OFF"}
+            </button>
           </div>
-        </div>
-      </aside>
 
-      <!-- Center 6 cols: Active Engine + Stream (first on mobile) -->
-      <section class="order-1 lg:order-2 lg:col-span-6 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm min-h-[420px] max-h-[70vh] lg:min-h-[580px] lg:max-h-[700px]">
-        <div class="flex items-center justify-between gap-2 pb-gutter-sm border-b border-white/10">
-          <div class="min-w-0">
-            <div class="font-title text-title-md font-semibold truncate">${escapeHtml(activeThread?.title || "Workspace Thread")}</div>
-            <div class="font-label text-[11px] text-dark-secondary truncate">Active Engine: Wikipedia API · FREE</div>
+          <div id="chat-scroll-area" class="flex flex-col gap-gutter-sm min-h-[280px] max-h-[55vh] lg:min-h-[420px] lg:max-h-[540px] overflow-y-auto pr-0.5 sm:pr-1">
+            ${
+              !activeThread?.messages?.length
+                ? `<div class="flex-1 flex flex-col items-center justify-center text-center gap-gutter-sm py-12 text-dark-on-surface-variant">
+                    <span class="text-dark-secondary">${ICONS.terminal}</span>
+                    <p class="font-title text-title-md text-dark-on-surface">Start a new synthesis session</p>
+                    <p class="font-body text-body-md max-w-sm">Ask AI Nexus to draft ${escapeHtml(state.chatControls.outputTarget)} components, audit latency, or organize design tokens using your linked context.</p>
+                  </div>`
+                : activeThread.messages.map((m) => renderMessageBubble(m, true)).join("")
+            }
           </div>
-          <span class="font-label text-[11px] text-dark-on-surface-variant bg-dark-surface-container-high px-2 py-1 rounded-sm tabular-nums shrink-0">RTT ${wikiLatencyMs}ms</span>
-        </div>
 
-        <div id="chat-scroll-area" class="flex-1 overflow-y-auto flex flex-col gap-gutter-sm pr-1">
-          ${(activeThread?.messages || []).map((m) => renderMessageBubble(m, false)).join("")}
-        </div>
+          <form data-form="send-prompt" class="p-gutter-sm rounded bg-dark-on-surface/5 border border-dark-on-surface-variant/30 flex items-center justify-between gap-gutter-sm shadow-glass-subtle">
+            <div class="flex items-center gap-gutter-sm pl-gutter-xs flex-1 min-w-0">
+              <button type="button" data-action="open-add-ctx" aria-label="Add context source" class="text-dark-on-surface-variant hover:text-dark-on-surface cursor-pointer shrink-0">${ICONS.paperclip}</button>
+              <input
+                id="prompt-input"
+                type="text"
+                value="${escapeHtml(ui.promptDraft)}"
+                placeholder="Ask about any topic (e.g. Quantum computing)..."
+                aria-label="Chat prompt input"
+                class="w-full bg-transparent font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:outline-none"
+              />
+            </div>
+            <button type="submit" ${isSending || !ui.promptDraft.trim() ? "disabled" : ""} id="chat-run-btn" class="${BTN_PRIMARY}">
+              ${isSending ? "Running" : "Run"}
+            </button>
+          </form>
+        </article>
 
-        <form data-form="send-prompt" class="flex items-center gap-gutter-xs bg-dark-surface-container-high/80 rounded-md p-2 border border-white/10">
-          <input id="prompt-input" type="text" value="${escapeHtml(ui.promptDraft)}" placeholder="Ask Wikipedia anything..." class="flex-1 min-w-0 bg-transparent px-gutter-sm py-1 text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant/70 focus:outline-none" />
-          <button type="submit" ${isSending ? "disabled" : ""} class="bg-dark-primary text-dark-on-primary px-gutter-md py-1.5 rounded-sm font-label text-label-sm font-medium flex items-center gap-1 hover:opacity-90 disabled:opacity-50 transition shrink-0">
-            ${ICONS.send} ${isSending ? "WAIT" : "SEND"}
-          </button>
-        </form>
+        <!-- RIGHT INSPECTOR STACK (3 cols): Context Sources + Model Parameters + Output Target -->
+        <div class="order-3 col-span-12 lg:col-span-3 flex flex-col gap-gutter-md">
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+            ${renderSectionHeader("Context Sources")}
+            <div class="flex flex-col gap-gutter-sm">
+              ${state.contextSources
+                .map(
+                  (src) => `<div class="${GLASS_WELL} flex items-center justify-between gap-2">
+                    <span class="font-body text-body-md text-dark-on-surface truncate">${escapeHtml(src.name)}</span>
+                    <div class="flex items-center gap-1 shrink-0">
+                      <span class="font-label text-label-sm text-dark-on-surface">${escapeHtml(src.status)}</span>
+                      <button data-remove-ctx="${src.id}" aria-label="Remove ${escapeHtml(src.name)}" class="text-dark-on-surface-variant hover:text-dark-on-surface cursor-pointer">${ICONS.x}</button>
+                    </div>
+                  </div>`
+                )
+                .join("")}
+
+              ${
+                ui.showAddContextForm
+                  ? `<form data-form="add-context" class="p-gutter-sm rounded bg-dark-background/70 border border-dark-outline/60 flex flex-col gap-gutter-xs">
+                      <input id="ctx-name" type="text" value="${escapeHtml(ui.newCtxName)}" placeholder="Filename (e.g. specs.md)" class="w-full px-2 py-1 rounded-sm bg-dark-surface-container border border-dark-on-surface-variant/30 font-body text-body-md text-dark-on-surface focus:outline-none focus:border-dark-outline" />
+                      <input id="ctx-content" type="text" value="${escapeHtml(ui.newCtxContent)}" placeholder="Optional note or snippet" class="w-full px-2 py-1 rounded-sm bg-dark-surface-container border border-dark-on-surface-variant/30 font-body text-body-md text-dark-on-surface focus:outline-none focus:border-dark-outline" />
+                      <div class="flex items-center justify-end gap-gutter-xs pt-1">
+                        <button type="button" data-action="toggle-add-ctx" class="font-label text-label-sm text-dark-on-surface-variant px-2 py-1 cursor-pointer">Cancel</button>
+                        <button type="submit" class="font-label text-label-sm text-dark-on-primary bg-dark-primary px-2 py-1 rounded-sm cursor-pointer">Add</button>
+                      </div>
+                    </form>`
+                  : `<button data-action="toggle-add-ctx" class="p-gutter-sm rounded border-2 border-dashed border-dark-outline/60 bg-dark-on-surface/5 hover:bg-dark-on-surface/10 h-12 flex items-center justify-center cursor-pointer transition-colors">
+                      <span class="font-label text-label-sm text-dark-on-surface-variant">+ DROP CONTEXT SLOT</span>
+                    </button>`
+              }
+            </div>
+          </article>
+
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+            ${renderSectionHeader("Model Parameters")}
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <label for="param-temp" class="font-label text-label-sm text-dark-on-surface-variant">REASONING DEPTH</label>
+                  <span class="font-label text-label-sm text-dark-on-surface tabular-nums">${Number(state.chatControls.temperature).toFixed(2)}</span>
+                </div>
+                <input id="param-temp" type="range" min="0" max="1" step="0.05" value="${state.chatControls.temperature}" class="nexus-range w-full" />
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <label for="param-tokens" class="font-label text-label-sm text-dark-on-surface-variant">MAX TOKENS</label>
+                  <span class="font-label text-label-sm text-dark-on-surface tabular-nums">${Number(state.chatControls.maxTokens).toLocaleString()}</span>
+                </div>
+                <input id="param-tokens" type="range" min="512" max="8192" step="512" value="${state.chatControls.maxTokens}" class="nexus-range w-full" />
+              </div>
+
+              <button data-toggle="streaming" class="w-full cursor-pointer text-left">
+                <div class="${GLASS_WELL} flex items-center justify-between hover:border-dark-outline">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">STREAMING</span>
+                  <span class="font-label text-label-sm ${state.settings.streamingEnabled ? "text-dark-secondary" : "text-dark-on-surface-variant"}">${state.settings.streamingEnabled ? "ENABLED" : "OFF"}</span>
+                </div>
+              </button>
+            </div>
+          </article>
+
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
+            ${renderSectionHeader("Output Target")}
+            <div class="grid grid-cols-3 gap-gutter-xs text-center">
+              ${["TSX", "HTML", "JSON"]
+                .map((fmt) => {
+                  const active = state.chatControls.outputTarget === fmt;
+                  return `<button data-target="${fmt}" class="font-label text-label-sm py-gutter-xs rounded-sm border cursor-pointer transition-colors ${
+                    active
+                      ? "text-dark-on-surface bg-dark-primary/20 border-dark-primary/50"
+                      : "text-dark-on-surface-variant bg-dark-on-surface/5 border-dark-on-surface-variant/30 hover:border-dark-outline"
+                  }">${fmt}</button>`;
+                })
+                .join("")}
+            </div>
+          </article>
+        </div>
       </section>
+    </div>
+  `;
+}
 
-      <!-- Right 3 cols: Context Sources, Parameters, Output Target -->
-      <aside class="order-3 lg:col-span-3 flex flex-col gap-gutter-md">
-        <section class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
-          <div class="flex items-center justify-between">
-            <h2 class="font-title text-title-md font-semibold">Context Sources</h2>
-            <button data-action="toggle-add-ctx" class="font-label text-[11px] text-dark-secondary hover:text-dark-on-surface">${ui.showAddContextForm ? "CLOSE" : "+ ADD"}</button>
+// --- VIEW 3: Task Queue & Activity ---
+
+function renderTasksView() {
+  const q = ui.taskSearch.trim().toLowerCase();
+  const filteredTasks = state.tasks.filter((t) => {
+    if (ui.taskFilter === "RUNNING" && t.status !== "RUNNING") return false;
+    if (ui.taskFilter === "QUEUED" && t.status !== "QUEUED" && t.status !== "PAUSED") return false;
+    if (ui.taskFilter === "DONE" && t.status !== "DONE") return false;
+    if (
+      q &&
+      !t.title.toLowerCase().includes(q) &&
+      !t.subtitle.toLowerCase().includes(q)
+    ) {
+      return false;
+    }
+    return true;
+  });
+
+  const selectedTask =
+    state.tasks.find((t) => t.id === state.selectedTaskId) || state.tasks[0];
+
+  const queuedCount = state.tasks.filter(
+    (t) => t.status === "QUEUED" || t.status === "PAUSED"
+  ).length;
+  const highCount = state.tasks.filter(
+    (t) => t.priority === "HIGH" && t.status !== "DONE"
+  ).length;
+  const runningCount = state.tasks.filter((t) => t.status === "RUNNING").length;
+  const doneCount = state.tasks.filter((t) => t.status === "DONE").length;
+
+  return `
+    <div class="flex flex-col">
+      ${renderHeader("Task Queue & Activity", "Search tasks...", {
+        id: "task-search-input",
+        value: ui.taskSearch,
+      })}
+
+      <section aria-label="Task Queue Bento Grid Modules" class="grid grid-cols-12 gap-gutter-md items-start">
+        <!-- TOP SUMMARY STRIP (compact 3-col row on mobile) -->
+        <article class="col-span-4 ${GLASS_CARD} p-gutter-md flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-gutter-md">
+          <div class="flex flex-col gap-0.5 sm:gap-gutter-xs min-w-0">
+            <span class="font-label text-[10px] sm:text-label-sm text-dark-on-surface-variant truncate">QUEUED</span>
+            <span class="font-headline text-headline-md sm:text-headline-lg font-semibold text-dark-on-surface tabular-nums">${String(queuedCount).padStart(2, "0")}</span>
           </div>
+          <div class="hidden sm:block">${renderLabelBadge(`${highCount} HIGH`)}</div>
+        </article>
+
+        <article class="col-span-4 ${GLASS_CARD} p-gutter-md flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-gutter-md">
+          <div class="flex flex-col gap-0.5 sm:gap-gutter-xs min-w-0">
+            <span class="font-label text-[10px] sm:text-label-sm text-dark-on-surface-variant truncate">RUNNING</span>
+            <span class="font-headline text-headline-md sm:text-headline-lg font-semibold text-dark-secondary tabular-nums">${String(runningCount).padStart(2, "0")}</span>
+          </div>
+          <div class="hidden sm:block">${renderLabelBadge("ACTIVE", true)}</div>
+        </article>
+
+        <article class="col-span-4 ${GLASS_CARD} p-gutter-md flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-gutter-md">
+          <div class="flex flex-col gap-0.5 sm:gap-gutter-xs min-w-0">
+            <span class="font-label text-[10px] sm:text-label-sm text-dark-on-surface-variant truncate">DONE</span>
+            <span class="font-headline text-headline-md sm:text-headline-lg font-semibold text-dark-on-surface tabular-nums">${String(doneCount + 35).padStart(2, "0")}</span>
+          </div>
+          <div class="hidden sm:block">${renderLabelBadge("99.2% OK")}</div>
+        </article>
+
+        <!-- LEFT MAIN TASK LIST (8 cols) -->
+        <article class="col-span-12 lg:col-span-8 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="text-dark-on-surface shrink-0">${ICONS.listChecksSm}</span>
+              <h2 class="font-title text-title-md font-semibold text-dark-on-surface">Active Task Queue</h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              ${["ALL", "RUNNING", "QUEUED", "DONE"]
+                .map(
+                  (f) => `<button data-task-filter="${f}" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-sm border cursor-pointer transition-colors ${
+                    ui.taskFilter === f
+                      ? "text-dark-on-surface bg-dark-primary/20 border-dark-primary/50"
+                      : "text-dark-on-surface-variant bg-dark-on-surface/5 border-dark-on-surface-variant/30 hover:border-dark-outline"
+                  }">${f === "ALL" ? `ALL (${state.tasks.length})` : f}</button>`
+                )
+                .join("")}
+              <button data-action="toggle-new-task" class="inline-flex items-center gap-1 font-label text-label-sm px-gutter-sm py-gutter-xs rounded-sm bg-dark-primary text-dark-on-primary cursor-pointer hover:bg-dark-primary-container transition-colors">
+                ${ICONS.plus}
+                <span>NEW</span>
+              </button>
+            </div>
+          </header>
+
           ${
-            ui.showAddContextForm
-              ? `<form data-form="add-context" class="flex flex-col gap-gutter-xs bg-dark-surface-container-high/60 p-gutter-sm rounded-sm">
-                  <input id="ctx-name" type="text" placeholder="Filename (e.g. notes.md)" value="${escapeHtml(ui.newCtxName)}" class="bg-dark-surface/70 rounded-sm px-2 py-1 text-body-md focus:outline-none" />
-                  <input id="ctx-content" type="text" placeholder="Short summary note..." value="${escapeHtml(ui.newCtxContent)}" class="bg-dark-surface/70 rounded-sm px-2 py-1 text-body-md focus:outline-none" />
-                  <button type="submit" class="bg-dark-primary text-dark-on-primary font-label text-[11px] py-1 rounded-sm">ATTACH</button>
+            ui.showNewTaskForm
+              ? `<form data-form="new-task" class="p-gutter-sm rounded bg-dark-background/70 border border-dark-outline/50 flex flex-wrap items-center gap-gutter-sm">
+                  <input id="new-task-title" type="text" value="${escapeHtml(ui.newTaskTitle)}" placeholder="Describe the pipeline task..." class="flex-1 min-w-[200px] px-gutter-sm py-1.5 rounded-sm bg-dark-surface-container border border-dark-on-surface-variant/30 font-body text-body-md text-dark-on-surface focus:outline-none focus:border-dark-outline" />
+                  <select id="new-task-priority" aria-label="Task priority" class="px-gutter-sm py-1.5 rounded-sm bg-dark-surface-container border border-dark-on-surface-variant/30 font-label text-label-sm text-dark-on-surface focus:outline-none">
+                    <option value="HIGH" ${ui.newTaskPriority === "HIGH" ? "selected" : ""}>HIGH</option>
+                    <option value="MEDIUM" ${ui.newTaskPriority === "MEDIUM" ? "selected" : ""}>MEDIUM</option>
+                    <option value="LOW" ${ui.newTaskPriority === "LOW" ? "selected" : ""}>LOW</option>
+                  </select>
+                  <button type="submit" class="${BTN_PRIMARY}">Add Task</button>
                 </form>`
               : ""
           }
-          <div class="flex flex-col gap-gutter-xs">
-            ${state.contextSources
-              .map(
-                (ctx) => `<div class="bg-dark-surface-container-high/50 rounded-sm p-gutter-sm flex items-start gap-2">
-                  <div class="text-dark-secondary mt-0.5">${ICONS.paperclip}</div>
-                  <div class="min-w-0 flex-1">
-                    <div class="text-body-md font-medium truncate">${escapeHtml(ctx.name)}</div>
-                    <div class="font-label text-[10px] text-dark-on-surface-variant truncate">${escapeHtml(ctx.status)}</div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            ${
+              filteredTasks.length === 0
+                ? `<div class="py-10 text-center font-body text-body-md text-dark-on-surface-variant">No tasks match the current filter.</div>`
+                : filteredTasks
+                    .map((task) => {
+                      const isSelected = selectedTask?.id === task.id;
+                      const isDone = task.status === "DONE";
+                      const iconHtml = isDone
+                        ? `<span class="text-dark-secondary">${ICONS.checkCircle}</span>`
+                        : isSelected
+                        ? `<span class="text-dark-primary">${ICONS.checkSquare}</span>`
+                        : `<span class="text-dark-on-surface-variant">${ICONS.square}</span>`;
+                      return `<div data-select-task="${task.id}" class="${isSelected ? GLASS_WELL_ACTIVE : GLASS_WELL} flex items-center justify-between gap-gutter-md cursor-pointer hover:border-dark-outline group">
+                        <div class="flex items-center gap-gutter-md flex-1 min-w-0">
+                          <button data-toggle-task="${task.id}" aria-label="Toggle ${escapeHtml(task.title)} complete" class="shrink-0 cursor-pointer flex items-center">${iconHtml}</button>
+                          <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+                            <div class="flex items-center gap-gutter-sm min-w-0">
+                              <span class="font-body text-label-lg font-medium truncate ${isDone ? "text-dark-on-surface-variant line-through" : "text-dark-on-surface"}">${escapeHtml(task.title)}</span>
+                              ${
+                                task.priority === "HIGH"
+                                  ? `<span class="font-label text-label-sm text-dark-on-surface-variant px-gutter-xs rounded-sm bg-dark-surface-container-high shrink-0">HIGH</span>`
+                                  : ""
+                              }
+                            </div>
+                            <span class="font-body text-body-md text-dark-on-surface-variant truncate">${escapeHtml(task.subtitle)}</span>
+                          </div>
+                        </div>
+                        <div class="flex items-center gap-gutter-sm shrink-0">
+                          <button data-delete-task="${task.id}" aria-label="Delete ${escapeHtml(task.title)}" class="opacity-70 lg:opacity-0 lg:group-hover:opacity-100 text-dark-on-surface-variant hover:text-red-300 cursor-pointer transition-opacity">${ICONS.trash}</button>
+                          <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">${escapeHtml(task.durationLabel)}</span>
+                        </div>
+                      </div>`;
+                    })
+                    .join("")
+            }
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-dark-on-surface-variant">AVG WAIT: 14s · 2/2 GPU CLUSTERS ACTIVE</span>
+            <span class="font-label text-label-sm text-dark-secondary">QUEUE HEALTHY</span>
+          </footer>
+        </article>
+
+        <!-- RIGHT INSPECTOR STACK (4 cols): Task Inspector + Scheduled Automations -->
+        <div class="col-span-12 lg:col-span-4 flex flex-col gap-gutter-md">
+          ${
+            selectedTask
+              ? `<article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+                  ${renderSectionHeader("Task Inspector", "", renderLabelBadge(`${selectedTask.progress}%`, true))}
+
+                  <div class="flex flex-col gap-gutter-sm">
+                    <div class="font-body text-label-lg font-medium text-dark-on-surface">${escapeHtml(selectedTask.title)}</div>
+
+                    <div class="${GLASS_WELL} flex flex-col gap-gutter-xs">
+                      <div class="flex items-center justify-between">
+                        <span class="font-label text-label-sm text-dark-on-surface-variant">EXECUTION PROGRESS</span>
+                        <span class="font-label text-label-sm text-dark-on-surface tabular-nums">${escapeHtml(selectedTask.framesLabel || `${selectedTask.progress}%`)}</span>
+                      </div>
+                      <div class="h-2 w-full rounded-full bg-dark-inverse-surface overflow-hidden">
+                        <div class="h-full bg-dark-primary rounded-full transition-all duration-300" style="width:${selectedTask.progress}%"></div>
+                      </div>
+                    </div>
+
+                    <div class="p-gutter-sm rounded bg-dark-background/60 border border-dark-on-surface-variant/30 flex flex-col gap-gutter-xs shadow-glass-subtle max-h-48 overflow-y-auto">
+                      <span class="font-label text-label-sm text-dark-on-surface-variant">LIVE LOG STREAM</span>
+                      ${selectedTask.logs
+                        .map(
+                          (line, i) =>
+                            `<span class="font-label text-label-sm ${
+                              i === selectedTask.logs.length - 1
+                                ? "text-dark-secondary"
+                                : i === 0
+                                ? "text-dark-on-surface"
+                                : "text-dark-on-surface-variant"
+                            }">${escapeHtml(line)}</span>`
+                        )
+                        .join("")}
+                    </div>
                   </div>
-                  <button data-remove-ctx="${ctx.id}" class="text-dark-on-surface-variant hover:text-red-400">${ICONS.x}</button>
-                </div>`
-              )
-              .join("")}
-          </div>
-        </section>
 
-        <section class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
-          <h2 class="font-title text-title-md font-semibold">Model Parameters</h2>
-          <label class="flex flex-col gap-1">
-            <div class="flex justify-between font-label text-[11px]">
-              <span class="text-dark-on-surface-variant">Temperature</span>
-              <span class="tabular-nums text-dark-secondary">${state.chatControls.temperature.toFixed(1)}</span>
+                  <footer class="pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+                    <button data-toggle-pause="${selectedTask.id}" class="${BTN_SECONDARY}">${selectedTask.status === "PAUSED" ? "Resume" : "Pause"}</button>
+                    <button data-rerun-task="${selectedTask.id}" class="${BTN_PRIMARY}">Re-run Task</button>
+                  </footer>
+                </article>`
+              : ""
+          }
+
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
+            ${renderSectionHeader(
+              "Scheduled Automations",
+              "",
+              `<span class="font-label text-label-sm text-dark-on-surface-variant">CRON</span>`
+            )}
+            <div class="flex flex-col gap-gutter-xs">
+              ${state.automations
+                .map(
+                  (auto) => `<button data-toggle-auto="${auto.id}" class="w-full text-left cursor-pointer">
+                    <div class="${GLASS_WELL} flex items-center justify-between hover:border-dark-outline">
+                      <div class="flex flex-col min-w-0">
+                        <span class="font-body text-body-md truncate ${auto.enabled ? "text-dark-on-surface" : "text-dark-on-surface-variant line-through"}">${escapeHtml(auto.name)}</span>
+                        <span class="font-label text-[11px] text-dark-on-surface-variant">${auto.enabled ? `Last: ${escapeHtml(auto.lastRun)}` : "PAUSED"}</span>
+                      </div>
+                      <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums shrink-0">${escapeHtml(auto.schedule)}</span>
+                    </div>
+                  </button>`
+                )
+                .join("")}
             </div>
-            <input id="param-temp" type="range" min="0" max="1" step="0.1" value="${state.chatControls.temperature}" class="nexus-range w-full" />
-          </label>
-          <label class="flex flex-col gap-1">
-            <div class="flex justify-between font-label text-[11px]">
-              <span class="text-dark-on-surface-variant">Max Length</span>
-              <span class="tabular-nums text-dark-secondary">${state.chatControls.maxTokens}</span>
-            </div>
-            <input id="param-tokens" type="range" min="512" max="4096" step="256" value="${state.chatControls.maxTokens}" class="nexus-range w-full" />
-          </label>
-          <div class="flex items-center justify-between pt-1">
-            <span class="font-label text-[11px] text-dark-on-surface-variant">Word Streaming</span>
-            <button data-toggle="streaming" class="font-label text-[11px] px-2.5 py-1 rounded-sm ${
-              state.settings.streamingEnabled
-                ? "bg-dark-primary text-dark-on-primary"
-                : "bg-dark-surface-container-high text-dark-on-surface-variant"
-            }">${state.settings.streamingEnabled ? "ON" : "OFF"}</button>
-          </div>
-        </section>
-
-        <section class="${GLASS_CARD} p-gutter-md">
-          <div class="font-label text-[10px] uppercase tracking-wider text-dark-on-surface-variant mb-2">Output Target</div>
-          <div class="grid grid-cols-3 gap-gutter-xs">
-            ${["HTML", "TSX", "JSON"]
-              .map(
-                (fmt) => `<button data-target="${fmt}" class="font-label text-[11px] py-1.5 rounded-sm transition ${
-                  state.chatControls.outputTarget === fmt
-                    ? "bg-dark-primary text-dark-on-primary"
-                    : "bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface"
-                }">${fmt}</button>`
-              )
-              .join("")}
-          </div>
-        </section>
-      </aside>
-    </div>
-  `;
-}
-
-// --- VIEW 3: Task Queue & Automations ---
-
-function renderTasksView() {
-  const counts = {
-    running: state.tasks.filter((t) => t.status === "RUNNING").length,
-    queued: state.tasks.filter((t) => t.status === "QUEUED").length,
-    done: state.tasks.filter((t) => t.status === "DONE").length,
-  };
-
-  const filtered = state.tasks.filter((t) => {
-    const matchesStatus = ui.taskFilter === "ALL" || t.status === ui.taskFilter;
-    const matchesQuery =
-      !ui.taskSearch ||
-      t.title.toLowerCase().includes(ui.taskSearch.toLowerCase());
-    return matchesStatus && matchesQuery;
-  });
-
-  const selected =
-    state.tasks.find((t) => t.id === state.selectedTaskId) || state.tasks[0];
-
-  return `
-    ${renderHeader(
-      "Task Queue",
-      "Background Automation & Local Workflow Tracker",
-      `<button data-action="toggle-new-task" class="bg-dark-primary text-dark-on-primary font-label text-label-sm font-medium px-gutter-md py-gutter-sm rounded-md flex items-center gap-1.5 hover:opacity-90 transition">${ICONS.plus} NEW</button>`
-    )}
-
-    <div class="grid grid-cols-3 gap-gutter-sm sm:gap-gutter-md mb-gutter-md">
-      <div class="${GLASS_CARD} p-3 sm:p-gutter-md"><div class="font-label text-[10px] sm:text-[11px] text-dark-on-surface-variant truncate">RUNNING</div><div class="font-headline text-headline-md sm:text-headline-lg font-bold tabular-nums mt-1 text-dark-secondary">${counts.running}</div></div>
-      <div class="${GLASS_CARD} p-3 sm:p-gutter-md"><div class="font-label text-[10px] sm:text-[11px] text-dark-on-surface-variant truncate">QUEUED</div><div class="font-headline text-headline-md sm:text-headline-lg font-bold tabular-nums mt-1">${counts.queued}</div></div>
-      <div class="${GLASS_CARD} p-3 sm:p-gutter-md"><div class="font-label text-[10px] sm:text-[11px] text-dark-on-surface-variant truncate">DONE</div><div class="font-headline text-headline-md sm:text-headline-lg font-bold tabular-nums mt-1">${counts.done}</div></div>
-    </div>
-
-    ${
-      ui.showNewTaskForm
-        ? `<form data-form="new-task" class="${GLASS_CARD} p-gutter-md mb-gutter-md flex flex-wrap items-center gap-gutter-sm">
-            <input id="new-task-title" type="text" placeholder="Task title..." value="${escapeHtml(ui.newTaskTitle)}" class="flex-1 min-w-[220px] bg-dark-surface-container-high rounded-sm px-gutter-sm py-2 text-body-md focus:outline-none focus:ring-1 focus:ring-dark-primary" />
-            <select id="new-task-priority" class="bg-dark-surface-container-high rounded-sm px-gutter-sm py-2 font-label text-[11px] focus:outline-none">
-              <option value="HIGH" ${ui.newTaskPriority === "HIGH" ? "selected" : ""}>HIGH</option>
-              <option value="MEDIUM" ${ui.newTaskPriority === "MEDIUM" ? "selected" : ""}>MEDIUM</option>
-              <option value="LOW" ${ui.newTaskPriority === "LOW" ? "selected" : ""}>LOW</option>
-            </select>
-            <button type="submit" class="bg-dark-primary text-dark-on-primary font-label text-label-sm font-medium px-gutter-md py-2 rounded-sm">CREATE TASK</button>
-            <button type="button" data-action="toggle-new-task" class="font-label text-label-sm text-dark-on-surface-variant px-2 py-2">CANCEL</button>
-          </form>`
-        : ""
-    }
-
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
-      <!-- Active Task Queue -->
-      <section class="lg:col-span-7 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
-        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
-          <div class="flex items-center gap-gutter-xs">
-            ${["ALL", "RUNNING", "QUEUED", "DONE"]
-              .map(
-                (f) => `<button data-task-filter="${f}" class="font-label text-[11px] px-2.5 py-1 rounded-sm transition ${
-                  ui.taskFilter === f
-                    ? "bg-dark-primary text-dark-on-primary"
-                    : "bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface"
-                }">${f}</button>`
-              )
-              .join("")}
-          </div>
-          <input id="task-search-input" type="text" value="${escapeHtml(ui.taskSearch)}" placeholder="Search tasks..." class="bg-dark-surface-container-high rounded-sm px-gutter-sm py-1 text-body-md focus:outline-none focus:ring-1 focus:ring-dark-primary" />
-        </div>
-        <div class="flex flex-col gap-gutter-xs">
-          ${filtered
-            .map((t) => {
-              const active = t.id === selected?.id;
-              const done = t.status === "DONE";
-              return `<div class="flex items-center gap-gutter-sm rounded-sm p-gutter-sm transition cursor-pointer ${
-                active ? "bg-dark-primary/20 border border-dark-primary/40" : "bg-dark-surface-container-high/50 hover:bg-dark-surface-container-high"
-              }" data-select-task="${t.id}">
-                <button data-toggle-task="${t.id}" class="w-4 h-4 rounded-sm border flex items-center justify-center shrink-0 ${
-                  done
-                    ? "bg-dark-primary border-dark-primary text-dark-on-primary"
-                    : "border-dark-outline-variant"
-                }">${done ? ICONS.check : ""}</button>
-                <div class="min-w-0 flex-1">
-                  <div class="text-body-md font-medium truncate ${done ? "line-through text-dark-on-surface-variant" : ""}">${escapeHtml(t.title)}</div>
-                  <div class="font-label text-[10px] text-dark-on-surface-variant truncate">${escapeHtml(t.subtitle)}</div>
-                </div>
-                <span class="font-label text-[10px] px-2 py-0.5 rounded-sm bg-dark-surface/60 text-dark-secondary">${escapeHtml(t.priority)}</span>
-                <button data-delete-task="${t.id}" title="Delete task" class="text-dark-on-surface-variant hover:text-red-400 p-1">${ICONS.trash}</button>
-              </div>`;
-            })
-            .join("")}
+          </article>
         </div>
       </section>
-
-      <!-- Inspector + Automations -->
-      <aside class="lg:col-span-5 flex flex-col gap-gutter-md">
-        ${
-          selected
-            ? `<section class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
-                <div class="flex items-start justify-between gap-2">
-                  <div>
-                    <div class="font-label text-[10px] uppercase text-dark-secondary">Task Inspector · ${escapeHtml(selected.status)}</div>
-                    <h2 class="font-title text-title-md font-semibold mt-0.5">${escapeHtml(selected.title)}</h2>
-                  </div>
-                  <span class="font-label text-[11px] tabular-nums text-dark-tertiary">${selected.progress}%</span>
-                </div>
-                <div class="h-2 rounded-full bg-dark-surface-container-high overflow-hidden">
-                  <div class="h-full bg-dark-primary transition-all duration-300" style="width:${selected.progress}%"></div>
-                </div>
-                <div class="flex items-center justify-between font-label text-[11px] text-dark-on-surface-variant">
-                  <span>${escapeHtml(selected.framesLabel)}</span>
-                  <span>${escapeHtml(selected.durationLabel)}</span>
-                </div>
-                <pre class="bg-dark-surface/80 rounded-sm p-gutter-sm font-label text-[11px] text-dark-tertiary overflow-x-auto leading-relaxed">${escapeHtml(selected.logs.join("\n"))}</pre>
-                <div class="flex gap-gutter-xs">
-                  <button data-toggle-pause="${selected.id}" class="flex-1 bg-dark-surface-container-high hover:bg-dark-surface-bright text-dark-on-surface font-label text-[11px] py-2 rounded-sm flex items-center justify-center gap-1.5 transition">
-                    ${selected.status === "RUNNING" ? ICONS.pause : ICONS.play}
-                    ${selected.status === "RUNNING" ? "PAUSE" : "RESUME"}
-                  </button>
-                  <button data-rerun-task="${selected.id}" class="flex-1 bg-dark-primary text-dark-on-primary font-label text-[11px] py-2 rounded-sm flex items-center justify-center gap-1.5 hover:opacity-90 transition">
-                    ${ICONS.refresh} RE-RUN
-                  </button>
-                </div>
-              </section>`
-            : ""
-        }
-
-        <section class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
-          <h2 class="font-title text-title-md font-semibold">Scheduled Automations</h2>
-          ${state.automations
-            .map(
-              (auto) => `<div class="flex items-center justify-between bg-dark-surface-container-high/50 rounded-sm p-gutter-sm">
-                <div>
-                  <div class="text-body-md font-medium">${escapeHtml(auto.name)}</div>
-                  <div class="font-label text-[10px] text-dark-on-surface-variant">${escapeHtml(auto.schedule)} · Last: ${escapeHtml(auto.lastRun)}</div>
-                </div>
-                <button data-toggle-auto="${auto.id}" class="font-label text-[11px] px-2.5 py-1 rounded-sm transition ${
-                  auto.enabled
-                    ? "bg-dark-primary text-dark-on-primary"
-                    : "bg-dark-surface-bright/40 text-dark-on-surface-variant"
-                }">${auto.enabled ? "ON" : "OFF"}</button>
-              </div>`
-            )
-            .join("")}
-        </section>
-      </aside>
     </div>
   `;
 }
 
-// --- VIEW 4: Asset Library ---
+// --- VIEW 4: Generated Asset Library ---
 
 function renderAssetsView() {
-  const tags = ["ALL", "#glassmorphism", "#dark-studio", "#3d-render"];
-  const filtered = state.assets.filter((a) => {
-    const matchCat = ui.assetFilter === "ALL" || a.category === ui.assetFilter;
-    const matchTag = ui.assetTag === "ALL" || a.tags.includes(ui.assetTag);
-    const matchSearch =
-      !ui.assetSearch ||
-      a.title.toLowerCase().includes(ui.assetSearch.toLowerCase()) ||
-      a.prompt.toLowerCase().includes(ui.assetSearch.toLowerCase());
-    return matchCat && matchTag && matchSearch;
+  const allTags = ["#glassmorphism", "#dark-studio", "#3d-render"];
+  const q = ui.assetSearch.trim().toLowerCase();
+  const filteredAssets = state.assets.filter((a) => {
+    if (ui.assetFilter !== "ALL" && a.category !== ui.assetFilter) return false;
+    if (ui.assetTag && !a.tags.includes(ui.assetTag)) return false;
+    if (
+      q &&
+      !a.title.toLowerCase().includes(q) &&
+      !a.prompt.toLowerCase().includes(q) &&
+      !a.filename.toLowerCase().includes(q)
+    ) {
+      return false;
+    }
+    return true;
   });
 
-  const selected =
-    state.assets.find((a) => a.id === state.selectedAssetId) || state.assets[0];
+  const selectedAsset =
+    state.assets.find((a) => a.id === state.selectedAssetId) ||
+    filteredAssets[0] ||
+    state.assets[0];
+  const totalSizeMb = state.assets.reduce((sum, a) => sum + a.sizeMb, 0).toFixed(1);
 
   return `
-    ${renderHeader(
-      "Asset Library",
-      `${state.assets.length} Studio Renders & UI Artifacts`,
-      `<label class="cursor-pointer bg-dark-primary text-dark-on-primary font-label text-label-sm font-medium px-gutter-md py-gutter-sm rounded-md flex items-center gap-1.5 hover:opacity-90 transition">
-        ${ICONS.upload} UPLOAD
-        <input id="asset-upload-input" type="file" accept="image/*" class="hidden" />
-      </label>`
-    )}
+    <div class="flex flex-col">
+      ${renderHeader("Generated Asset Library", "Search assets...", {
+        id: "asset-search-input",
+        value: ui.assetSearch,
+      })}
 
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
-      <div class="lg:col-span-8 flex flex-col gap-gutter-md">
-        <div class="${GLASS_SUBTLE} p-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
-          <div class="flex flex-wrap items-center gap-gutter-xs">
-            ${[
-              ["ALL", "ALL"],
-              ["3D_RENDER", "3D RENDERS"],
-              ["UI_ARTIFACT", "UI ARTIFACTS"],
-            ]
-              .map(
-                ([val, label]) => `<button data-asset-filter="${val}" class="font-label text-[11px] px-2.5 py-1 rounded-sm transition ${
-                  ui.assetFilter === val
-                    ? "bg-dark-primary text-dark-on-primary"
-                    : "bg-dark-surface-container-high text-dark-on-surface-variant"
-                }">${label}</button>`
-              )
-              .join("")}
-            ${tags
-              .map(
-                (tag) => `<button data-asset-tag="${tag}" class="font-label text-[10px] px-2 py-1 rounded-sm transition ${
-                  ui.assetTag === tag
-                    ? "bg-dark-secondary/20 text-dark-tertiary"
-                    : "text-dark-on-surface-variant hover:text-dark-on-surface"
-                }">${tag}</button>`
-              )
-              .join("")}
-          </div>
-          <input id="asset-search-input" type="text" value="${escapeHtml(ui.assetSearch)}" placeholder="Search assets..." class="bg-dark-surface-container-high rounded-sm px-gutter-sm py-1 text-body-md focus:outline-none focus:ring-1 focus:ring-dark-primary" />
-        </div>
+      <section aria-label="Asset Library Bento Grid Modules" class="grid grid-cols-12 gap-gutter-md items-start">
+        <!-- LEFT ASSET GRID (8 cols) -->
+        <article class="col-span-12 lg:col-span-8 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="text-dark-on-surface shrink-0">${ICONS.images}</span>
+              <h2 class="font-title text-title-md font-semibold text-dark-on-surface">Asset Collection</h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              ${[
+                ["ALL", `ALL (${state.assets.length})`],
+                ["3D_RENDER", "3D RENDERS"],
+                ["UI_ARTIFACT", "UI ARTIFACTS"],
+              ]
+                .map(
+                  ([id, label]) => `<button data-asset-filter="${id}" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-sm border cursor-pointer transition-colors ${
+                    ui.assetFilter === id
+                      ? "text-dark-on-surface bg-dark-primary/20 border-dark-primary/50"
+                      : "text-dark-on-surface-variant bg-dark-on-surface/5 border-dark-on-surface-variant/30 hover:border-dark-outline"
+                  }">${label}</button>`
+                )
+                .join("")}
+              <label class="inline-flex items-center gap-1 font-label text-label-sm px-gutter-sm py-gutter-xs rounded-sm bg-dark-on-surface/10 border border-dark-on-surface-variant/30 text-dark-on-surface hover:border-dark-outline cursor-pointer transition-colors">
+                ${ICONS.upload}
+                <span>UPLOAD</span>
+                <input id="asset-upload-input" type="file" accept="image/*" class="hidden" />
+              </label>
+            </div>
+          </header>
 
-        <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-md">
-          ${filtered
-            .map((a) => {
-              const active = a.id === selected?.id;
-              return `<button data-select-asset="${a.id}" class="${GLASS_CARD} overflow-hidden text-left transition ${
-                active ? "ring-2 ring-dark-primary" : "hover:ring-1 hover:ring-dark-outline"
-              }">
-                <div class="aspect-square overflow-hidden">${renderSafeImg(a.imageUrl, a.title, "w-full h-full object-cover", "IMG")}</div>
-                <div class="p-gutter-sm">
-                  <div class="font-title text-body-md font-semibold truncate">${escapeHtml(a.title)}</div>
-                  <div class="font-label text-[10px] text-dark-on-surface-variant mt-0.5">${escapeHtml(a.format)} · ${a.sizeMb} MB · ${escapeHtml(a.ageLabel)}</div>
-                </div>
-              </button>`;
-            })
-            .join("")}
-        </div>
-      </div>
+          ${
+            filteredAssets.length === 0
+              ? `<div class="py-12 text-center font-body text-body-md text-dark-on-surface-variant">No assets match your search or tag filter.</div>`
+              : `<div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm sm:gap-gutter-md">
+                  ${filteredAssets
+                    .map((asset) => {
+                      const isSelected = selectedAsset?.id === asset.id;
+                      return `<button data-select-asset="${asset.id}" class="text-left p-2 sm:p-gutter-sm rounded flex flex-col gap-gutter-xs sm:gap-gutter-sm shadow-glass-subtle cursor-pointer transition-colors ${
+                        isSelected
+                          ? "border-2 border-dark-primary bg-dark-primary/15"
+                          : "border border-dark-on-surface-variant/30 bg-dark-on-surface/5 hover:border-dark-outline"
+                      }">
+                        ${renderSafeImg(asset.imageUrl, asset.title, "h-28 sm:h-36 w-full rounded-sm object-cover", asset.shortTitle)}
+                        <div class="flex flex-col gap-gutter-xs min-w-0">
+                          <span class="font-body text-label-lg font-medium text-dark-on-surface truncate">${escapeHtml(asset.title)}</span>
+                          <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums truncate">${escapeHtml(asset.dimensions.replace(/\s+/g, ""))} · ${escapeHtml(asset.ageLabel)}</span>
+                        </div>
+                      </button>`;
+                    })
+                    .join("")}
+                </div>`
+          }
 
-      <!-- Asset Inspector -->
-      <aside class="lg:col-span-4 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm h-fit sticky top-page-margin">
+          <footer class="pt-gutter-sm border-t border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              ${allTags
+                .map((tag) => {
+                  const active = ui.assetTag === tag;
+                  return `<button data-asset-tag="${tag}" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full border cursor-pointer transition-colors ${
+                    active
+                      ? "text-dark-on-surface bg-dark-primary/20 border-dark-primary/50"
+                      : "text-dark-on-surface-variant bg-dark-on-surface/5 border-dark-on-surface-variant/30 hover:border-dark-outline"
+                  }">${tag}</button>`;
+                })
+                .join("")}
+            </div>
+            <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">${state.assets.length} ASSETS · ${totalSizeMb} MB USED</span>
+          </footer>
+        </article>
+
+        <!-- RIGHT ASSET INSPECTOR (4 cols) -->
         ${
-          selected
-            ? `<div class="aspect-square rounded-sm overflow-hidden bg-dark-surface-container-high">${renderSafeImg(selected.imageUrl, selected.title, "w-full h-full object-cover", "ASSET")}</div>
-               <div>
-                 <h2 class="font-title text-headline-md font-semibold">${escapeHtml(selected.title)}</h2>
-                 <div class="font-label text-[11px] text-dark-on-surface-variant">${escapeHtml(selected.filename)}</div>
-               </div>
-               <div class="grid grid-cols-2 gap-gutter-xs font-label text-[11px]">
-                 <div class="bg-dark-surface-container-high/60 p-2 rounded-sm"><span class="text-dark-on-surface-variant block text-[10px]">DIMENSIONS</span>${escapeHtml(selected.dimensions)}</div>
-                 <div class="bg-dark-surface-container-high/60 p-2 rounded-sm"><span class="text-dark-on-surface-variant block text-[10px]">ENGINE / SEED</span>${escapeHtml(selected.engine)} · ${escapeHtml(selected.seed)}</div>
-               </div>
-               <div>
-                 <div class="font-label text-[10px] text-dark-on-surface-variant mb-1.5">PALETTE</div>
-                 <div class="flex gap-2">
-                   ${selected.palette
-                     .map(
-                       (hex) => `<div class="flex items-center gap-1.5 bg-dark-surface-container-high/60 px-2 py-1 rounded-sm">
-                         <span class="w-3 h-3 rounded-full border border-white/20" style="background:${escapeHtml(hex)}"></span>
-                         <span class="font-label text-[10px]">${escapeHtml(hex)}</span>
-                       </div>`
-                     )
-                     .join("")}
-                 </div>
-               </div>
-               <div>
-                 <div class="font-label text-[10px] text-dark-on-surface-variant mb-1">PROMPT</div>
-                 <p class="text-body-md text-dark-on-surface-variant leading-relaxed">${escapeHtml(selected.prompt)}</p>
-               </div>
-               <div class="flex gap-gutter-xs pt-1">
-                 <button data-reuse-prompt="${escapeHtml(selected.title)}" class="flex-1 bg-dark-primary text-dark-on-primary font-label text-[11px] py-2 rounded-sm hover:opacity-90 transition">REUSE PROMPT</button>
-                 <button data-use-asset="${selected.id}" class="flex-1 bg-dark-surface-container-high text-dark-on-surface font-label text-[11px] py-2 rounded-sm hover:bg-dark-surface-bright transition">USE ASSET</button>
-               </div>`
-            : `<p class="text-body-md text-dark-on-surface-variant">Select an asset to inspect details.</p>`
+          selectedAsset
+            ? `<article class="col-span-12 lg:col-span-4 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+                ${renderSectionHeader("Asset Inspector", "", renderLabelBadge("SELECTED", true))}
+
+                <div class="flex flex-col gap-gutter-sm">
+                  ${renderSafeImg(selectedAsset.imageUrl, selectedAsset.title, "h-48 w-full rounded object-cover border border-dark-on-surface-variant/30", selectedAsset.title)}
+
+                  <div class="flex flex-col gap-gutter-sm">
+                    <div class="${GLASS_WELL} flex items-center justify-between gap-2">
+                      <span class="font-label text-label-sm text-dark-on-surface-variant">DIMENSIONS</span>
+                      <span class="font-label text-label-sm text-dark-on-surface tabular-nums">${escapeHtml(selectedAsset.dimensions)} · ${escapeHtml(selectedAsset.format)}</span>
+                    </div>
+
+                    <div class="${GLASS_WELL} flex items-center justify-between gap-2">
+                      <span class="font-label text-label-sm text-dark-on-surface-variant">SEED / ENGINE</span>
+                      <span class="font-label text-label-sm text-dark-on-surface tabular-nums">${escapeHtml(selectedAsset.seed)} · ${escapeHtml(selectedAsset.engine)}</span>
+                    </div>
+
+                    <div class="${GLASS_WELL} flex items-center justify-between gap-2">
+                      <span class="font-label text-label-sm text-dark-on-surface-variant">PALETTE</span>
+                      <div class="flex items-center gap-gutter-xs" aria-label="Color palette swatches">
+                        ${selectedAsset.palette
+                          .map(
+                            (hex) =>
+                              `<span title="${escapeHtml(hex)}" class="w-4 h-4 rounded-sm border border-dark-on-surface-variant/40" style="background-color:${escapeHtml(hex)}"></span>`
+                          )
+                          .join("")}
+                      </div>
+                    </div>
+
+                    <div class="${GLASS_WELL} flex flex-col gap-gutter-xs">
+                      <span class="font-label text-label-sm text-dark-on-surface-variant">PROMPT</span>
+                      <p class="font-body text-body-md text-dark-on-surface leading-relaxed">${escapeHtml(selectedAsset.prompt)}</p>
+                    </div>
+                  </div>
+                </div>
+
+                <footer class="pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <button data-reuse-prompt="${escapeHtml(selectedAsset.prompt)}" class="${BTN_SECONDARY}">Reuse Prompt</button>
+                  <button data-use-asset="${selectedAsset.id}" class="${BTN_PRIMARY}">Use Asset</button>
+                </footer>
+              </article>`
+            : ""
         }
-      </aside>
+      </section>
     </div>
   `;
 }
 
-// --- VIEW 5: Analytics & Metrics ---
+// --- VIEW 5: Analytics & System Metrics ---
 
 function renderAnalyticsView() {
   const series =
     ui.analyticsRange === "7D" ? seedData.analytics7d : seedData.analytics30d;
   const maxVal = Math.max(...series.map((d) => d.value), 1);
-  const activeBar = series[ui.selectedBarIdx] || series[0];
+  const peakPoint = series.reduce(
+    (best, cur) => (cur.value > best.value ? cur : best),
+    series[0]
+  );
+  const avgVal = Math.round(
+    series.reduce((sum, d) => sum + d.value, 0) / series.length
+  );
+  const avgThroughput = Math.round(
+    series.reduce((sum, d) => sum + d.throughput, 0) / series.length
+  );
+  const avgCacheHit = (
+    series.reduce((sum, d) => sum + d.cacheHit, 0) / series.length
+  ).toFixed(1);
+  const activePoint =
+    ui.selectedBarIdx !== null && series[ui.selectedBarIdx]
+      ? series[ui.selectedBarIdx]
+      : peakPoint;
+  const avgNodeMs = Math.round((ui.usWestMs + ui.euCentralMs) / 2);
+  const displayTotalTokens = 143554;
 
   return `
-    ${renderHeader(
-      "Analytics & Metrics",
-      "Throughput, Cache Efficiency & Live Wikipedia Latency",
-      `<div class="flex items-center gap-1 bg-dark-surface-container-high p-1 rounded-sm">
-        <button data-range="7D" class="font-label text-[11px] px-2.5 py-1 rounded-sm ${ui.analyticsRange === "7D" ? "bg-dark-primary text-dark-on-primary" : "text-dark-on-surface-variant"}">7D</button>
-        <button data-range="30D" class="font-label text-[11px] px-2.5 py-1 rounded-sm ${ui.analyticsRange === "30D" ? "bg-dark-primary text-dark-on-primary" : "text-dark-on-surface-variant"}">30D</button>
-      </div>`
-    )}
+    <div class="flex flex-col">
+      ${renderHeader("Analytics & System Metrics", "Filter metrics...")}
 
-    <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md mb-gutter-md">
-      <div class="${GLASS_CARD} p-gutter-md"><div class="font-label text-[10px] text-dark-on-surface-variant">TOTAL LOOKUPS</div><div class="font-headline text-headline-lg font-bold tabular-nums mt-1">${ui.analyticsRange === "7D" ? "142.9K" : "976.2K"}</div></div>
-      <div class="${GLASS_CARD} p-gutter-md"><div class="font-label text-[10px] text-dark-on-surface-variant">AVG THROUGHPUT</div><div class="font-headline text-headline-lg font-bold tabular-nums mt-1 text-dark-secondary">${activeBar.throughput}/m</div></div>
-      <div class="${GLASS_CARD} p-gutter-md"><div class="font-label text-[10px] text-dark-on-surface-variant">CACHE HIT</div><div class="font-headline text-headline-lg font-bold tabular-nums mt-1">${activeBar.cacheHit}%</div></div>
-      <div class="${GLASS_CARD} p-gutter-md"><div class="font-label text-[10px] text-dark-on-surface-variant">WIKIPEDIA RTT</div><div class="font-headline text-headline-lg font-bold tabular-nums mt-1">${wikiLatencyMs}ms</div></div>
-    </div>
-
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
-      <section class="lg:col-span-8 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
-        <div class="flex items-center justify-between">
-          <div>
-            <h2 class="font-title text-title-md font-semibold">Lookup Volume (${ui.analyticsRange})</h2>
-            <p class="font-label text-[11px] text-dark-secondary">Selected: ${escapeHtml(activeBar.label)} · ${activeBar.value.toLocaleString()} requests · ${activeBar.cacheHit}% cache hit</p>
+      <section aria-label="Analytics Bento Grid Modules" class="grid grid-cols-12 gap-gutter-md items-start">
+        <!-- TOP 4 KPI CARDS (2x2 on mobile) -->
+        <article class="col-span-6 lg:col-span-3 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-1">
+            <span class="font-label text-[10px] sm:text-label-sm text-dark-on-surface-variant truncate">TOKENS / ${ui.analyticsRange}</span>
+            <span class="font-label text-[10px] sm:text-label-sm text-dark-secondary shrink-0">+12.4%</span>
           </div>
-        </div>
-        <div class="h-60 flex items-end gap-gutter-sm pt-gutter-sm">
-          ${series
-            .map((d, idx) => {
-              const pct = Math.max(16, Math.round((d.value / maxVal) * 100));
-              const isSelected = idx === ui.selectedBarIdx;
-              return `<button data-bar-idx="${idx}" class="flex-1 h-full flex flex-col items-center justify-end gap-2 group">
-                <span class="font-label text-[10px] ${isSelected ? "text-dark-on-surface" : "text-transparent group-hover:text-dark-on-surface-variant"} tabular-nums">${(d.value / 1000).toFixed(1)}K</span>
-                <div class="w-full rounded-t-sm transition ${isSelected ? "bg-dark-primary shadow-glass-subtle" : "bg-dark-primary/40 hover:bg-dark-primary/70"}" style="height:${pct}%"></div>
-                <span class="font-label text-[10px] text-dark-on-surface-variant">${escapeHtml(d.label)}</span>
-              </button>`;
-            })
-            .join("")}
+          <span class="font-headline text-headline-md sm:text-headline-lg font-semibold text-dark-on-surface tabular-nums truncate">${ui.analyticsRange === "7D" ? displayTotalTokens.toLocaleString() : "976,200"}</span>
+          <div class="h-2 w-full rounded-full bg-dark-inverse-surface overflow-hidden">
+            <div class="h-full w-4/5 bg-dark-primary rounded-full"></div>
+          </div>
+        </article>
+
+        <article class="col-span-6 lg:col-span-3 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-1">
+            <span class="font-label text-[10px] sm:text-label-sm text-dark-on-surface-variant truncate">VELOCITY</span>
+            <span class="font-label text-[10px] sm:text-label-sm text-dark-secondary shrink-0">+4.2%</span>
+          </div>
+          <span class="font-headline text-headline-md sm:text-headline-lg font-semibold text-dark-on-surface tabular-nums">84.5%</span>
+          <div class="h-2 w-full rounded-full bg-dark-inverse-surface overflow-hidden">
+            <div class="h-full w-5/6 bg-dark-secondary rounded-full"></div>
+          </div>
+        </article>
+
+        <article class="col-span-6 lg:col-span-3 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-1">
+            <span class="font-label text-[10px] sm:text-label-sm text-dark-on-surface-variant truncate">LATENCY</span>
+            <span class="font-label text-[10px] sm:text-label-sm text-dark-secondary shrink-0">-8ms</span>
+          </div>
+          <span class="font-headline text-headline-md sm:text-headline-lg font-semibold text-dark-on-surface tabular-nums">${wikiLatencyMs || avgNodeMs} ms</span>
+          <div class="h-2 w-full rounded-full bg-dark-inverse-surface overflow-hidden">
+            <div class="h-full w-1/3 bg-dark-tertiary rounded-full"></div>
+          </div>
+        </article>
+
+        <article class="col-span-6 lg:col-span-3 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-1">
+            <span class="font-label text-[10px] sm:text-label-sm text-dark-on-surface-variant truncate">UPTIME</span>
+            <span class="hidden sm:inline font-label text-label-sm text-dark-on-surface-variant">0 INCIDENTS</span>
+          </div>
+          <span class="font-headline text-headline-md sm:text-headline-lg font-semibold text-dark-on-surface tabular-nums">99.9%</span>
+          <div class="h-2 w-full rounded-full bg-dark-inverse-surface overflow-hidden">
+            <div class="h-full w-11/12 bg-dark-primary rounded-full"></div>
+          </div>
+        </article>
+
+        <!-- LARGE CHART MODULE (8 cols) -->
+        <article class="col-span-12 lg:col-span-8 ${GLASS_CARD} p-gutter-md flex flex-col justify-between gap-gutter-md">
+          ${renderSectionHeader(
+            "Usage & Token Velocity",
+            `<span class="text-dark-on-surface shrink-0">${ICONS.activitySm}</span>`,
+            `<div class="flex items-center gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant mr-gutter-sm hidden sm:inline tabular-nums">${escapeHtml(activePoint.label)}: ${(activePoint.value / 1000).toFixed(1)}K TOK</span>
+              ${["7D", "30D"]
+                .map(
+                  (r) => `<button data-range="${r}" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-sm border cursor-pointer transition-colors ${
+                    ui.analyticsRange === r
+                      ? "text-dark-on-surface bg-dark-primary/20 border-dark-primary/50"
+                      : "text-dark-on-surface-variant bg-dark-on-surface/5 border-dark-on-surface-variant/30 hover:border-dark-outline"
+                  }">${r}</button>`
+                )
+                .join("")}
+            </div>`
+          )}
+
+          <div class="flex-1 p-3 sm:p-gutter-md rounded bg-dark-surface-container-high/40 border border-dark-outline-variant flex flex-col justify-end gap-gutter-sm">
+            <div class="h-48 sm:h-60 flex items-end justify-between gap-1.5 sm:gap-gutter-sm pt-gutter-sm">
+              ${series
+                .map((point, idx) => {
+                  const heightPct = Math.max(18, Math.round((point.value / maxVal) * 100));
+                  const isPeak = point.label === peakPoint.label;
+                  const isHovered = ui.selectedBarIdx === idx;
+                  const barColor =
+                    isPeak || isHovered
+                      ? "bg-dark-primary"
+                      : idx % 2 === 1
+                      ? "bg-dark-secondary"
+                      : "bg-dark-tertiary";
+                  return `<button data-bar-idx="${idx}" aria-label="${escapeHtml(point.label)}: ${point.value.toLocaleString()} tokens" class="flex-1 h-full flex flex-col justify-end group cursor-pointer focus:outline-none">
+                    <div class="w-full rounded-sm transition-all duration-200 ${barColor} ${isHovered ? "opacity-100 ring-1 ring-dark-tertiary" : "opacity-90 hover:opacity-100"}" style="height:${heightPct}%"></div>
+                  </button>`;
+                })
+                .join("")}
+            </div>
+
+            <div class="grid grid-cols-7 gap-1.5 sm:gap-gutter-sm text-center pt-gutter-sm border-t border-dark-outline-variant">
+              ${series
+                .map(
+                  (point, idx) =>
+                    `<span class="font-label text-[10px] sm:text-label-sm ${
+                      ui.selectedBarIdx === idx || point.label === peakPoint.label
+                        ? "text-dark-on-surface"
+                        : "text-dark-on-surface-variant"
+                    }">${escapeHtml(point.label)}</span>`
+                )
+                .join("")}
+            </div>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">DAILY AVG: ${(avgVal / 1000).toFixed(1)}K TOKENS</span>
+            <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">THROUGHPUT: ${avgThroughput} TOK/S</span>
+            <span class="font-label text-label-sm text-dark-secondary tabular-nums">CACHE HIT: ${avgCacheHit}%</span>
+          </footer>
+        </article>
+
+        <!-- RIGHT COLUMN (4 cols): System Health + Node Latency -->
+        <div class="col-span-12 lg:col-span-4 flex flex-col gap-gutter-md">
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+            ${renderSectionHeader("System Health", "", renderLabelBadge("NOMINAL", true))}
+
+            <div class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-sm">
+              <div class="w-24 h-24 rounded-full border-4 border-dark-primary flex items-center justify-center bg-dark-inverse-surface">
+                <span class="font-headline text-headline-md font-semibold text-dark-inverse-on-surface tabular-nums">99%</span>
+              </div>
+              <span class="font-label text-label-sm text-dark-on-surface-variant">CLUSTER CAPACITY</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="${GLASS_WELL} flex items-center justify-between">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">INFERENCE</span>
+                <span class="font-label text-label-sm text-dark-on-surface">READY</span>
+              </div>
+              <div class="${GLASS_WELL} flex items-center justify-between">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">VECTOR DB</span>
+                <span class="font-label text-label-sm text-dark-on-surface tabular-nums">64% USED</span>
+              </div>
+              <div class="${GLASS_WELL} flex items-center justify-between">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">WORKERS</span>
+                <span class="font-label text-label-sm text-dark-on-surface tabular-nums">8 / 8 ONLINE</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
+            ${renderSectionHeader(
+              "Node Latency",
+              "",
+              `<button data-action="ping-wiki" ${ui.pinging ? "disabled" : ""} class="inline-flex items-center gap-1 font-label text-label-sm text-dark-secondary hover:text-dark-on-surface tabular-nums cursor-pointer">
+                <span>${avgNodeMs} MS AVG</span>
+                <span class="${ui.pinging ? "animate-spin" : ""}">${ICONS.refresh}</span>
+              </button>`
+            )}
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="${GLASS_WELL} flex items-center justify-between">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">US-WEST-2</span>
+                <span class="font-label text-label-sm text-dark-on-surface tabular-nums">${ui.usWestMs} ms</span>
+              </div>
+              <div class="${GLASS_WELL} flex items-center justify-between">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">EU-CENTRAL-1</span>
+                <span class="font-label text-label-sm text-dark-on-surface tabular-nums">${ui.euCentralMs} ms</span>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
-
-      <aside class="lg:col-span-4 flex flex-col gap-gutter-md">
-        <section class="${GLASS_CARD} p-gutter-md flex items-center gap-gutter-md">
-          <svg viewBox="0 0 64 64" class="w-16 h-16 shrink-0">
-            <circle cx="32" cy="32" r="26" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="6" />
-            <circle cx="32" cy="32" r="26" fill="none" stroke="#8FBAFF" stroke-width="6" stroke-linecap="round" stroke-dasharray="150 164" transform="rotate(-90 32 32)" />
-            <text x="32" y="36" text-anchor="middle" fill="#FFFFFF" font-family="DM Mono, monospace" font-size="11">92%</text>
-          </svg>
-          <div>
-            <h2 class="font-title text-title-md font-semibold">System Health</h2>
-            <p class="font-label text-[11px] text-dark-on-surface-variant mt-0.5">Browser-only mode · 0 token spend</p>
-          </div>
-        </section>
-
-        <section class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
-          <div class="flex items-center justify-between">
-            <h2 class="font-title text-title-md font-semibold">Node Latency</h2>
-            <button data-action="ping-wiki" class="font-label text-[11px] text-dark-secondary hover:text-dark-on-surface flex items-center gap-1">${ICONS.refresh} PING</button>
-          </div>
-          <div class="flex flex-col gap-gutter-xs font-label text-[11px]">
-            <div class="flex justify-between bg-dark-surface-container-high/50 p-2 rounded-sm"><span>en.wikipedia.org</span><span class="text-dark-secondary tabular-nums">${wikiLatencyMs}ms</span></div>
-            <div class="flex justify-between bg-dark-surface-container-high/50 p-2 rounded-sm"><span>us-west-2 (edge)</span><span class="tabular-nums">38ms</span></div>
-            <div class="flex justify-between bg-dark-surface-container-high/50 p-2 rounded-sm"><span>eu-central-1</span><span class="tabular-nums">54ms</span></div>
-          </div>
-        </section>
-      </aside>
     </div>
   `;
 }
@@ -1331,84 +1766,168 @@ function renderAnalyticsView() {
 
 function renderSettingsView() {
   const s = state.settings;
+  const storageMb = state.assets.reduce((sum, a) => sum + a.sizeMb, 0).toFixed(1);
+  const monthlyTokenTotal = 141380;
+  const monthlyPct = Math.min(100, Math.round((monthlyTokenTotal / 500000) * 100));
+  const sq = ui.settingsSearch.trim().toLowerCase();
+  const filteredIntegrations = seedData.integrations.filter((i) =>
+    sq
+      ? i.label.toLowerCase().includes(sq) || i.value.toLowerCase().includes(sq)
+      : true
+  );
+
   return `
-    ${renderHeader("Workspace Settings", "Theme Shader, Integrations & Local Storage Controls")}
+    <div class="flex flex-col">
+      ${renderHeader("Workspace Settings", "Search settings...", {
+        id: "settings-search-input",
+        value: ui.settingsSearch,
+      })}
 
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
-      <div class="lg:col-span-7 flex flex-col gap-gutter-md">
-        <section class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
-          <h2 class="font-title text-title-md font-semibold">General & Visuals</h2>
-          <label class="flex flex-col gap-1">
-            <span class="font-label text-[11px] text-dark-on-surface-variant">WORKSPACE NAME</span>
-            <input id="workspace-name-input" type="text" value="${escapeHtml(s.workspaceName)}" class="bg-dark-surface-container-high rounded-sm px-gutter-sm py-2 text-body-md focus:outline-none focus:ring-1 focus:ring-dark-primary" />
-          </label>
-          <div class="flex items-center justify-between py-2 border-t border-white/10">
-            <div>
-              <div class="text-body-md font-medium">Liquid Glass Frost & Rim Shader</div>
-              <div class="font-label text-[11px] text-dark-on-surface-variant">Toggle backdrop blur and specular bevel highlights</div>
-            </div>
-            <button data-setting-toggle="glassShaderEnabled" class="font-label text-[11px] px-3 py-1 rounded-sm ${s.glassShaderEnabled ? "bg-dark-primary text-dark-on-primary" : "bg-dark-surface-container-high text-dark-on-surface-variant"}">${s.glassShaderEnabled ? "ON" : "OFF"}</button>
-          </div>
-          <div class="flex items-center justify-between py-2 border-t border-white/10">
-            <div>
-              <div class="text-body-md font-medium">Auto-Sync Figma Design Tokens</div>
-              <div class="font-label text-[11px] text-dark-on-surface-variant">Keep spacing and glass palette tokens aligned</div>
-            </div>
-            <button data-setting-toggle="autoSyncFigmaTokens" class="font-label text-[11px] px-3 py-1 rounded-sm ${s.autoSyncFigmaTokens ? "bg-dark-primary text-dark-on-primary" : "bg-dark-surface-container-high text-dark-on-surface-variant"}">${s.autoSyncFigmaTokens ? "ON" : "OFF"}</button>
-          </div>
-        </section>
+      <section aria-label="Workspace Settings Modules" class="grid grid-cols-12 gap-gutter-md items-start">
+        <!-- LEFT COLUMN (8 cols) -->
+        <div class="col-span-12 lg:col-span-8 flex flex-col gap-gutter-md">
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+            ${renderSectionHeader(
+              "Workspace & Engine Preferences",
+              `<span class="text-dark-on-surface shrink-0">${ICONS.slidersSm}</span>`,
+              `<span class="font-label text-label-sm text-dark-secondary">AUTO-SAVED</span>`
+            )}
 
-        <section class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
-          <h2 class="font-title text-title-md font-semibold">Connected Endpoints</h2>
-          ${seedData.integrations
-            .map(
-              (intg) => `<div class="flex items-center justify-between bg-dark-surface-container-high/50 rounded-sm p-gutter-sm">
-                <div>
-                  <div class="text-body-md font-medium">${escapeHtml(intg.label)}</div>
-                  <div class="font-label text-[11px] text-dark-on-surface-variant">${escapeHtml(intg.value)}</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <div class="${GLASS_WELL} flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">WORKSPACE NAME</span>
+                ${
+                  ui.editingWorkspaceName
+                    ? `<form data-form="save-workspace-name" class="flex items-center gap-gutter-xs">
+                        <input id="workspace-name-input" type="text" value="${escapeHtml(ui.draftWorkspaceName)}" class="flex-1 min-w-0 px-2 py-0.5 rounded-sm bg-dark-background/70 border border-dark-outline text-dark-on-surface font-body text-label-lg focus:outline-none" />
+                        <button type="submit" class="font-label text-label-sm px-2 py-0.5 rounded-sm bg-dark-primary text-dark-on-primary cursor-pointer">Save</button>
+                      </form>`
+                    : `<button data-action="edit-workspace-name" class="text-left font-body text-label-lg font-medium text-dark-on-surface hover:text-dark-secondary cursor-pointer">${escapeHtml(s.workspaceName)}</button>`
+                }
+              </div>
+
+              <div class="${GLASS_WELL} flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">DEFAULT SYNTHESIS ENGINE</span>
+                <span class="font-body text-label-lg font-medium text-dark-on-surface">${escapeHtml(s.defaultEngine)}</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <button data-setting-toggle="glassShaderEnabled" class="w-full text-left cursor-pointer">
+                <div class="${GLASS_WELL} flex items-center justify-between gap-gutter-md hover:border-dark-outline">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-body text-label-lg font-medium text-dark-on-surface">Liquid Glass Frost &amp; Rim Shader</span>
+                    <span class="font-body text-body-md text-dark-on-surface-variant">48px backdrop blur with -60° specular rim highlight</span>
+                  </div>
+                  ${renderLabelBadge(s.glassShaderEnabled ? "ENABLED" : "OFF", s.glassShaderEnabled)}
                 </div>
-                <span class="font-label text-[10px] px-2 py-0.5 rounded-sm bg-dark-primary/20 text-dark-secondary">${escapeHtml(intg.status)}</span>
-              </div>`
-            )
-            .join("")}
-        </section>
+              </button>
 
-        <section class="${GLASS_CARD} p-gutter-md border border-red-400/20 flex items-center justify-between gap-gutter-md">
-          <div>
-            <h2 class="font-title text-title-md font-semibold text-red-300">Danger Zone</h2>
-            <p class="font-label text-[11px] text-dark-on-surface-variant mt-0.5">Clear local browser edits and restore data.json defaults.</p>
-          </div>
-          <button data-action="open-purge" class="bg-red-500/20 hover:bg-red-500/30 text-red-200 font-label text-[11px] px-gutter-md py-2 rounded-sm transition">PURGE CACHE</button>
-        </section>
-      </div>
+              <button data-setting-toggle="autoSyncFigmaTokens" class="w-full text-left cursor-pointer">
+                <div class="${GLASS_WELL} flex items-center justify-between gap-gutter-md hover:border-dark-outline">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-body text-label-lg font-medium text-dark-on-surface">Auto-Sync Figma Design Tokens</span>
+                    <span class="font-body text-body-md text-dark-on-surface-variant">Mirror color and shadow updates to tailwind.config.js</span>
+                  </div>
+                  ${renderLabelBadge(s.autoSyncFigmaTokens ? "ENABLED" : "OFF", s.autoSyncFigmaTokens)}
+                </div>
+              </button>
+            </div>
+          </article>
 
-      <div class="lg:col-span-5 flex flex-col gap-gutter-md">
-        <section class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
-          <h2 class="font-title text-title-md font-semibold">Plan & Quota</h2>
-          <div class="bg-dark-surface-container-high/60 rounded-sm p-gutter-md">
-            <div class="font-label text-[10px] text-dark-secondary">CURRENT ENGINE</div>
-            <div class="font-title text-title-md font-semibold mt-1">${escapeHtml(s.defaultEngine)}</div>
-            <p class="text-body-md text-dark-on-surface-variant mt-1">Unlimited public encyclopedia summaries with zero API billing.</p>
-          </div>
-          <button data-action="open-billing" class="bg-dark-primary text-dark-on-primary font-label text-[11px] py-2 rounded-sm hover:opacity-90 transition">MANAGE BILLING</button>
-        </section>
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+            ${renderSectionHeader(
+              "API Keys & Integrations",
+              `<span class="text-dark-on-surface shrink-0">${ICONS.keyRound}</span>`,
+              `<span class="font-label text-label-sm text-dark-on-surface-variant">${seedData.integrations.length} CONNECTED</span>`
+            )}
+            <div class="flex flex-col gap-gutter-sm">
+              ${filteredIntegrations
+                .map(
+                  (item) => `<div class="${GLASS_WELL} flex items-center justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs min-w-0">
+                      <span class="font-body text-label-lg font-medium text-dark-on-surface">${escapeHtml(item.label)}</span>
+                      <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums truncate">${escapeHtml(item.value)}</span>
+                    </div>
+                    <span class="font-label text-label-sm text-dark-secondary px-gutter-sm py-gutter-xs rounded-sm bg-dark-on-surface/5 border border-dark-on-surface-variant/30 shrink-0">${escapeHtml(item.status)}</span>
+                  </div>`
+                )
+                .join("")}
+            </div>
+          </article>
 
-        <section class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
-          <h2 class="font-title text-title-md font-semibold">Notifications</h2>
-          ${[
-            ["queueCompletion", "Queue Completion Alerts"],
-            ["latencySpike", "Latency Spike Warnings"],
-            ["weeklyDigest", "Weekly Summary Digest"],
-          ]
-            .map(
-              ([key, label]) => `<div class="flex items-center justify-between py-1.5 border-b border-white/10 last:border-0">
-                <span class="text-body-md">${label}</span>
-                <button data-notif-toggle="${key}" class="font-label text-[11px] px-2.5 py-1 rounded-sm ${s.notifications[key] ? "bg-dark-primary text-dark-on-primary" : "bg-dark-surface-container-high text-dark-on-surface-variant"}">${s.notifications[key] ? "ON" : "OFF"}</button>
-              </div>`
-            )
-            .join("")}
-        </section>
-      </div>
+          <article class="${GLASS_CARD} p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-md font-semibold text-dark-on-surface">Purge Workspace Vector Cache</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Clears 1.2M cached embeddings and forces a fresh re-index across all files.</p>
+            </div>
+            <button data-action="open-purge" class="${BTN_SECONDARY}">Purge Cache</button>
+          </article>
+        </div>
+
+        <!-- RIGHT COLUMN (4 cols) -->
+        <div class="col-span-12 lg:col-span-4 flex flex-col gap-gutter-md">
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+            ${renderSectionHeader("Plan & Quota", "", renderLabelBadge("PRO STUDIO", true))}
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="${GLASS_WELL} flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">MONTHLY TOKENS</span>
+                  <span class="font-label text-label-sm text-dark-on-surface tabular-nums">${(monthlyTokenTotal / 1000).toFixed(1)}K / 500K</span>
+                </div>
+                <div class="h-2 w-full rounded-full bg-dark-inverse-surface overflow-hidden">
+                  <div class="h-full bg-dark-primary rounded-full transition-all duration-300" style="width:${monthlyPct}%"></div>
+                </div>
+              </div>
+
+              <div class="${GLASS_WELL} flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">ASSET STORAGE</span>
+                  <span class="font-label text-label-sm text-dark-on-surface tabular-nums">${storageMb} MB / 10 GB</span>
+                </div>
+                <div class="h-2 w-full rounded-full bg-dark-inverse-surface overflow-hidden">
+                  <div class="h-full w-1/12 bg-dark-secondary rounded-full"></div>
+                </div>
+              </div>
+
+              <div class="${GLASS_WELL} flex items-center justify-between">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">RENEWAL DATE</span>
+                <span class="font-label text-label-sm text-dark-on-surface tabular-nums">JAN 01, 2027</span>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-sm border-t border-dark-outline-variant">
+              <button data-action="open-billing" class="${BTN_PRIMARY} w-full">Manage Billing</button>
+            </footer>
+          </article>
+
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
+            ${renderSectionHeader(
+              "Notifications",
+              "",
+              `<span class="font-label text-label-sm text-dark-on-surface-variant">RULES</span>`
+            )}
+            <div class="flex flex-col gap-gutter-xs">
+              ${[
+                ["queueCompletion", "QUEUE COMPLETION"],
+                ["latencySpike", "LATENCY SPIKE > 120MS"],
+                ["weeklyDigest", "WEEKLY DIGEST"],
+              ]
+                .map(([key, label]) => {
+                  const enabled = s.notifications[key];
+                  return `<button data-notif-toggle="${key}" class="w-full text-left cursor-pointer">
+                    <div class="${GLASS_WELL} flex items-center justify-between hover:border-dark-outline">
+                      <span class="font-label text-label-sm ${enabled ? "text-dark-on-surface" : "text-dark-on-surface-variant"}">${label}</span>
+                      <span class="font-label text-label-sm ${enabled ? "text-dark-secondary" : "text-dark-on-surface-variant"}">${enabled ? "ON" : "OFF"}</span>
+                    </div>
+                  </button>`;
+                })
+                .join("")}
+            </div>
+          </article>
+        </div>
+      </section>
     </div>
   `;
 }
@@ -1417,82 +1936,165 @@ function renderSettingsView() {
 
 function renderProfileView() {
   const p = state.profile;
-  return `
-    ${renderHeader(
-      "User Profile & Account",
-      `${p.org} · ${p.accessLevel}`,
-      `<button data-action="sign-out" class="${GLASS_SUBTLE} px-gutter-md py-gutter-sm font-label text-label-sm text-dark-on-surface flex items-center gap-1.5 hover:bg-red-500/20 transition">${ICONS.logOut} Sign Out</button>`
-    )}
+  const pq = ui.profileSearch.trim().toLowerCase();
+  const filteredLog = state.auditLog
+    .filter((a) => (pq ? a.action.toLowerCase().includes(pq) : true))
+    .slice(0, 6);
 
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
-      <section class="lg:col-span-5 ${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
-        <div class="flex items-center gap-gutter-md">
-          <div class="w-16 h-16 rounded-full overflow-hidden ring-2 ring-dark-primary shrink-0">${renderSafeImg(p.avatarUrl, p.name, "w-16 h-16 object-cover", "AC")}</div>
-          <div>
-            <h2 class="font-title text-headline-md font-semibold">${escapeHtml(p.name)}</h2>
-            <div class="font-label text-[11px] text-dark-secondary">${escapeHtml(p.role)}</div>
-            <div class="font-label text-[11px] text-dark-on-surface-variant">${escapeHtml(p.handle)} · ${escapeHtml(p.timezone)}</div>
-          </div>
+  return `
+    <div class="flex flex-col">
+      ${renderHeader("User Profile & Account", "Search account...", {
+        id: "profile-search-input",
+        value: ui.profileSearch,
+      })}
+
+      <section aria-label="User Profile Bento Modules" class="grid grid-cols-12 gap-gutter-md items-start">
+        <!-- LEFT COLUMN (4 cols): Identity Card + Workspace Team -->
+        <div class="col-span-12 lg:col-span-4 flex flex-col gap-gutter-md">
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+            ${renderSectionHeader("Identity", "", renderLabelBadge("OWNER", true))}
+
+            <div class="flex flex-col items-center text-center gap-gutter-sm py-gutter-xs">
+              ${renderSafeImg(p.avatarUrl, `${p.name} studio portrait`, "w-24 h-24 rounded-full object-cover border-2 border-dark-primary shadow-glass-subtle", p.name)}
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md font-semibold text-dark-on-surface">${escapeHtml(p.name)}</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">${escapeHtml(p.role)} · ${escapeHtml(p.handle)}</span>
+              </div>
+            </div>
+
+            ${
+              ui.editingProfile
+                ? `<form data-form="save-profile" class="flex flex-col gap-gutter-xs">
+                    <label class="font-label text-label-sm text-dark-on-surface-variant">FULL NAME</label>
+                    <input id="prof-name" type="text" value="${escapeHtml(p.name)}" class="px-gutter-sm py-1.5 rounded bg-dark-background/70 border border-dark-outline text-dark-on-surface font-body text-body-md focus:outline-none" />
+                    <label class="font-label text-label-sm text-dark-on-surface-variant mt-1">EMAIL</label>
+                    <input id="prof-email" type="email" value="${escapeHtml(p.email)}" class="px-gutter-sm py-1.5 rounded bg-dark-background/70 border border-dark-outline text-dark-on-surface font-body text-body-md focus:outline-none" />
+                    <label class="font-label text-label-sm text-dark-on-surface-variant mt-1">TIMEZONE</label>
+                    <input id="prof-timezone" type="text" value="${escapeHtml(p.timezone)}" class="px-gutter-sm py-1.5 rounded bg-dark-background/70 border border-dark-outline text-dark-on-surface font-body text-body-md focus:outline-none" />
+                    <div class="flex items-center justify-end gap-gutter-xs pt-gutter-sm">
+                      <button type="button" data-action="toggle-edit-profile" class="${BTN_SECONDARY}">Cancel</button>
+                      <button type="submit" class="${BTN_PRIMARY}">Save Profile</button>
+                    </div>
+                  </form>`
+                : `<div class="flex flex-col gap-gutter-xs">
+                    <div class="${GLASS_WELL} flex items-center justify-between gap-2">
+                      <span class="font-label text-label-sm text-dark-on-surface-variant">EMAIL</span>
+                      <span class="font-label text-label-sm text-dark-on-surface truncate">${escapeHtml(p.email)}</span>
+                    </div>
+                    <div class="${GLASS_WELL} flex items-center justify-between gap-2">
+                      <span class="font-label text-label-sm text-dark-on-surface-variant">TIMEZONE</span>
+                      <span class="font-label text-label-sm text-dark-on-surface">${escapeHtml(p.timezone)}</span>
+                    </div>
+                  </div>
+
+                  <footer class="pt-gutter-sm border-t border-dark-outline-variant flex flex-col gap-gutter-xs">
+                    <button data-action="toggle-edit-profile" class="${BTN_PRIMARY} w-full">Edit Profile</button>
+                    <button data-action="sign-out" class="${BTN_SECONDARY} w-full">
+                      ${ICONS.logOut}
+                      <span>Sign Out</span>
+                    </button>
+                  </footer>`
+            }
+          </article>
+
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
+            ${renderSectionHeader(
+              "Workspace Team",
+              "",
+              `<span class="font-label text-label-sm text-dark-secondary">${p.teamCount} MEMBERS</span>`
+            )}
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="${GLASS_WELL} flex items-center justify-between">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">ORG</span>
+                <span class="font-label text-label-sm text-dark-on-surface">${escapeHtml(p.org)}</span>
+              </div>
+              <div class="${GLASS_WELL} flex items-center justify-between">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">ACCESS LEVEL</span>
+                <span class="font-label text-label-sm text-dark-on-surface">${escapeHtml(p.accessLevel)}</span>
+              </div>
+            </div>
+          </article>
         </div>
 
-        ${
-          ui.editingProfile
-            ? `<form data-form="save-profile" class="flex flex-col gap-gutter-sm border-t border-white/10 pt-gutter-sm">
-                <input id="prof-name" type="text" value="${escapeHtml(p.name)}" class="bg-dark-surface-container-high rounded-sm px-gutter-sm py-2 text-body-md focus:outline-none" placeholder="Full Name" />
-                <input id="prof-role" type="text" value="${escapeHtml(p.role)}" class="bg-dark-surface-container-high rounded-sm px-gutter-sm py-2 text-body-md focus:outline-none" placeholder="Role" />
-                <input id="prof-email" type="email" value="${escapeHtml(p.email)}" class="bg-dark-surface-container-high rounded-sm px-gutter-sm py-2 text-body-md focus:outline-none" placeholder="Email" />
-                <div class="flex gap-gutter-xs">
-                  <button type="submit" class="flex-1 bg-dark-primary text-dark-on-primary font-label text-[11px] py-2 rounded-sm">SAVE</button>
-                  <button type="button" data-action="toggle-edit-profile" class="flex-1 bg-dark-surface-container-high font-label text-[11px] py-2 rounded-sm">CANCEL</button>
-                </div>
-              </form>`
-            : `<div class="border-t border-white/10 pt-gutter-sm flex flex-col gap-2 text-body-md">
-                <div class="flex justify-between"><span class="text-dark-on-surface-variant">Email</span><span>${escapeHtml(p.email)}</span></div>
-                <div class="flex justify-between"><span class="text-dark-on-surface-variant">Workspace Team</span><span>${p.teamCount} Active Members</span></div>
-                <button data-action="toggle-edit-profile" class="mt-2 bg-dark-primary text-dark-on-primary font-label text-[11px] py-2 rounded-sm hover:opacity-90 transition">EDIT PROFILE</button>
-              </div>`
-        }
+        <!-- RIGHT COLUMN (8 cols): Active Sessions + Security + Recent Activity -->
+        <div class="col-span-12 lg:col-span-8 flex flex-col gap-gutter-md">
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+            ${renderSectionHeader(
+              "Active Sessions",
+              `<span class="text-dark-on-surface shrink-0">${ICONS.monitor}</span>`,
+              `<span class="font-label text-label-sm text-dark-on-surface tabular-nums">${state.sessions.length} DEVICES</span>`
+            )}
 
-        <div class="border-t border-white/10 pt-gutter-sm flex items-center justify-between">
-          <div class="flex items-center gap-2">${ICONS.shield}<span class="text-body-md font-medium">Two-Factor Auth (2FA)</span></div>
-          <button data-setting-toggle="twoFactorEnabled" class="font-label text-[11px] px-2.5 py-1 rounded-sm ${state.settings.twoFactorEnabled ? "bg-dark-primary text-dark-on-primary" : "bg-dark-surface-container-high text-dark-on-surface-variant"}">${state.settings.twoFactorEnabled ? "ON" : "OFF"}</button>
+            <div class="flex flex-col gap-gutter-sm">
+              ${state.sessions
+                .map((sess) => {
+                  const isCurrent = sess.status === "CURRENT";
+                  return `<div class="${isCurrent ? GLASS_WELL_ACTIVE : GLASS_WELL} flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-sm sm:gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs min-w-0">
+                      <span class="font-body text-label-lg font-medium text-dark-on-surface truncate">${escapeHtml(sess.device)}</span>
+                      <span class="font-label text-label-sm text-dark-on-surface-variant truncate">${escapeHtml(sess.meta)}</span>
+                    </div>
+                    <div class="flex items-center gap-gutter-xs shrink-0">
+                      ${renderLabelBadge(sess.status, isCurrent)}
+                      ${
+                        !isCurrent
+                          ? `<button data-revoke-session="${sess.id}" class="font-label text-label-sm text-dark-on-surface-variant hover:text-red-300 px-gutter-xs cursor-pointer">Revoke</button>`
+                          : ""
+                      }
+                    </div>
+                  </div>`;
+                })
+                .join("")}
+            </div>
+          </article>
+
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-md">
+            ${renderSectionHeader(
+              "Security & Authentication",
+              `<span class="text-dark-on-surface shrink-0">${ICONS.shield}</span>`,
+              `<span class="font-label text-label-sm text-dark-secondary">PROTECTED</span>`
+            )}
+
+            <div class="flex flex-col gap-gutter-sm">
+              <button data-setting-toggle="twoFactorEnabled" class="w-full text-left cursor-pointer">
+                <div class="${GLASS_WELL} flex items-center justify-between gap-gutter-md hover:border-dark-outline">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-body text-label-lg font-medium text-dark-on-surface">Two-Factor Authentication (2FA)</span>
+                    <span class="font-label text-label-sm text-dark-on-surface-variant">Hardware Passkey + TOTP Authenticator</span>
+                  </div>
+                  ${renderLabelBadge(state.settings.twoFactorEnabled ? "ENABLED" : "DISABLED", state.settings.twoFactorEnabled)}
+                </div>
+              </button>
+
+              <div class="${GLASS_WELL} flex items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-lg font-medium text-dark-on-surface">SSH &amp; CLI Signing Key</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">ED25519 · ••••••••••94f1</span>
+                </div>
+                ${renderLabelBadge("VERIFIED")}
+              </div>
+            </div>
+          </article>
+
+          <article class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
+            ${renderSectionHeader(
+              "Recent Account Activity",
+              "",
+              `<span class="font-label text-label-sm text-dark-on-surface-variant">AUDIT LOG</span>`
+            )}
+            <div class="flex flex-col gap-gutter-xs">
+              ${filteredLog
+                .map(
+                  (entry) => `<div class="${GLASS_WELL} flex items-center justify-between gap-gutter-md">
+                    <span class="font-body text-body-md text-dark-on-surface truncate">${escapeHtml(entry.action)}</span>
+                    <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums shrink-0">${escapeHtml(entry.timeLabel)}</span>
+                  </div>`
+                )
+                .join("")}
+            </div>
+          </article>
         </div>
       </section>
-
-      <div class="lg:col-span-7 flex flex-col gap-gutter-md">
-        <section class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
-          <h2 class="font-title text-title-md font-semibold">Active Sessions</h2>
-          ${state.sessions
-            .map(
-              (sess) => `<div class="flex items-center justify-between bg-dark-surface-container-high/50 rounded-sm p-gutter-sm">
-                <div>
-                  <div class="text-body-md font-medium">${escapeHtml(sess.device)}</div>
-                  <div class="font-label text-[10px] text-dark-on-surface-variant">${escapeHtml(sess.meta)}</div>
-                </div>
-                ${
-                  sess.status === "CURRENT"
-                    ? `<span class="font-label text-[10px] text-dark-secondary px-2 py-1 rounded-sm bg-dark-primary/20">CURRENT</span>`
-                    : `<button data-revoke-session="${sess.id}" class="font-label text-[10px] text-red-300 hover:text-red-200 px-2 py-1 rounded-sm bg-red-500/15">REVOKE</button>`
-                }
-              </div>`
-            )
-            .join("")}
-        </section>
-
-        <section class="${GLASS_CARD} p-gutter-md flex flex-col gap-gutter-sm">
-          <h2 class="font-title text-title-md font-semibold">Recent Account Activity</h2>
-          <div class="flex flex-col gap-gutter-xs">
-            ${state.auditLog
-              .map(
-                (entry) => `<div class="flex items-center justify-between bg-dark-surface-container-high/40 rounded-sm px-gutter-sm py-2">
-                  <span class="text-body-md">${escapeHtml(entry.action)}</span>
-                  <span class="font-label text-[10px] text-dark-on-surface-variant">${escapeHtml(entry.timeLabel)}</span>
-                </div>`
-              )
-              .join("")}
-          </div>
-        </section>
-      </div>
     </div>
   `;
 }
@@ -1501,33 +2103,59 @@ function renderProfileView() {
 
 function renderSignInView() {
   return `
-    <div class="min-h-screen flex items-center justify-center p-page-margin bg-dark-surface">
-      <div class="${GLASS_CARD} w-full max-w-md p-gutter-xl flex flex-col gap-gutter-lg">
-        <div class="flex items-center gap-gutter-sm">
-          <div class="w-10 h-10 rounded-md bg-dark-primary text-dark-on-primary flex items-center justify-center font-headline font-bold">AN</div>
-          <div>
-            <h1 class="font-headline text-headline-md font-semibold">Sign In · AI Nexus</h1>
-            <p class="font-label text-[11px] text-dark-on-surface-variant">Local Demo Workspace (No Cloud Auth Required)</p>
-          </div>
-        </div>
-        <form data-form="sign-in" class="flex flex-col gap-gutter-md">
-          <label class="flex flex-col gap-1">
-            <span class="font-label text-[11px] text-dark-on-surface-variant">EMAIL ADDRESS</span>
-            <input id="signin-email" type="email" value="${escapeHtml(ui.signInEmail)}" class="bg-dark-surface-container-high rounded-sm px-gutter-sm py-2 text-body-md focus:outline-none focus:ring-1 focus:ring-dark-primary" required />
-          </label>
-          <label class="flex flex-col gap-1">
-            <span class="font-label text-[11px] text-dark-on-surface-variant">PASSWORD</span>
-            <div class="relative flex items-center bg-dark-surface-container-high rounded-sm">
-              <input id="signin-password" type="${ui.showPassword ? "text" : "password"}" value="${escapeHtml(ui.signInPassword)}" class="flex-1 bg-transparent px-gutter-sm py-2 text-body-md focus:outline-none" required />
-              <button type="button" data-action="toggle-password" class="px-gutter-sm text-dark-on-surface-variant hover:text-dark-on-surface">${ui.showPassword ? ICONS.eyeOff : ICONS.eye}</button>
+    <div class="min-h-screen w-full flex flex-col items-center justify-center p-4 sm:p-page-margin bg-gradient-to-tr from-dark-background via-dark-surface-container to-dark-surface-bright">
+      <main class="w-full max-w-md flex flex-col gap-gutter-lg">
+        <article class="${GLASS_CARD} p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md sm:gap-gutter-lg">
+          <header class="flex flex-col items-center text-center gap-gutter-sm">
+            <div class="w-12 h-12 rounded bg-dark-primary text-dark-on-primary border-2 border-dark-secondary flex items-center justify-center shadow-glass-subtle" aria-label="AI Nexus Logo">
+              ${ICONS.box}
             </div>
-          </label>
-          <button type="submit" class="bg-dark-primary text-dark-on-primary font-label text-label-sm font-medium py-2.5 rounded-sm hover:opacity-90 transition">Sign In to Workspace</button>
-        </form>
-        <button data-action="passkey-signin" class="bg-dark-surface-container-high hover:bg-dark-surface-bright text-dark-on-surface font-label text-label-sm py-2.5 rounded-sm flex items-center justify-center gap-2 transition">
-          ${ICONS.key} Continue with Hardware Passkey
-        </button>
-      </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 class="font-headline text-headline-lg font-semibold text-dark-on-surface">AI Nexus Studio</h1>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Sign in to access your synthesis workspace</p>
+            </div>
+          </header>
+
+          <form data-form="sign-in" class="flex flex-col gap-gutter-md" novalidate>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="signin-email" class="font-label text-label-sm text-dark-on-surface-variant">WORKSPACE EMAIL</label>
+              <input id="signin-email" type="email" value="${escapeHtml(ui.signInEmail)}" class="w-full px-gutter-md py-gutter-sm rounded bg-dark-background/50 border border-dark-on-surface-variant/40 text-dark-on-surface font-body text-body-md focus:border-dark-outline focus:outline-none shadow-glass-subtle" />
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <label for="signin-password" class="font-label text-label-sm text-dark-on-surface-variant">PASSWORD</label>
+                <button type="button" data-action="forgot-password" class="font-label text-label-sm text-dark-secondary hover:text-dark-on-surface transition-colors cursor-pointer">Forgot password?</button>
+              </div>
+              <div class="relative flex items-center">
+                <input id="signin-password" type="${ui.showPassword ? "text" : "password"}" value="${escapeHtml(ui.signInPassword)}" class="w-full px-gutter-md py-gutter-sm pr-10 rounded bg-dark-background/50 border border-dark-on-surface-variant/40 text-dark-on-surface font-body text-body-md focus:border-dark-outline focus:outline-none shadow-glass-subtle" />
+                <button type="button" data-action="toggle-password" aria-label="Toggle password visibility" class="absolute right-3 text-dark-on-surface-variant hover:text-dark-on-surface transition-colors cursor-pointer">${ui.showPassword ? ICONS.eyeOff : ICONS.eye}</button>
+              </div>
+            </div>
+
+            <button type="submit" class="${BTN_PRIMARY} w-full">
+              <span>Sign In to Workspace</span>
+              ${ICONS.arrowRight}
+            </button>
+          </form>
+
+          <div class="flex items-center gap-gutter-sm">
+            <div class="flex-1 h-px bg-dark-outline-variant" aria-hidden="true"></div>
+            <span class="font-label text-label-sm text-dark-on-surface-variant">OR</span>
+            <div class="flex-1 h-px bg-dark-outline-variant" aria-hidden="true"></div>
+          </div>
+
+          <button data-action="passkey-signin" class="${BTN_SECONDARY} w-full">
+            ${ICONS.keyRound}
+            <span>Continue with Hardware Passkey</span>
+          </button>
+
+          <footer class="pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-sm text-dark-on-surface-variant">REGION: US-WEST-2</span>
+            <span class="font-label text-label-sm text-dark-secondary">SSO ENFORCED</span>
+          </footer>
+        </article>
+      </main>
     </div>
   `;
 }
@@ -1684,7 +2312,7 @@ function render() {
 
 document.addEventListener("click", (e) => {
   const target = e.target.closest(
-    "[data-nav],[data-action],[data-toggle],[data-preset],[data-copy],[data-select-thread],[data-delete-thread],[data-remove-ctx],[data-target],[data-toggle-task],[data-open-task],[data-select-task],[data-delete-task],[data-task-filter],[data-toggle-pause],[data-rerun-task],[data-toggle-auto],[data-open-asset],[data-select-asset],[data-asset-filter],[data-asset-tag],[data-reuse-prompt],[data-use-asset],[data-range],[data-bar-idx],[data-setting-toggle],[data-notif-toggle],[data-revoke-session],[data-cmd]"
+    "[data-nav],[data-action],[data-toggle],[data-preset],[data-preset-mode],[data-copy],[data-select-thread],[data-delete-thread],[data-remove-ctx],[data-target],[data-toggle-task],[data-open-task],[data-select-task],[data-delete-task],[data-task-filter],[data-toggle-pause],[data-rerun-task],[data-toggle-auto],[data-open-asset],[data-select-asset],[data-asset-filter],[data-asset-tag],[data-reuse-prompt],[data-use-asset],[data-range],[data-bar-idx],[data-setting-toggle],[data-notif-toggle],[data-revoke-session],[data-cmd]"
   );
 
   // Close command palette / dialog if clicking outside backdrop
@@ -1722,15 +2350,25 @@ document.addEventListener("click", (e) => {
     return;
   }
 
+  if (target.dataset.presetMode) {
+    state.chatControls.mode = target.dataset.presetMode;
+    ui.promptDraft = target.dataset.presetText || "";
+    saveState();
+    render();
+    showToast(`${target.dataset.presetMode} preset loaded`);
+    return;
+  }
+
   if (target.dataset.preset) {
     sendPrompt(target.dataset.preset);
     return;
   }
 
   if (target.dataset.copy) {
-    navigator.clipboard?.writeText(target.dataset.copy).then(() => {
-      showToast("Copied snippet to clipboard", "success");
-    });
+    navigator.clipboard?.writeText(target.dataset.copy).then(
+      () => showToast("Snippet copied to clipboard", "success"),
+      () => showToast("Clipboard unavailable in this context", "info")
+    );
     return;
   }
 
@@ -1833,7 +2471,7 @@ document.addEventListener("click", (e) => {
   if (target.dataset.togglePause) {
     const task = state.tasks.find((t) => t.id === target.dataset.togglePause);
     if (!task) return;
-    task.status = task.status === "RUNNING" ? "QUEUED" : "RUNNING";
+    task.status = task.status === "PAUSED" ? "RUNNING" : "PAUSED";
     task.logs.push(`[${nowLogStamp()}] Task ${task.status === "RUNNING" ? "resumed" : "paused"}`);
     saveState();
     render();
@@ -1896,7 +2534,7 @@ document.addEventListener("click", (e) => {
   }
 
   if (target.dataset.assetTag) {
-    ui.assetTag = target.dataset.assetTag;
+    ui.assetTag = ui.assetTag === target.dataset.assetTag ? null : target.dataset.assetTag;
     render();
     return;
   }
@@ -1904,6 +2542,7 @@ document.addEventListener("click", (e) => {
   if (target.dataset.reusePrompt) {
     ui.promptDraft = target.dataset.reusePrompt;
     navigate("chat");
+    showToast("Prompt loaded in AI Chat");
     return;
   }
 
@@ -1917,6 +2556,7 @@ document.addEventListener("click", (e) => {
         content: asset.prompt,
       });
       saveState();
+      navigate("chat");
       showToast(`Attached ${asset.filename} to Chat context`, "success");
     }
     return;
@@ -2009,6 +2649,14 @@ document.addEventListener("click", (e) => {
       render();
       break;
     }
+    case "sync-workspace":
+      showToast("Synced artifact to workspace context", "success");
+      break;
+    case "open-add-ctx":
+      ui.showAddContextForm = true;
+      render();
+      setTimeout(() => document.getElementById("ctx-name")?.focus(), 20);
+      break;
     case "toggle-add-ctx":
       ui.showAddContextForm = !ui.showAddContextForm;
       render();
@@ -2017,6 +2665,12 @@ document.addEventListener("click", (e) => {
       ui.showNewTaskForm = !ui.showNewTaskForm;
       render();
       break;
+    case "edit-workspace-name":
+      ui.draftWorkspaceName = state.settings.workspaceName;
+      ui.editingWorkspaceName = true;
+      render();
+      setTimeout(() => document.getElementById("workspace-name-input")?.focus(), 20);
+      break;
     case "toggle-edit-profile":
       ui.editingProfile = !ui.editingProfile;
       render();
@@ -2024,6 +2678,9 @@ document.addEventListener("click", (e) => {
     case "toggle-password":
       ui.showPassword = !ui.showPassword;
       render();
+      break;
+    case "forgot-password":
+      showToast("Password reset link sent via SSO provider");
       break;
     case "sign-out":
       state.signedIn = false;
@@ -2037,18 +2694,26 @@ document.addEventListener("click", (e) => {
       addAudit("Signed in with Hardware Passkey");
       saveState();
       render();
-      showToast("Signed in as " + state.profile.name, "success");
+      showToast("Verified hardware passkey session", "success");
       break;
     case "ping-wiki": {
+      ui.pinging = true;
+      render();
       const t0 = performance.now();
       fetch("https://en.wikipedia.org/api/rest_v1/page/summary/Wikipedia")
         .then(() => {
-          wikiLatencyMs = Math.round(performance.now() - t0);
+          const rtt = Math.max(12, Math.round(performance.now() - t0));
+          wikiLatencyMs = rtt;
+          ui.usWestMs = Math.min(95, Math.round(rtt * 0.4) + 22);
+          ui.euCentralMs = Math.min(120, Math.round(rtt * 0.4) + 38);
+          ui.pinging = false;
           render();
-          showToast(`Wikipedia responded in ${wikiLatencyMs}ms`, "success");
+          showToast(`Node latency sampled (${rtt}ms API roundtrip)`, "success");
         })
         .catch(() => {
-          showToast("Wikipedia ping failed (check network)", "error");
+          ui.pinging = false;
+          render();
+          showToast("Unable to sample live latency right now", "error");
         });
       break;
     }
@@ -2057,8 +2722,11 @@ document.addEventListener("click", (e) => {
 
 document.addEventListener("input", (e) => {
   const id = e.target.id;
-  if (id === "prompt-input") ui.promptDraft = e.target.value;
-  else if (id === "chat-search-input") {
+  if (id === "prompt-input") {
+    ui.promptDraft = e.target.value;
+    const runBtn = document.getElementById("chat-run-btn");
+    if (runBtn) runBtn.disabled = isSending || !ui.promptDraft.trim();
+  } else if (id === "chat-search-input") {
     ui.chatSearch = e.target.value;
     render();
   } else if (id === "task-search-input") {
@@ -2066,6 +2734,12 @@ document.addEventListener("input", (e) => {
     render();
   } else if (id === "asset-search-input") {
     ui.assetSearch = e.target.value;
+    render();
+  } else if (id === "settings-search-input") {
+    ui.settingsSearch = e.target.value;
+    render();
+  } else if (id === "profile-search-input") {
+    ui.profileSearch = e.target.value;
     render();
   } else if (id === "new-task-title") ui.newTaskTitle = e.target.value;
   else if (id === "ctx-name") ui.newCtxName = e.target.value;
@@ -2081,8 +2755,7 @@ document.addEventListener("input", (e) => {
       cmdInput.setSelectionRange(ui.commandQuery.length, ui.commandQuery.length);
     }
   } else if (id === "workspace-name-input") {
-    state.settings.workspaceName = e.target.value;
-    saveState();
+    ui.draftWorkspaceName = e.target.value;
   } else if (id === "param-temp") {
     state.chatControls.temperature = Number(e.target.value);
     saveState();
@@ -2172,22 +2845,34 @@ document.addEventListener("submit", (e) => {
     saveState();
     render();
     showToast("New task added", "success");
+  } else if (formType === "save-workspace-name") {
+    if (ui.draftWorkspaceName.trim()) {
+      state.settings.workspaceName = ui.draftWorkspaceName.trim();
+      saveState();
+      showToast("Workspace name updated", "success");
+    }
+    ui.editingWorkspaceName = false;
+    render();
   } else if (formType === "save-profile") {
     state.profile.name = document.getElementById("prof-name")?.value.trim() || state.profile.name;
-    state.profile.role = document.getElementById("prof-role")?.value.trim() || state.profile.role;
     state.profile.email = document.getElementById("prof-email")?.value.trim() || state.profile.email;
+    state.profile.timezone = document.getElementById("prof-timezone")?.value.trim() || state.profile.timezone;
     ui.editingProfile = false;
     addAudit("Updated profile details");
     saveState();
     render();
     showToast("Profile saved", "success");
   } else if (formType === "sign-in") {
+    if (!ui.signInEmail.trim()) {
+      showToast("Enter your workspace email to continue", "error");
+      return;
+    }
     state.signedIn = true;
     state.route = "dashboard";
     addAudit(`Signed in as ${ui.signInEmail}`);
     saveState();
     render();
-    showToast("Welcome back to " + state.settings.workspaceName, "success");
+    showToast(`Signed in as ${ui.signInEmail.trim()}`, "success");
   }
 });
 

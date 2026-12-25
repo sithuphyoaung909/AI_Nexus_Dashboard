@@ -7,7 +7,7 @@
       "filename": "asset_nexus_orb.jpg",
       "category": "3D_RENDER",
       "tags": ["#glassmorphism", "#dark-studio", "#3d-render"],
-      "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrBDBDnISV1HRDjRcrbhQjaKcrAsCZwb6X928Qk3ma86Pp4-ROQI-K33YE0YlsPHAKiUkMmTHkGbHnErvuUAJ1v0A7GAYfmYV-x9lMia9K-7cF8zIRdIVW49ZcM3YSQnJV2YkjnyQGPnTL0fgiRoaq-dT4Pq4R93fIFtp3MXE55XXOQzG02vAXmFQuN3dlpv49JXQunSW1eGs6MtyKQbpksYG-WIyLuKgn5kZx-LmSyWr4ML_LK68au4",
+      "imageUrl": "./images/asset_nexus_orb.jpg",
       "dimensions": "1024 × 1024",
       "format": "JPG",
       "sizeMb": 3.4,
@@ -24,7 +24,7 @@
       "filename": "asset_neural_mesh.jpg",
       "category": "3D_RENDER",
       "tags": ["#dark-studio", "#3d-render"],
-      "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrCQy5OmjB_lO5xzr9Mf6vutlsPNn5d3QUC5tFNeee18F4oGjaRB0bgSmvHX5oRrKsihsAJ1SRHSJ0ogN3oBdoLg6S78QIWrWjYib32dfwZ9m0abLBUyYDjQXtw8wSAvR5RC_aIcogOC1uX4fzJhy9LuwLVIaA0xd80b48wBRKVdkZqdhPl9AkPcTa5WIhMsbBB2VhbPean94nxlXhj93yF0kwHkepbywl41_pg6AfZd5LPGUL0mR7e8QnCx",
+      "imageUrl": "./images/asset_neural_mesh.jpg",
       "dimensions": "1024 × 1024",
       "format": "JPG",
       "sizeMb": 3.1,
@@ -41,7 +41,7 @@
       "filename": "asset_prism_cube.jpg",
       "category": "3D_RENDER",
       "tags": ["#glassmorphism", "#3d-render"],
-      "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrBD22K54_4hxliydfG3js6kyMeKCrxaobydWm1s_mT6MKZkcDrYZ_B2RAXKauKeqcfCMz6sw1soLvxHceA6qQK3Yl6At8jw7Zlvr8bzDnUTMYcmtDurUBA7XZVpD1BrOwUkVm6gC9tHcE7tUP4Hl4tgQ7MpJKVcDPXVxri4j8Su-WreD_u719U5vr_kQ4FtycUaFfAANIPyFpLw-xDaAji1QFtLUIU7s0G1b-UcsiUoJgHoIPr9zS4fRA",
+      "imageUrl": "./images/asset_prism_cube.jpg",
       "dimensions": "1024 × 1024",
       "format": "JPG",
       "sizeMb": 2.8,
@@ -58,7 +58,7 @@
       "filename": "asset_hardware_node.jpg",
       "category": "UI_ARTIFACT",
       "tags": ["#dark-studio"],
-      "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrA-LZmYeMDrh_2bkS6JKUs98dR_-1-J1vfXGEexhB1PRvMhv4Aci8nEaJ9PCD1IAZ4YetZBHlhgDVdGdWsO64YOB7jYm1grwlk-xZNHhwL_rHyc7prhjhaUny4Z6IwJMSErJqeojWFusv3Vu9PxfgIpPMuDbKUQrTA-Wva1MhZFXqgucmZoYOCAFJYR0lw4H5W6CC3gibCBgJxFZK4pDkSkH3iUQCGcLE7DPazP-xo2WWeN9VdawRRMntEJ6jQ",
+      "imageUrl": "./images/asset_hardware_node.jpg",
       "dimensions": "1024 × 1024",
       "format": "JPG",
       "sizeMb": 3.2,
@@ -75,7 +75,7 @@
       "filename": "asset_topo_terrain.jpg",
       "category": "UI_ARTIFACT",
       "tags": ["#dark-studio", "#3d-render"],
-      "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrBjw1-TCDNrGnVvcMS2-z1Sg62SVCGph0m7WkJCGoEn3IG7vBxGxvAaSw3Jn1ih14tVzcKpsBsoMUNoPjXnXv5mTB1aXLiu-5K-i17_RZT3y0rCH5f-ASa4QYXocr1cvD9o2ySx9nrWhGcCqNe2tMAVwWajiQRpG8RcjtQpHwQJSmX_nLjAWkqDmnuRV9eqVLCTBEbeAOFVyEpCp2M6xFyWQbKosFHEywPyEsMpodIOvoZzsE1aKbpjU4iILg",
+      "imageUrl": "./images/asset_topo_terrain.jpg",
       "dimensions": "1024 × 1024",
       "format": "JPG",
       "sizeMb": 2.9,
@@ -92,7 +92,7 @@
       "filename": "asset_liquid_ribbon.jpg",
       "category": "3D_RENDER",
       "tags": ["#glassmorphism", "#3d-render"],
-      "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrBxxdxvNN8geXFK77OWsLhQ1cYuDafvfQO1KM05MdgTOuWhgvvwJwZbAeuG2S_omGCLGy7Gm1VMYndWeGBIoWW1gpbv1BvZ67oYM510Tx0DaZId_ynx6GO7-hqjshBLgiKMV6X68qyiVq6bvZbdQ69CfdAhvkSxu_xVlXuOYvPQthIyDOGbpZqUAz4O-Xp8XtSpSvmRFEqw1QHJPzoIsEwVxiMQ5EIRf3PfVp--PDi2JabtQyPQWWaFKPKEo14",
+      "imageUrl": "./images/asset_liquid_ribbon.jpg",
       "dimensions": "1024 × 1024",
       "format": "JPG",
       "sizeMb": 3.5,
@@ -109,7 +109,7 @@
       "filename": "asset_hologram_lens.jpg",
       "category": "3D_RENDER",
       "tags": ["#glassmorphism", "#dark-studio"],
-      "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrB02Tn9WtNO8QuMAJActZscVnN-YYCAJHq2N3j-Ylw3cHFpUTm3sozWFQCoj75N5SmJ78wAhUxXQguXwKLEnMaqNRGKJ3Oig5Q6xIJFK02Mh9P0GsITvZR_Te_yYBfgoa4USFzoc0bxeXq9qv_ErCpSOKCNGTCkmvXTFjxLNkowUWjN-Gcyb2BXeHsGwBFyomkTl9NiTZz5br3-rowPOGccumVEuLLmCz3sCITecL3H_-4iRyoZwF6DX7cdFAA",
+      "imageUrl": "./images/asset_hologram_lens.jpg",
       "dimensions": "1024 × 1024",
       "format": "JPG",
       "sizeMb": 3.0,
@@ -126,7 +126,7 @@
       "filename": "asset_quantum_lattice.jpg",
       "category": "UI_ARTIFACT",
       "tags": ["#glassmorphism", "#dark-studio", "#3d-render"],
-      "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrCGP2QwIqvBdkBNhjl1UpN92JjNr1E83qxWTWm-OlEc_JSqiAbQsFI3a96aMz0W54NNv8Yvke0I2bakqCUlq07H1JZbUsn1bSlXTHPzMBThOuIkAb19oHhYNKlaCWM6mQKjYUJtcmqhjTgJdcOtloHin_Fm7rE6STM8cEz05Z9CyNyhThSXn1iA5DkgCKGUZ-emKjrFFrFEhKbW5_4n9vwOn5mjt7SN7qneoympow1vvWTnHimMGoVrQu7rhXh3Wg",
+      "imageUrl": "./images/asset_quantum_lattice.jpg",
       "dimensions": "1024 × 1024",
       "format": "JPG",
       "sizeMb": 2.7,
@@ -143,7 +143,7 @@
       "filename": "asset_cyber_console.jpg",
       "category": "UI_ARTIFACT",
       "tags": ["#dark-studio"],
-      "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrCIiw3cZDwClQQqcFdfuYLaoWF1egF_uUZO1JBjxPK959LpegCF5Lfw_PdnpbdCFdDGttF5xhjYWz8yrY__94LlHyvgbU3eeEo9JC90BXM8ux-37iAeHQXK0YzkwG_L3O9UDWLd1JJ_AtYehBKzpiCvR0XTQG_gnMbmZDv4QY4_KwCx4FrQyb4CtI4taUiZzzVUN8ypflP_Aq5qVQS7X5xu7Nm-6nYf4aElT5RYDw7nJdM_Tn--uV8lwGjm1tM",
+      "imageUrl": "./images/asset_cyber_console.jpg",
       "dimensions": "1024 × 1024",
       "format": "JPG",
       "sizeMb": 3.0,
@@ -181,7 +181,7 @@
             "subtitle": "ARTIFACT · 42 LINES · TOKENS SYNCED",
             "actionLabel": "OPEN",
             "targetRoute": "chat",
-            "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrBDBDnISV1HRDjRcrbhQjaKcrAsCZwb6X928Qk3ma86Pp4-ROQI-K33YE0YlsPHAKiUkMmTHkGbHnErvuUAJ1v0A7GAYfmYV-x9lMia9K-7cF8zIRdIVW49ZcM3YSQnJV2YkjnyQGPnTL0fgiRoaq-dT4Pq4R93fIFtp3MXE55XXOQzG02vAXmFQuN3dlpv49JXQunSW1eGs6MtyKQbpksYG-WIyLuKgn5kZx-LmSyWr4ML_LK68au4"
+            "imageUrl": "./images/asset_nexus_orb.jpg"
           }
         },
         {
@@ -204,7 +204,7 @@
             "actionLabel": "INSPECT",
             "targetRoute": "assets",
             "assetId": "asset-nexus-orb",
-            "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrBDBDnISV1HRDjRcrbhQjaKcrAsCZwb6X928Qk3ma86Pp4-ROQI-K33YE0YlsPHAKiUkMmTHkGbHnErvuUAJ1v0A7GAYfmYV-x9lMia9K-7cF8zIRdIVW49ZcM3YSQnJV2YkjnyQGPnTL0fgiRoaq-dT4Pq4R93fIFtp3MXE55XXOQzG02vAXmFQuN3dlpv49JXQunSW1eGs6MtyKQbpksYG-WIyLuKgn5kZx-LmSyWr4ML_LK68au4",
+            "imageUrl": "./images/asset_nexus_orb.jpg",
             "snippetLines": [
               "padding: \"p-gutter-md\" (16px)",
               "boxShadow: \"shadow-glass-card\" · Frost 48"
@@ -432,7 +432,7 @@
     "org": "AI NEXUS STUDIO",
     "accessLevel": "ADMIN + BILLING",
     "teamCount": 4,
-    "avatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrAaaChClxBLeBXD6nx7t0nl-EIfJvdh0Fr_BDoSYjbjRMPPGkzG7BJ1bMgp6FvSyj73EFgFFeIbzyJvou26s5DclYjhjkFS41NL90Se8FBHXkUcwfExPbudZCuUUtxPZ5eCqshtJwSR_6NeGKZMe2QPh7cFZl4ODT9wnQ4ajpCsh-Pr9oEfG_B891o5Dor6CaHAbM9RgZv1sJ_V_cHNaRfpxfdpAkUOsJ4nlHORwO1sl7Sin-A7ekZ15w"
+    "avatarUrl": "./images/avatar_alex_chen.jpg"
   },
   "sessions": [
     {
