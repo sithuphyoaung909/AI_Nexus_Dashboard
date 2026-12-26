@@ -549,9 +549,9 @@ function renderNavRail() {
   ];
 
   return `
-    <!-- Desktop Flush Left Navigation Rail (md+) — matches live preview -->
-    <aside aria-label="Primary Navigation" class="hidden md:flex w-16 shrink-0 min-h-screen sticky top-0 h-screen bg-dark-background/80 backdrop-blur-md border-r border-dark-on-surface-variant/30 flex-col items-center justify-between py-gutter-lg z-30">
-      <div class="flex flex-col items-center gap-gutter-lg">
+    <!-- Desktop Fixed Left Navigation Rail (lg+) -->
+    <aside aria-label="Primary Navigation" class="hidden lg:flex fixed inset-y-0 left-0 w-16 h-[100dvh] overflow-y-auto bg-dark-background/80 backdrop-blur-md border-r border-dark-on-surface-variant/30 flex-col items-center justify-between gap-gutter-md py-gutter-lg z-30">
+      <div class="flex flex-col items-center gap-gutter-lg shrink-0">
         <button data-nav="dashboard" title="AI Nexus Studio" aria-label="Workspace Logo — Home" class="w-10 h-10 rounded bg-white/15 text-dark-on-surface flex items-center justify-center border border-dark-on-surface-variant/30 hover:border-dark-outline transition-colors cursor-pointer">
           ${ICONS.box}
         </button>
@@ -572,7 +572,7 @@ function renderNavRail() {
         </nav>
       </div>
 
-      <div class="flex flex-col items-center gap-gutter-sm">
+      <div class="flex flex-col items-center gap-gutter-sm shrink-0">
         <button data-nav="settings" title="Settings" aria-label="Settings" class="inline-flex items-center justify-center w-10 h-10 rounded transition-colors cursor-pointer shadow-glass-subtle ${
           state.route === "settings"
             ? "bg-dark-primary text-dark-on-primary border-2 border-dark-secondary"
@@ -587,18 +587,20 @@ function renderNavRail() {
       </div>
     </aside>
 
-    <!-- Mobile Fixed Bottom Navigation Bar (< md) -->
-    <nav aria-label="Mobile Navigation" class="mobile-bottom-nav md:hidden fixed bottom-0 inset-x-0 z-40 bg-dark-background/95 backdrop-blur-xl border-t border-dark-on-surface-variant/30 px-2 pt-1.5 grid grid-cols-5 gap-1 shadow-[0_-4px_24px_rgba(0,0,0,0.45)]">
-      ${items
-        .map((it) => {
-          const active = state.route === it.id;
-          return `<button data-nav="${it.id}" aria-label="${it.label}" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-md transition active:scale-95 ${
-            active
-              ? "bg-dark-primary/20 text-dark-secondary"
-              : "text-dark-on-surface-variant hover:text-dark-on-surface"
-          }">${ICONS[it.icon]}<span class="font-label text-[10px] leading-tight ${active ? "text-dark-on-surface font-medium" : "text-dark-on-surface-variant"}">${it.shortLabel}</span></button>`;
-        })
-        .join("")}
+    <!-- Mobile & Tablet Fixed Bottom Navigation Bar (< lg) -->
+    <nav aria-label="Mobile and Tablet Navigation" class="mobile-bottom-nav lg:hidden fixed bottom-0 inset-x-0 z-40 bg-dark-background/95 backdrop-blur-xl border-t border-dark-on-surface-variant/30 px-2 pt-1.5 shadow-[0_-4px_24px_rgba(0,0,0,0.45)]">
+      <div class="max-w-xl mx-auto grid grid-cols-5 gap-1">
+        ${items
+          .map((it) => {
+            const active = state.route === it.id;
+            return `<button data-nav="${it.id}" aria-label="${it.label}" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-md transition active:scale-95 ${
+              active
+                ? "bg-dark-primary/20 text-dark-secondary"
+                : "text-dark-on-surface-variant hover:text-dark-on-surface"
+            }">${ICONS[it.icon]}<span class="font-label text-[10px] leading-tight ${active ? "text-dark-on-surface font-medium" : "text-dark-on-surface-variant"}">${it.shortLabel}</span></button>`;
+          })
+          .join("")}
+      </div>
     </nav>
   `;
 }
@@ -607,9 +609,9 @@ function renderHeader(title, searchPlaceholder = "Command slot...", searchOpts =
   const hasSearch = Boolean(searchOpts && searchOpts.id);
   return `
     <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-sm md:gap-gutter-md pb-gutter-sm md:pb-gutter-md mb-gutter-md md:mb-gutter-lg border-b border-dark-on-surface-variant/30">
-      <div class="flex items-center justify-between gap-gutter-sm min-w-0">
+      <div class="flex items-center justify-between gap-gutter-sm min-w-0 flex-1">
         <div class="flex items-center gap-gutter-sm min-w-0">
-          <button data-nav="dashboard" aria-label="AI Nexus Studio Home" class="md:hidden w-8 h-8 rounded bg-dark-primary/20 border border-dark-primary/50 text-dark-secondary flex items-center justify-center shrink-0">${ICONS.box}</button>
+          <button data-nav="dashboard" aria-label="AI Nexus Studio Home" class="lg:hidden w-8 h-8 rounded bg-dark-primary/20 border border-dark-primary/50 text-dark-secondary flex items-center justify-center shrink-0">${ICONS.box}</button>
           <h1 class="font-headline text-[19px] leading-tight sm:text-headline-lg font-semibold text-dark-on-surface truncate">${escapeHtml(title)}</h1>
         </div>
         <div class="flex md:hidden items-center gap-1.5 shrink-0">
@@ -648,6 +650,10 @@ function renderHeader(title, searchPlaceholder = "Command slot...", searchOpts =
                 <span class="font-label text-label-sm text-dark-on-surface px-gutter-xs rounded-sm bg-dark-background/60 border border-dark-on-surface-variant/30 shrink-0">⌘K</span>
               </button>`
         }
+        <div class="hidden md:flex lg:hidden items-center gap-1.5 shrink-0">
+          <button data-nav="settings" aria-label="Settings" title="Settings" class="w-9 h-9 rounded border flex items-center justify-center active:scale-95 transition-colors ${state.route === "settings" ? "bg-dark-primary border-dark-secondary text-dark-on-primary" : "bg-dark-background/60 border-dark-on-surface-variant/30 text-dark-on-surface-variant hover:border-dark-outline hover:text-dark-on-surface"}">${ICONS.sliders}</button>
+          <button data-nav="profile" aria-label="User Profile" title="User Profile" class="w-9 h-9 rounded-full border flex items-center justify-center active:scale-95 transition-colors ${state.route === "profile" ? "bg-dark-primary border-dark-secondary text-dark-on-primary" : "bg-dark-on-surface/15 border-dark-on-surface-variant/30 text-dark-on-surface-variant hover:border-dark-outline hover:text-dark-on-surface"}">${ICONS.user}</button>
+        </div>
       </div>
     </header>
   `;
@@ -825,7 +831,7 @@ function renderDashboardView() {
         </article>
 
         <!-- MIDDLE COLUMN (3 cols): Recent Activity + Quick Tools + User Metrics -->
-        <div class="col-span-12 lg:col-span-3 flex flex-col gap-gutter-md">
+        <div class="col-span-12 md:col-span-6 lg:col-span-3 flex flex-col gap-gutter-md">
           <!-- Recent Activity / Task List -->
           <article class="${GLASS_CARD} p-gutter-lg flex flex-col justify-between gap-gutter-md">
             <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
@@ -908,7 +914,7 @@ function renderDashboardView() {
         </div>
 
         <!-- RIGHT COLUMN (3 cols): System Status + Generated Asset Gallery -->
-        <div class="col-span-12 lg:col-span-3 flex flex-col gap-gutter-md">
+        <div class="col-span-12 md:col-span-6 lg:col-span-3 flex flex-col gap-gutter-md">
           <!-- System Status -->
           <article class="${GLASS_CARD} p-gutter-lg flex flex-col justify-between gap-gutter-md">
             <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
@@ -2287,9 +2293,9 @@ function render() {
     }
 
     app.innerHTML = `
-      <div class="min-h-screen flex flex-col md:flex-row bg-gradient-to-tr from-dark-background via-dark-surface-container to-dark-surface-bright text-dark-on-surface overflow-x-hidden">
+      <div class="min-h-screen flex flex-col lg:flex-row bg-gradient-to-tr from-dark-background via-dark-surface-container to-dark-surface-bright text-dark-on-surface overflow-x-clip">
         ${renderNavRail()}
-        <main class="flex-1 min-w-0 p-3.5 sm:p-5 md:p-page-margin pb-24 md:pb-page-margin flex flex-col">${viewHtml}</main>
+        <main class="flex-1 min-w-0 p-3.5 sm:p-5 md:p-page-margin pb-24 lg:pb-page-margin lg:pl-[calc(4rem+24px)] flex flex-col">${viewHtml}</main>
       </div>
     `;
   }
