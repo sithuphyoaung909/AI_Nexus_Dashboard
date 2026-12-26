@@ -793,7 +793,10 @@ function renderDashboardView() {
           <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
             <div class="flex items-center gap-gutter-sm min-w-0">
               <span class="text-dark-on-surface shrink-0">${ICONS.terminal}</span>
-              <h2 class="font-title text-title-md font-semibold text-dark-on-surface truncate">Main AI Chat / Prompt Interface</h2>
+              <button data-nav="chat" title="Open AI Chat Workspace" class="group inline-flex items-center gap-1.5 min-w-0 text-left font-title text-title-md font-semibold text-dark-on-surface hover:text-dark-secondary transition-colors cursor-pointer rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                <span class="truncate">Main AI Chat / Prompt Interface</span>
+                <span class="text-[12px] text-dark-on-surface-variant opacity-60 group-hover:opacity-100 group-hover:text-dark-secondary group-hover:translate-x-0.5 transition-all shrink-0" aria-hidden="true">↗</span>
+              </button>
             </div>
           </header>
 
@@ -835,7 +838,10 @@ function renderDashboardView() {
           <!-- Recent Activity / Task List -->
           <article class="${GLASS_CARD} p-gutter-lg flex flex-col justify-between gap-gutter-md">
             <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
-              <h2 class="font-title text-title-md font-semibold text-dark-on-surface truncate">Recent Activity / Task List</h2>
+              <button data-nav="tasks" title="Open Task Queue" class="group inline-flex items-center gap-1.5 min-w-0 text-left font-title text-title-md font-semibold text-dark-on-surface hover:text-dark-secondary transition-colors cursor-pointer rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                <span class="truncate">Recent Activity / Task List</span>
+                <span class="text-[12px] text-dark-on-surface-variant opacity-60 group-hover:opacity-100 group-hover:text-dark-secondary group-hover:translate-x-0.5 transition-all shrink-0" aria-hidden="true">↗</span>
+              </button>
             </header>
             <div class="flex flex-col gap-gutter-sm">
               ${recentTasks
@@ -890,7 +896,10 @@ function renderDashboardView() {
           <!-- User Metrics -->
           <article class="${GLASS_CARD} p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
             <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
-              <h2 class="font-title text-title-md font-semibold text-dark-on-surface truncate">User Metrics</h2>
+              <button data-nav="analytics" title="Open Analytics & Metrics" class="group inline-flex items-center gap-1.5 min-w-0 text-left font-title text-title-md font-semibold text-dark-on-surface hover:text-dark-secondary transition-colors cursor-pointer rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                <span class="truncate">User Metrics</span>
+                <span class="text-[12px] text-dark-on-surface-variant opacity-60 group-hover:opacity-100 group-hover:text-dark-secondary group-hover:translate-x-0.5 transition-all shrink-0" aria-hidden="true">↗</span>
+              </button>
             </header>
             <div class="flex flex-col gap-gutter-sm">
               <div class="${GLASS_WELL} flex items-center justify-between">
@@ -918,7 +927,10 @@ function renderDashboardView() {
           <!-- System Status -->
           <article class="${GLASS_CARD} p-gutter-lg flex flex-col justify-between gap-gutter-md">
             <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
-              <h2 class="font-title text-title-md font-semibold text-dark-on-surface truncate">System Status</h2>
+              <button data-nav="analytics" title="Open System Health & Latency" class="group inline-flex items-center gap-1.5 min-w-0 text-left font-title text-title-md font-semibold text-dark-on-surface hover:text-dark-secondary transition-colors cursor-pointer rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                <span class="truncate">System Status</span>
+                <span class="text-[12px] text-dark-on-surface-variant opacity-60 group-hover:opacity-100 group-hover:text-dark-secondary group-hover:translate-x-0.5 transition-all shrink-0" aria-hidden="true">↗</span>
+              </button>
             </header>
             <div class="flex flex-col items-center justify-center gap-gutter-sm py-gutter-sm">
               <div class="w-24 h-24 rounded-full bg-white border-4 border-dark-primary flex items-center justify-center">
@@ -940,7 +952,10 @@ function renderDashboardView() {
           <!-- Generated Asset Gallery -->
           <article class="${GLASS_CARD} p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
             <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
-              <h2 class="font-title text-title-md font-semibold text-dark-on-surface truncate">Generated Asset Gallery</h2>
+              <button data-nav="assets" title="Open Asset Library" class="group inline-flex items-center gap-1.5 min-w-0 text-left font-title text-title-md font-semibold text-dark-on-surface hover:text-dark-secondary transition-colors cursor-pointer rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                <span class="truncate">Generated Asset Gallery</span>
+                <span class="text-[12px] text-dark-on-surface-variant opacity-60 group-hover:opacity-100 group-hover:text-dark-secondary group-hover:translate-x-0.5 transition-all shrink-0" aria-hidden="true">↗</span>
+              </button>
               <button data-nav="assets" class="font-label text-label-sm text-dark-on-surface hover:text-dark-secondary transition-colors cursor-pointer shrink-0">ALL (${state.assets.length})</button>
             </header>
 
