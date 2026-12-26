@@ -1018,19 +1018,17 @@ function renderChatView() {
               ${state.threads
                 .map((thread) => {
                   const isActive = thread.id === activeThread?.id;
-                  return `<div class="group relative">
-                    <button data-select-thread="${thread.id}" class="w-full text-left cursor-pointer">
-                      <div class="${isActive ? GLASS_WELL_ACTIVE : GLASS_WELL} flex flex-col gap-gutter-xs hover:border-dark-outline">
-                        <div class="flex items-center justify-between gap-2">
-                          <span class="font-body text-label-lg font-medium text-dark-on-surface truncate">${escapeHtml(thread.title)}</span>
-                          <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums shrink-0">${escapeHtml(thread.updatedLabel)}</span>
-                        </div>
-                        <span class="font-body text-body-md text-dark-on-surface-variant truncate">${escapeHtml(thread.preview)}</span>
+                  return `<div class="${isActive ? GLASS_WELL_ACTIVE : GLASS_WELL} flex items-center justify-between gap-2 hover:border-dark-outline">
+                    <button data-select-thread="${thread.id}" class="flex-1 min-w-0 text-left flex flex-col gap-gutter-xs cursor-pointer">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-body text-label-lg font-medium text-dark-on-surface truncate">${escapeHtml(thread.title)}</span>
+                        <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums shrink-0">${escapeHtml(thread.updatedLabel)}</span>
                       </div>
+                      <span class="font-body text-body-md text-dark-on-surface-variant truncate">${escapeHtml(thread.preview)}</span>
                     </button>
                     ${
                       state.threads.length > 1
-                        ? `<button data-delete-thread="${thread.id}" aria-label="Delete ${escapeHtml(thread.title)}" class="opacity-70 lg:opacity-0 lg:group-hover:opacity-100 absolute top-2 right-2 p-1 rounded bg-dark-background/80 text-dark-on-surface-variant hover:text-red-300 transition-opacity cursor-pointer">${ICONS.trash}</button>`
+                        ? `<button data-delete-thread="${thread.id}" aria-label="Delete ${escapeHtml(thread.title)}" class="shrink-0 p-1.5 rounded bg-dark-background/70 text-dark-on-surface-variant hover:text-red-300 border border-dark-on-surface-variant/20 transition-colors cursor-pointer">${ICONS.trash}</button>`
                         : ""
                     }
                   </div>`;
@@ -2295,7 +2293,7 @@ function render() {
     app.innerHTML = `
       <div class="min-h-screen flex flex-col lg:flex-row bg-gradient-to-tr from-dark-background via-dark-surface-container to-dark-surface-bright text-dark-on-surface overflow-x-clip">
         ${renderNavRail()}
-        <main class="flex-1 min-w-0 p-3.5 sm:p-5 md:p-page-margin pb-24 lg:pb-page-margin lg:pl-[calc(4rem+24px)] flex flex-col">${viewHtml}</main>
+        <main class="flex-1 min-w-0 px-3.5 pt-3.5 sm:px-5 sm:pt-5 md:px-page-margin md:pt-page-margin pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-page-margin lg:pl-[calc(4rem+24px)] flex flex-col">${viewHtml}</main>
       </div>
     `;
   }
